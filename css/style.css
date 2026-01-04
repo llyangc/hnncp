@@ -19,7 +19,7 @@ body , html{
   font-size: 0.9rem;  /* 从larger改为0.9rem，缩小字体 */
   z-index: 1000;
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
-  padding: 3px 0;  /* 从5px减小到3px */
+  padding: 3px 10px;  /* 从5px减小到3px，移动端友好的内边距 */
   align-items: center;  /* 垂直居中对齐 */
   justify-content: flex-start;  /* 从左侧开始排列 */
   gap: 20px;  /* Logo和导航链接之间的间距 */
@@ -47,22 +47,52 @@ body , html{
   opacity: 1;
 }
 
-.navbar ul{
- display: flex;
- position: relative;  /* 改为relative，让::before相对于ul定位 */
- margin: 0;  /* 移除默认margin */
- padding: 0;  /* 移除默认padding */
+/* 移动端菜单按钮 */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 28px;
+  height: 28px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
 }
 
-.navbar li{
-  
-    list-style: none;
-    height: 18px;  /* 从20px减小到18px */
-    margin: 2px 8px;  /* 从3px 10px减小到2px 8px */
+.menu-toggle span {
+  width: 28px;
+  height: 3px;
+  background: white;
+  border-radius: 10px;
+  transition: all 0.3s linear;
+  position: relative;
+  transform-origin: 1px;
 }
 
+.navbar.scrolled .menu-toggle span {
+  background: #333;
+}
 
-.navbar ul::before{
+/* 导航菜单 */
+.navbar ul {
+  display: flex;
+  position: relative;  /* 改为relative，让::before相对于ul定位 */
+  margin: 0;  /* 移除默认margin */
+  padding: 0;  /* 移除默认padding */
+  transition: all 0.3s ease;
+}
+
+/* 导航菜单项 */
+.navbar li {
+  list-style: none;
+  height: 18px;  /* 从20px减小到18px */
+  margin: 2px 8px;  /* 从3px 10px减小到2px 8px */
+}
+
+/* 导航菜单背景 */
+.navbar ul::before {
   content: "";
   background-color: rgba(255, 255, 255, 0.15);  /* 改为半透明白色，更柔和 */
   position: absolute;
@@ -77,87 +107,198 @@ body , html{
   border: 1px solid rgba(255, 255, 255, 0.3);  /* 添加半透明白色边框 */
   backdrop-filter: blur(10px);  /* 添加毛玻璃效果 */
 }
-.navbar li a{
-    color: white;
-    display: block;
-    padding: 2px 18px;  /* 从3px 22px减小到2px 18px */
-    border-radius: 15px;
-    text-decoration: none;
-    
-}
-.navbar li a:hover{
-    color: black;
-    background-color: white;
-  }
 
-#logo{
-    height: 40px;  /* 从50px减小到40px */
-    width: 40px;  /* 从50px减小到40px */
-    margin: 0;  /* 移除margin */
-    flex-shrink: 0;  /* 防止Logo被压缩 */
+/* 导航链接 */
+.navbar li a {
+  color: white;
+  display: block;
+  padding: 2px 18px;  /* 从3px 22px减小到2px 18px */
+  border-radius: 15px;
+  text-decoration: none;
+  
+}
+
+.navbar li a:hover {
+  color: black;
+  background-color: white;
+}
+
+/* Logo样式 */
+#logo {
+  height: 40px;  /* 从50px减小到40px */
+  width: 40px;  /* 从50px减小到40px */
+  margin: 0;  /* 移除margin */
+  flex-shrink: 0;  /* 防止Logo被压缩 */
 }
 
 /* Logo区域容器 */
 .logo-section {
-    display: flex;
-    align-items: center;
-    gap: 12px;  /* Logo和标题之间的间距 */
-    margin-left: 30px;  /* 左侧边距 */
+  display: flex;
+  align-items: center;
+  gap: 12px;  /* Logo和标题之间的间距 */
+  margin-left: 10px;  /* 左侧边距，移动端友好 */
 }
 
 /* 品牌标题艺术字 */
 .brand-title {
-    color: #fff;
-    font-family: 'Microsoft YaHei', 'SimHei', sans-serif;  /* 使用粗黑体 */
-    font-size: 1.1rem;
-    font-weight: 900;  /* 超粗字重 */
-    margin: 0;
-    letter-spacing: 1px;  /* 字间距 */
-    text-transform: uppercase;  /* 大写效果（如果有英文） */
-    position: relative;
-    padding-bottom: 2px;
+  color: #fff;
+  font-family: 'Microsoft YaHei', 'SimHei', sans-serif;  /* 使用粗黑体 */
+  font-size: 1.1rem;
+  font-weight: 900;  /* 超粗字重 */
+  margin: 0;
+  letter-spacing: 1px;  /* 字间距 */
+  text-transform: uppercase;  /* 大写效果（如果有英文） */
+  position: relative;
+  padding-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
 }
 
 /* 用户菜单 */
 .user-menu {
-    position: relative;
-    margin-left: auto;  /* 推到最右侧 */
-    margin-right: 30px;
+  position: relative;
+  margin-left: auto;  /* 推到最右侧 */
+  margin-right: 10px;  /* 右侧边距，移动端友好 */
 }
 
 /* 用户图标 */
 .user-icon {
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 50%;
 }
 
 .user-icon:hover {
-    background-color: rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.1);
 }
 
 .user-icon i {
-    font-size: 2rem;
-    color: #fff;
-    transition: color 0.3s ease;
+  font-size: 2rem;
+  color: #fff;
+  transition: color 0.3s ease;
 }
 
 .user-icon:hover i {
-    color: #64B5F6;
+  color: #64B5F6;
 }
 
 /* 滚动后的用户图标颜色 */
 .navbar.scrolled .user-icon i {
-    color: #333;
+  color: #333;
 }
 
 .navbar.scrolled .user-icon:hover i {
-    color: #64B5F6;
+  color: #64B5F6;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  /* 显示移动端菜单按钮 */
+  .menu-toggle {
+    display: flex;
+  }
+  
+  /* 移动端导航菜单 */
+  .navbar ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 280px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 0;
+    margin: 0;
+    z-index: 1000;
+    border-radius: 0;
+  }
+  
+  /* 显示导航菜单 */
+  .navbar ul.active {
+    right: 0;
+  }
+  
+  /* 导航菜单背景 */
+  .navbar ul::before {
+    display: none;
+  }
+  
+  /* 导航菜单项 */
+  .navbar li {
+    margin: 20px 0;
+    height: auto;
+  }
+  
+  /* 导航链接 */
+  .navbar li a {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    color: white;
+  }
+  
+  /* 品牌标题 */
+  .brand-title {
+    font-size: 1rem;
+    max-width: 150px;
+  }
+  
+  /* 旋转菜单按钮 */
+  .menu-toggle.active span:first-child {
+    transform: rotate(45deg);
+  }
+  
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  
+  .menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg);
+  }
+}
+
+@media (max-width: 480px) {
+  /* Logo区域 */
+  .logo-section {
+    gap: 8px;
+    margin-left: 5px;
+  }
+  
+  /* 品牌标题 */
+  .brand-title {
+    font-size: 0.9rem;
+    max-width: 120px;
+  }
+  
+  /* 用户菜单 */
+  .user-menu {
+    margin-right: 5px;
+  }
+  
+  /* 用户图标 */
+  .user-icon {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .user-icon i {
+    font-size: 1.8rem;
+  }
+  
+  /* 移动端导航菜单宽度 */
+  .navbar ul {
+    width: 100%;
+  }
 }
 
 /* 下拉菜单 */
@@ -298,9 +439,10 @@ body , html{
   height: 500px;
   font-family: 'Bree Serif', 'Microsoft YaHei', serif;
   color: white;
-  padding: 3px 521px;
+  padding: 3px 20px;
   padding-top: 80px;
-
+  text-align: center;
+  box-sizing: border-box;
 }
 #home::before{
 content: "";
@@ -315,6 +457,53 @@ z-index: -1;
 opacity: 0.9;
 top: 0px;
 left: 0px;
+}
+
+/* 响应式Hero区域 */
+@media (max-width: 768px) {
+  #home {
+    height: 400px;
+    padding: 20px;
+  }
+  
+  #home h1.h-primary {
+    font-size: 2.2rem;
+    line-height: 1.3;
+    margin-bottom: 15px;
+  }
+  
+  #home h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+  
+  #home p {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+  
+  #home .btn {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  #home {
+    height: 350px;
+  }
+  
+  #home h1.h-primary {
+    font-size: 1.8rem;
+  }
+  
+  #home h2 {
+    font-size: 1rem;
+  }
+  
+  #home p {
+    font-size: 0.8rem;
+  }
 }
 
 
@@ -354,7 +543,8 @@ left: 0px;
   position: relative;
   max-width: 1848px;
   margin: 50px auto 0;
-  padding: 0 115px;
+  padding: 0 20px;
+  box-sizing: border-box;
 }
 
 /* 滚动包裹器 */
@@ -371,7 +561,7 @@ left: 0px;
 .services{
 display: flex;
 justify-content: flex-start;
-gap: 60px;
+gap: 30px;
 padding: 0;
 max-width: none;
 margin: 0;
@@ -379,9 +569,9 @@ transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 .box{
-  width: calc(50% - 30px);
+  width: calc(50% - 15px);
   max-width: none;
-  min-width: 578px;
+  min-width: 300px;
   flex-shrink: 0;
   margin: 0;
   background-color: #ffffff;
@@ -395,6 +585,86 @@ transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   flex-direction: column;
   position: relative;
   cursor: pointer;
+  box-sizing: border-box;
+}
+
+/* 响应式卡片轮播 */
+@media (max-width: 1200px) {
+  .services-carousel {
+    padding: 0 40px;
+  }
+  
+  .box {
+    min-width: 400px;
+  }
+}
+
+@media (max-width: 992px) {
+  .services-carousel {
+    padding: 0 30px;
+  }
+  
+  .services {
+    gap: 20px;
+  }
+  
+  .box {
+    min-width: 350px;
+    width: calc(50% - 10px);
+  }
+}
+
+@media (max-width: 768px) {
+  .services-carousel {
+    padding: 0 20px;
+  }
+  
+  .services {
+    gap: 15px;
+  }
+  
+  .box {
+    min-width: 280px;
+    width: calc(100% - 15px);
+  }
+  
+  .box:hover {
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 480px) {
+  .services-carousel {
+    margin: 30px auto 0;
+    padding: 0 15px;
+  }
+  
+  .services {
+    gap: 10px;
+  }
+  
+  .box {
+    min-width: calc(100% - 10px);
+    width: calc(100% - 10px);
+    border-radius: 15px;
+  }
+  
+  /* 隐藏轮播按钮 */
+  .carousel-btn {
+    display: none;
+  }
+  
+  /* 卡片图片高度调整 */
+  .box .image-container,
+  .box .image-container img,
+  .box:nth-child(2) .image-container img {
+    height: 200px;
+  }
+  
+  /* 卡片标题调整 */
+  .box .secondary {
+    font-size: 1rem;
+  }
 }
 
 /* 卡片悬停放大效果 */

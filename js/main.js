@@ -152,3 +152,32 @@ window.addEventListener('scroll', function() {
     // 启动自动播放
     startAutoPlay();
 })();
+
+// 移动端菜单交互
+(function() {
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    
+    // 菜单切换
+    menuToggle.addEventListener('click', function() {
+        navMenu.classList.toggle('active');
+        menuToggle.classList.toggle('active');
+    });
+    
+    // 点击菜单外部关闭菜单
+    document.addEventListener('click', function(e) {
+        if (!menuToggle.contains(e.target) && !navMenu.contains(e.target)) {
+            navMenu.classList.remove('active');
+            menuToggle.classList.remove('active');
+        }
+    });
+    
+    // 点击菜单链接后关闭菜单
+    const navLinks = document.querySelectorAll('#navMenu a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            navMenu.classList.remove('active');
+            menuToggle.classList.remove('active');
+        });
+    });
+})();

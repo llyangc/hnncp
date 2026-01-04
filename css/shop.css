@@ -24,14 +24,17 @@ body {
 .top-nav {
     background-color: #f5f5f5;
     border-bottom: 1px solid #e5e5e5;
-    padding: 8px 0;
+    padding: 8px 10px;
     font-size: 12px;
+    overflow-x: auto;
+    white-space: nowrap;
 }
 
 .top-nav .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
 }
 
 .top-left,
@@ -39,12 +42,14 @@ body {
     display: flex;
     align-items: center;
     gap: 5px;
+    flex-shrink: 0;
 }
 
 .top-nav .link {
     color: #666;
     text-decoration: none;
     transition: color 0.3s;
+    font-size: 11px;
 }
 
 .top-nav .link:hover {
@@ -53,7 +58,8 @@ body {
 
 .top-nav .divider {
     color: #d9d9d9;
-    margin: 0 8px;
+    margin: 0 6px;
+    font-size: 11px;
 }
 
 .cart-count {
@@ -68,7 +74,7 @@ body {
 /* ==================== 主导航栏 ==================== */
 .main-header {
     background-color: #fff;
-    padding: 20px 0;
+    padding: 15px 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
@@ -76,20 +82,23 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 /* Logo区域 */
 .logo-area {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 10px;
+    flex-shrink: 0;
 }
 
 .logo {
-    width: 60px;
-    height: 60px;
+    width: 50px;
+    height: 50px;
     border-radius: 8px;
+    flex-shrink: 0;
 }
 
 .brand-info {
@@ -98,21 +107,28 @@ body {
 }
 
 .brand-name {
-    font-size: 24px;
+    font-size: 20px;
     font-weight: bold;
     color: #1890ff;
     margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .brand-slogan {
-    font-size: 12px;
+    font-size: 11px;
     color: #999;
     margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 /* 搜索区域 */
 .search-area {
     flex: 1;
+    min-width: 200px;
     max-width: 600px;
 }
 
@@ -121,25 +137,30 @@ body {
     border: 2px solid #1890ff;
     border-radius: 2px;
     overflow: hidden;
+    height: 40px;
 }
 
 .search-input {
     flex: 1;
-    padding: 12px 15px;
+    padding: 8px 12px;
     border: none;
     outline: none;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 .search-btn {
-    padding: 12px 30px;
+    padding: 8px 20px;
     background: #1890ff;
     color: #fff;
     border: none;
     cursor: pointer;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: normal;
     transition: background 0.3s;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .search-btn:hover {
@@ -147,19 +168,22 @@ body {
 }
 
 .hot-keywords {
-    margin-top: 10px;
-    font-size: 12px;
+    margin-top: 8px;
+    font-size: 11px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .hot-keywords .label {
     color: #999;
-    margin-right: 10px;
+    margin-right: 8px;
 }
 
 .hot-keywords .keyword {
     color: #666;
     text-decoration: none;
-    margin-right: 15px;
+    margin-right: 12px;
     transition: color 0.3s;
 }
 
@@ -171,6 +195,8 @@ body {
 .user-center {
     display: flex;
     align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
 }
 
 .user-icon-box {
@@ -188,37 +214,49 @@ body {
 }
 
 .user-icon-box i {
-    font-size: 32px;
-    margin-bottom: 4px;
+    font-size: 28px;
+    margin-bottom: 3px;
 }
 
 .user-icon-box span {
-    font-size: 12px;
+    font-size: 11px;
 }
 
 /* ==================== 分类导航栏 ==================== */
 .category-nav {
     background-color: #fff;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.category-nav::-webkit-scrollbar {
+    display: none;
 }
 
 .category-menu {
     display: flex;
     align-items: center;
-    height: 50px;
+    height: 45px;
+    min-height: 45px;
 }
 
 .all-category {
     background: #1890ff;
     color: #fff;
-    padding: 0 30px;
+    padding: 0 20px;
     height: 100%;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
     font-weight: normal;
     cursor: pointer;
     transition: background 0.3s;
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 13px;
 }
 
 .all-category:hover {
@@ -228,19 +266,189 @@ body {
 .nav-list {
     display: flex;
     list-style: none;
-    gap: 30px;
-    padding-left: 30px;
+    gap: 25px;
+    padding-left: 20px;
+    flex-shrink: 0;
 }
 
 .nav-list li a {
     color: #333;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
     transition: color 0.3s;
+    white-space: nowrap;
 }
 
 .nav-list li a:hover {
     color: #1890ff;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+    .header-content {
+        gap: 15px;
+    }
+    
+    .brand-name {
+        font-size: 18px;
+    }
+    
+    .search-area {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 992px) {
+    .top-nav {
+        padding: 6px 10px;
+    }
+    
+    .main-header {
+        padding: 12px 10px;
+    }
+    
+    .header-content {
+        gap: 12px;
+    }
+    
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .brand-name {
+        font-size: 16px;
+    }
+    
+    .search-box {
+        height: 38px;
+    }
+    
+    .search-input {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    
+    .search-btn {
+        padding: 6px 16px;
+        font-size: 12px;
+    }
+    
+    .user-icon-box i {
+        font-size: 24px;
+    }
+    
+    .category-menu {
+        height: 42px;
+        min-height: 42px;
+    }
+    
+    .all-category {
+        padding: 0 16px;
+        font-size: 12px;
+    }
+    
+    .nav-list {
+        gap: 20px;
+        padding-left: 16px;
+    }
+    
+    .nav-list li a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+    
+    .logo-area {
+        justify-content: center;
+    }
+    
+    .search-area {
+        max-width: 100%;
+    }
+    
+    .user-center {
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .category-menu {
+        height: auto;
+        min-height: 40px;
+        flex-wrap: wrap;
+    }
+    
+    .all-category {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .nav-list {
+        padding-left: 0;
+        justify-content: center;
+        width: 100%;
+        gap: 15px;
+        padding: 8px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-nav {
+        padding: 4px 8px;
+        font-size: 10px;
+    }
+    
+    .main-header {
+        padding: 10px 8px;
+    }
+    
+    .header-content {
+        gap: 10px;
+    }
+    
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .brand-name {
+        font-size: 14px;
+    }
+    
+    .brand-slogan {
+        font-size: 10px;
+    }
+    
+    .search-box {
+        height: 36px;
+    }
+    
+    .user-icon-box {
+        gap: 5px;
+    }
+    
+    .user-icon-box i {
+        font-size: 22px;
+    }
+    
+    .user-icon-box span {
+        font-size: 10px;
+    }
+    
+    .nav-list {
+        gap: 12px;
+        padding: 6px 0;
+    }
+    
+    .nav-list li a {
+        font-size: 11px;
+    }
 }
 
 /* ==================== 轮播广告区 ==================== */
