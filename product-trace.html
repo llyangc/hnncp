@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品溯源 - 绿动直供</title>
+    <link rel="stylesheet" href="css/trace.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="top-left">
+                <a href="index.html" class="link">返回首页</a>
+                <span class="divider">|</span>
+                <a href="shop.html" class="link">继续购物</a>
+            </div>
+            <div class="top-right">
+                <a href="#" class="link">登录</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">注册</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">购物车 <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 面包屑导航 -->
+    <div class="breadcrumb-wrapper">
+        <div class="container">
+            <div class="breadcrumb" id="breadcrumb">
+                <a href="index.html">首页</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="shop.html">商城</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="#" id="categoryLink">热带水果</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="#" id="productLink">海南贵妃芒果</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>产品溯源</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 溯源主体内容 -->
+    <div class="trace-container">
+        <!-- 左侧悬浮导航 -->
+        <nav class="trace-sidebar">
+            <div class="sidebar-title">快速导航</div>
+            <ul class="sidebar-menu">
+                <li class="sidebar-item active" data-target="product-intro">
+                    <i class="fas fa-info-circle"></i>
+                    <span>产品简介</span>
+                </li>
+                <li class="sidebar-item" data-target="price-trend">
+                    <i class="fas fa-chart-line"></i>
+                    <span>价格变化</span>
+                </li>
+                <li class="sidebar-item" data-target="quality-report">
+                    <i class="fas fa-clipboard-check"></i>
+                    <span>检测报告</span>
+                </li>
+                <li class="sidebar-item" data-target="origin-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>产地信息</span>
+                </li>
+                <li class="sidebar-item" data-target="processing-info">
+                    <i class="fas fa-industry"></i>
+                    <span>加工信息</span>
+                </li>
+                <li class="sidebar-item" data-target="production-process">
+                    <i class="fas fa-seedling"></i>
+                    <span>生产过程</span>
+                </li>
+                <li class="sidebar-item" data-target="logistics-chain">
+                    <i class="fas fa-truck"></i>
+                    <span>运输链</span>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="container">
+            <!-- 产品简介卡片 -->
+            <section class="trace-section product-intro" id="product-intro">
+                <div class="section-header">
+                    <i class="fas fa-info-circle"></i>
+                    <h2>产品简介</h2>
+                </div>
+                <div class="intro-content" id="productIntro">
+                    <!-- 动态渲染 -->
+                </div>
+            </section>
+
+            <!-- 价格变化趋势 -->
+            <section class="trace-section price-trend" id="price-trend">
+                <div class="section-header">
+                    <i class="fas fa-chart-line"></i>
+                    <h2>价格变化趋势</h2>
+                </div>
+                <div class="price-chart-wrapper">
+                    <div class="chart-controls">
+                        <button class="chart-btn active" data-period="halfMonth">近半月</button>
+                        <button class="chart-btn" data-period="threeMonths">近三月</button>
+                    </div>
+                    <div id="priceChart" style="width: 100%; height: 350px;"></div>
+                </div>
+            </section>
+
+            <!-- 产品检测报告 -->
+            <section class="trace-section quality-report" id="quality-report">
+                <div class="section-header">
+                    <i class="fas fa-clipboard-check"></i>
+                    <h2>产品检测报告</h2>
+                </div>
+                <div class="report-layout">
+                    <!-- 左侧：详细数据 -->
+                    <div class="report-data-section">
+                        <div class="report-content" id="qualityReport">
+                            <!-- 动态渲染 -->
+                        </div>
+                    </div>
+                    
+                    <!-- 右侧：报告图片轮播展示 -->
+                    <div class="report-display-section">
+                        <div class="report-carousel">
+                            <div class="report-carousel-container">
+                                <div class="report-carousel-track" id="reportCarouselTrack">
+                                    <!-- 动态渲染报告图片 -->
+                                </div>
+                            </div>
+                            <button class="carousel-arrow prev" onclick="prevReportSlide()">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="carousel-arrow next" onclick="nextReportSlide()">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                            <div class="carousel-indicators" id="reportIndicators">
+                                <!-- 动态渲染指示器 -->
+                            </div>
+                            <button class="btn-view-pdf-overlay" onclick="viewReportPDF()">
+                                <i class="fas fa-file-pdf"></i>
+                                查看PDF报告
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 产地信息 -->
+            <section class="trace-section origin-info" id="origin-info">
+                <div class="section-header">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h2>产地信息</h2>
+                </div>
+                <div class="origin-content">
+                    <!-- 左侧：地图区域 -->
+                    <div class="origin-left">
+                        <div class="origin-location">
+                            <!-- 高德地图容器 -->
+                            <div id="amapContainer" style="width: 100%; height: 100%;"></div>
+                        </div>
+                        <div class="origin-description">
+                            <h4>产地介绍</h4>
+                            <div class="desc-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="desc-content">
+                                    <strong>地理位置</strong>
+                                    <p id="originLocation">海南省三亚市崖州区热带水果种植基地</p>
+                                </div>
+                            </div>
+                            <div class="desc-item">
+                                <i class="fas fa-cloud-sun"></i>
+                                <div class="desc-content">
+                                    <strong>气候环境</strong>
+                                    <p>热带季风气候，年均温度 25°C，日照充足，雨量充沛，非常适合热带水果生长。</p>
+                                </div>
+                            </div>
+                            <div class="desc-item">
+                                <i class="fas fa-seedling"></i>
+                                <div class="desc-content">
+                                    <strong>土壤条件</strong>
+                                    <p>红壤土，有机质丰富，排水性好，适合深根系植物生长，能够保证水果的品质和口感。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 右侧：媒体轮播区域 -->
+                    <div class="origin-media">
+                        <!-- 混合轮播：图片+视频 -->
+                        <div class="origin-carousel">
+                            <div class="origin-carousel-container">
+                                <div class="origin-carousel-track" id="originCarouselTrack">
+                                    <!-- 动态渲染图片和视频 -->
+                                </div>
+                            </div>
+                            <button class="carousel-arrow prev" onclick="prevOriginSlide()">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="carousel-arrow next" onclick="nextOriginSlide()">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                            <div class="carousel-indicators" id="originIndicators">
+                                <!-- 动态指示器 -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 加工信息 -->
+            <section class="trace-section processing-info" id="processing-info">
+                <div class="section-header">
+                    <i class="fas fa-industry"></i>
+                    <h2>加工信息</h2>
+                </div>
+                <div class="origin-content">
+                    <!-- 左侧：加工步骤和地址 -->
+                    <div class="origin-left">
+                        <div class="origin-description">
+                            <h4>加工步骤</h4>
+                            <div class="desc-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div class="desc-content">
+                                    <strong>原料验收</strong>
+                                    <p>对采摘的新鲜水果进行<strong>严格验收</strong>，剔除不合格产品，确保原料品质。</p>
+                                </div>
+                            </div>
+                            <div class="desc-item">
+                                <i class="fas fa-shower"></i>
+                                <div class="desc-content">
+                                    <strong>清洗消毒</strong>
+                                    <p>采用<strong>臭氧水清洗</strong>和<strong>紫外线消毒</strong>，去除表面杂质和有害微生物。</p>
+                                </div>
+                            </div>
+                            <div class="desc-item">
+                                <i class="fas fa-sort-amount-down"></i>
+                                <div class="desc-content">
+                                    <strong>分级包装</strong>
+                                    <p>按照<strong>大小、重量、品相</strong>进行分级，采用<strong>食品级包装材料</strong>，保持产品新鲜。</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="origin-description" style="margin-top: 20px;">
+                            <h4>加工地址</h4>
+                            <div class="desc-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="desc-content">
+                                    <strong>加工厂位置</strong>
+                                    <p>海南省三亚市崖州区<strong>现代农业产业园</strong>内，紧邻种植基地，<strong>2小时直达</strong>。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 右侧：加工企业资质及环境图片轮播 -->
+                    <div class="origin-media">
+                        <div class="origin-carousel">
+                            <div class="origin-carousel-container">
+                                <div class="origin-carousel-track" id="processingCarouselTrack">
+                                    <!-- 动态渲染图片 -->
+                                </div>
+                            </div>
+                            <button class="carousel-arrow prev" onclick="prevProcessingSlide()">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="carousel-arrow next" onclick="nextProcessingSlide()">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                            <div class="carousel-indicators" id="processingIndicators">
+                                <!-- 动态指示器 -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 生产过程展示 -->
+            <section class="trace-section production-process" id="production-process">
+                <div class="section-header">
+                    <i class="fas fa-seedling"></i>
+                    <h2>生产过程</h2>
+                </div>
+                <div class="timeline-container" id="productionTimeline">
+                    <!-- 时间线动态渲染 -->
+                </div>
+            </section>
+
+            <!-- 加工与运输链 -->
+            <section class="trace-section logistics-chain" id="logistics-chain">
+                <div class="section-header">
+                    <i class="fas fa-truck"></i>
+                    <h2>加工与运输链</h2>
+                </div>
+                <div class="chain-flow" id="logisticsFlow">
+                    <!-- 流程图动态渲染 -->
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- 底部信息 -->
+    <footer class="trace-footer">
+        <div class="container">
+            <p>产品溯源信息由生产商提供 | 数据实时更新</p>
+            <p>© 2024 绿动直供 - 让每一份食材都有迹可循</p>
+        </div>
+    </footer>
+
+    <!-- 引入ECharts -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <!-- 引入高德地图 -->
+    <script src="https://webapi.amap.com/maps?v=2.0&key=c87dc0d16ed74b42d3ecbb5d1b4d0dc0"></script>
+    <script src="js/trace.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+{
+  "userId": "u001",
+  "userName": "张先生",
+  "nickname": "热带水果爱好者",
+  "avatar": "img/avatar-default.jpg",
+  "phone": "138****8888",
+  "email": "zhang***@example.com",
+  "gender": "male",
+  "birthday": "1985-06-15",
+  "registerTime": "2024-03-15 10:30:00",
+  "lastLoginTime": "2025-12-28 09:15:00",
+  "vipLevel": "gold",
+  "points": 12580,
+  "addresses": [
+    {
+      "id": "addr001",
+      "isDefault": true,
+      "contact": "张先生",
+      "phone": "138****8888",
+      "province": "海南省",
+      "city": "海口市",
+      "district": "龙华区",
+      "detail": "金龙路188号海口大厦1506室",
+      "postalCode": "570100",
+      "tag": "家"
+    },
+    {
+      "id": "addr002",
+      "isDefault": false,
+      "contact": "张先生",
+      "phone": "138****8888",
+      "province": "海南省",
+      "city": "海口市",
+      "district": "美兰区",
+      "detail": "海府路66号办公楼8楼",
+      "postalCode": "570203",
+      "tag": "公司"
+    }
+  ],
+  "favorites": [
+    {"productId": "p001", "addTime": "2025-12-20 15:30:00"},
+    {"productId": "p002", "addTime": "2025-12-18 10:20:00"},
+    {"productId": "p003", "addTime": "2025-12-15 14:50:00"}
+  ],
+  "cart": [
+    {
+      "productId": "p005",
+      "productName": "新鲜西红柿",
+      "image": "img/product-tomato.jpg",
+      "price": 12.00,
+      "spec": "2斤装",
+      "quantity": 2,
+      "selected": true
+    }
+  ],
+  "preferences": {
+    "dietaryType": "balanced",
+    "allergies": [],
+    "favoriteCategories": ["tropical-fruits", "vegetables"],
+    "subscribedPlans": []
+  },
+  "statistics": {
+    "totalOrders": 15,
+    "totalSpent": 2850.00,
+    "totalReviews": 12,
+    "averageRating": 4.8
+  }
+}

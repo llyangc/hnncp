@@ -1,0 +1,211 @@
+{
+  "productId": "p001",
+  "productName": "海南贵妃芒果",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "海南贵妃芒果",
+      "category": "热带水果",
+      "origin": "海南三亚",
+      "currentPrice": 68.00,
+      "originalPrice": 98.00,
+      "specs": {
+        "weight": "5斤装（约8-10个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处或冷藏"
+      },
+      "description": "海南贵妃芒果，又称红金龙，是台湾自育品种。果实椭圆形，果皮青红色，向阳面紫红色披粉霜。果肉橙黄色，肉质细嫩，纤维极少，味香甜爽口，品质极佳。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1220-001",
+      "issueDate": "2025-12-20",
+      "issuer": "海南省农产品质量安全检测中心",
+      "result": "合格",
+      "images": [
+        "img/trace/1fc441607a8dd320d4fd7826e0796560.jpg",
+        "img/trace/91c9c52fe0df533d756d29cb2ea01083.jpeg",
+        "img/trace/5297b16b98e4f29f19273abe600a4701.jpeg"
+      ],
+      "pdfUrl": "files/quality-report-p001.pdf",
+      "items": [
+        {
+          "name": "农药残留",
+          "standard": "≤0.5 mg/kg",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "leaf"
+        },
+        {
+          "name": "重金属（铅）",
+          "standard": "≤0.1 mg/kg",
+          "result": "0.02 mg/kg",
+          "status": "合格",
+          "icon": "atom"
+        },
+        {
+          "name": "重金属（镉）",
+          "standard": "≤0.05 mg/kg",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "atom"
+        },
+        {
+          "name": "菌落总数",
+          "standard": "≤10000 CFU/g",
+          "result": "850 CFU/g",
+          "status": "合格",
+          "icon": "microscope"
+        },
+        {
+          "name": "大肠菌群",
+          "standard": "≤100 MPN/100g",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "virus"
+        },
+        {
+          "name": "致病菌",
+          "standard": "不得检出",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "shield-virus"
+        }
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "三亚市",
+        "district": "崖州区",
+        "detail": "热带水果种植基地",
+        "fullAddress": "海南省三亚市崖州区热带水果种植基地",
+        "coordinates": {
+          "lng": 109.175393,
+          "lat": 18.348574
+        }
+      },
+      "climate": {
+        "type": "热带季风气候",
+        "temperature": "年均温度25°C",
+        "features": ["日照充足", "雨量充沛", "适合热带水果生长"]
+      },
+      "soil": {
+        "type": "红壤土",
+        "features": ["有机质丰富", "排水性好", "适合深根系植物"]
+      },
+      "media": [
+        {"type": "image", "url": "img/trace/1af71cdf565ecf6ee265d62d7294d838.jpeg", "alt": "种植基地全景"},
+        {"type": "image", "url": "img/trace/1e2afabe137364d10825a9166347f1f2.jpeg", "alt": "芒果树林"},
+        {"type": "video", "url": "https://vdept3.bdstatic.com/mda-rku2jjyvmsjqayk9/cae_h264/1764381018472424331/mda-rku2jjyvmsjqayk9.mp4?v_from_s=hkapp-haokan-nanjing&auth_key=1767352929-0-0-c278485a1e1216e2e056e5d72dacfaae&bcevod_channel=searchbox_feed&pd=1&cr=0&cd=0&pt=3&logid=1329286526&vid=8623162874109442580&klogid=1329286526&abtest=", "poster": "img/origin-video-poster.jpg", "alt": "基地介绍视频"},
+        {"type": "image", "url": "img/trace/f1a5371610e98efe5c1d109f08f3c36d.png", "alt": "成熟芒果"},
+        {"type": "image", "url": "img/trace/fruit-3656775_1920.jpg", "alt": "采摘现场"}
+      ]
+    },
+    "processingInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "三亚市",
+        "district": "崖州区",
+        "detail": "现代农业产业园",
+        "distance": "距种植基地2小时车程"
+      },
+      "steps": [
+        {
+          "name": "原料验收",
+          "description": "对采摘的新鲜水果进行严格验收，剔除不合格产品，确保原料品质。",
+          "icon": "check-circle"
+        },
+        {
+          "name": "清洗消毒",
+          "description": "采用臭氧水清洗和紫外线消毒，去除表面杂质和有害微生物。",
+          "icon": "shower"
+        },
+        {
+          "name": "分级包装",
+          "description": "按照大小、重量、品相进行分级，采用食品级包装材料，保持产品新鲜。",
+          "icon": "sort-amount-down"
+        }
+      ],
+      "images": [
+        {"url": "img/trace/芒果加工 (1).jpeg", "alt": "加工信息"},
+        {"url": "img/trace/芒果加工 (1).jpg", "alt": "加工信息"},
+        {"url": "img/trace/芒果加工 (2).jpg", "alt": "加工信息"},
+        {"url": "img/trace/芒果加工 (3).jpg", "alt": "加工信息"}
+      ]
+    },
+    "productionProcess": [
+      {
+        "title": "种植阶段",
+        "date": "2024年1月-3月",
+        "description": "选择优质种苗，采用有机肥料，科学种植管理，确保产品品质。",
+        "images": [
+          "img/trace/芒果种植 (1).jpeg",
+          "img/trace/芒果种植 (2).jpeg",
+          "img/trace/芒果种植 (3).jpeg"
+        ]
+      },
+      {
+        "title": "生长管理",
+        "date": "2024年4月-6月",
+        "description": "定期灌溉施肥，病虫害绿色防控，全程无农药残留，保证产品安全。",
+        "images": [
+          "img/trace/芒果生长管理 (1).jpeg",
+          "img/trace/芒果生长管理 (1).png",
+          "img/trace/芒果生长管理 (2).jpeg"
+        ]
+      },
+      {
+        "title": "果实成熟",
+        "date": "2024年7月-9月",
+        "description": "等待果实自然成熟，定期巡查，确保最佳采摘时机，保证口感和营养。",
+        "images": [
+          "img/trace/芒果成熟 (1).jpeg",
+          "img/trace/芒果成熟 (2).jpeg",
+          "img/trace/芒果成熟 (3).jpeg"
+        ]
+      },
+      {
+        "title": "采摘包装",
+        "date": "2024年9月-10月",
+        "description": "专业采摘团队，轻拿轻放，避免果实损伤，确保产品完好送达。",
+        "images": [
+          "img/trace/芒果采摘 (1).jpeg",
+           "img/trace/芒果采摘 (1).jpg", 
+           "img/trace/芒果采摘 (2).jpeg"
+        ]
+      }
+    ],
+    "logisticsChain": [
+      {
+        "step": "采摘",
+        "description": "清晨采摘 新鲜保证",
+        "icon": "hand-holding-seedling",
+        "image": "img/trace/芒果采摘 (1).jpeg"
+      },
+      {
+        "step": "分拣",
+        "description": "严格分拣 品质把控",
+        "icon": "tasks",
+        "image": "img/trace/芒果加工 (2).jpg"
+      },
+      {
+        "step": "包装",
+        "description": "专业包装 保鲜密封",
+        "icon": "box",
+        "image": "img/trace/芒果采摘 (2).jpeg"
+      },
+      {
+        "step": "冷链运输",
+        "description": "全程冷链 5°C恒温",
+        "icon": "truck-loading",
+        "image": "img/logistics-transport.jpg"
+      },
+      {
+        "step": "配送",
+        "description": "24小时 送达到家",
+        "icon": "shipping-fast",
+        "image": "img/trace/配送.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "productId": "p009",
+  "productName": "广西香蕉",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "广西香蕉",
+      "category": "限时秒杀",
+      "origin": "广西灵山",
+      "currentPrice": 21.00,
+      "originalPrice": 30.00,
+      "specs": {"weight": "5斤装（约10-12根）", "shelfLife": "常温3-5天", "storage": "阴凉干燥处"},
+      "description": "广西香蕉，果肉软糯香甜，富含膳食纤维和钾元素，有助于消化和缓解便秘。当季新鲜，口感绝佳。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1225-009",
+      "issueDate": "2025-12-25",
+      "issuer": "广西农产品质量安全检测中心",
+      "result": "合格",
+      "images": ["img/report-main.jpg", "img/report-1.jpg"],
+      "items": [
+        {"name": "农药残留", "standard": "≤0.5 mg/kg", "result": "未检出", "status": "合格", "icon": "leaf"},
+        {"name": "重金属", "standard": "符合标准", "result": "合格", "status": "合格", "icon": "atom"}
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "广西壮族自治区",
+        "city": "钦州市",
+        "district": "灵山县",
+        "detail": "香蕉种植基地",
+        "fullAddress": "广西壮族自治区钦州市灵山县香蕉种植基地"
+      },
+      "climate": {"type": "亚热带季风气候", "temperature": "年均温度22°C", "features": ["温暖湿润", "适合香蕉生长"]},
+      "media": [
+        {"type": "image", "url": "img/origin-farm-1.jpg", "alt": "香蕉基地"},
+        {"type": "image", "url": "img/origin-field-1.jpg", "alt": "香蕉果实"}
+      ]
+    },
+    "processingInfo": {
+      "location": {"province": "广西壮族自治区", "city": "钦州市", "detail": "水果配送中心"},
+      "steps": [
+        {"name": "采摘分拣", "description": "适时采摘，严格分拣。", "icon": "check-circle"},
+        {"name": "包装配送", "description": "专业包装，快速配送。", "icon": "box"}
+      ]
+    },
+    "productionProcess": [
+      {"title": "种植管理", "date": "2024年1月-6月", "description": "科学种植，精心管理。", "images": ["img/process-plant-1.jpg"]},
+      {"title": "果实成熟", "date": "2024年7月-12月", "description": "自然成熟，香甜可口。", "images": ["img/process-grow-1.jpg"]}
+    ],
+    "logisticsChain": [
+      {"step": "采摘", "description": "适时采摘 新鲜保证", "icon": "hand-holding-seedling", "image": "img/logistics-pick.jpg"},
+      {"step": "包装", "description": "专业包装 保鲜密封", "icon": "box", "image": "img/logistics-package.jpg"},
+      {"step": "配送", "description": "24小时 送达到家", "icon": "shipping-fast", "image": "img/logistics-deliver.jpg"}
+    ]
+  }
+}

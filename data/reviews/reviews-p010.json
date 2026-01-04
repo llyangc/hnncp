@@ -1,0 +1,21 @@
+{
+  "productId": "p010",
+  "productName": "海南妃子笑荔枝",
+  "summary": {
+    "averageRating": 4.9,
+    "totalReviews": 1950,
+    "goodRatePercent": 92,
+    "ratingDistribution": {"5star": 1650, "4star": 200, "3star": 60, "2star": 25, "1star": 15}
+  },
+  "tags": [
+    {"text": "肉厚核小", "count": 620},
+    {"text": "清甜多汁", "count": 580},
+    {"text": "新鲜度高", "count": 450},
+    {"text": "品质上乘", "count": 420}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u116", "userName": "荔枝爱好者", "rating": 5, "date": "2025-12-28", "content": "妃子笑荔枝太好吃了，果肉饱满，核特别小，清甜多汁！", "images": [], "helpful": 32, "reply": null},
+    {"id": "r002", "userId": "u117", "userName": "海南特产控", "rating": 5, "date": "2025-12-26", "content": "海南荔枝就是不一样，新鲜度高，秒杀价格太实惠了！", "images": [], "helpful": 28, "reply": null},
+    {"id": "r003", "userId": "u118", "userName": "水果达人", "rating": 5, "date": "2025-12-24", "content": "妃子笑品种确实好，肉厚核小，甜度适中不上火。", "images": [], "helpful": 25, "reply": {"content": "感谢好评！妃子笑是荔枝中的优质品种。", "date": "2025-12-25"}}
+  ]
+}

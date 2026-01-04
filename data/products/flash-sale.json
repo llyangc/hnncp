@@ -1,0 +1,79 @@
+{
+  "category": "flash-sale",
+  "categoryName": "限时秒杀",
+  "updateTime": "2025-12-25",
+  "products": [
+    {
+      "id": "p007",
+      "name": "海南金钻凤梨",
+      "description": "香甜爆汁 · 无需泡盐水 · 3斤装",
+      "price": 36.00,
+      "originalPrice": 60.00,
+      "image": "img/offer-pineapple.jpg",
+      "discount": "6折",
+      "progress": 42,
+      "merchant": {
+        "name": "热带果园直供店",
+        "id": "m004",
+        "rating": 4.9,
+        "sales": 9870
+      },
+      "stock": 280,
+      "unit": "份"
+    },
+    {
+      "id": "p008",
+      "name": "泰国金枕榴莲",
+      "description": "香甜浓郁 · 果肉饱满 · 2-3斤/个",
+      "price": 99.00,
+      "originalPrice": 198.00,
+      "image": "img/offer-durian.jpg",
+      "discount": "5折",
+      "progress": 68,
+      "merchant": {
+        "name": "泰国进口水果直营店",
+        "id": "m005",
+        "rating": 4.8,
+        "sales": 15200
+      },
+      "stock": 120,
+      "unit": "份"
+    },
+    {
+      "id": "p009",
+      "name": "广西香蕉",
+      "description": "软糯香甜 · 当季新鲜 · 5斤装",
+      "price": 21.00,
+      "originalPrice": 30.00,
+      "image": "img/offer-banana.jpg",
+      "discount": "7折",
+      "progress": 85,
+      "merchant": {
+        "name": "绿野鲜果汇",
+        "id": "m003",
+        "rating": 4.7,
+        "sales": 5420
+      },
+      "stock": 50,
+      "unit": "份"
+    },
+    {
+      "id": "p010",
+      "name": "海南妃子笑荔枝",
+      "description": "肉厚核小 · 清甜多汁 · 3斤装",
+      "price": 55.00,
+      "originalPrice": 100.00,
+      "image": "img/offer-lychee.jpg",
+      "discount": "5.5折",
+      "progress": 55,
+      "merchant": {
+        "name": "海南三亚热带水果种植基地",
+        "id": "m001",
+        "rating": 4.9,
+        "sales": 12580
+      },
+      "stock": 180,
+      "unit": "份"
+    }
+  ]
+}

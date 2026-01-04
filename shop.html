@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绿动直供商城 - 热带农产品专家</title>
+    
+    <link rel="icon" href="img/icon.jpg">
+    
+    <!-- 第三方库 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    
+    <!-- 商城专属样式 -->
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="top-left">
+                <a href="index.html" class="link">返回首页</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">我的订单</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">客户服务</a>
+            </div>
+            <div class="top-right">
+                <a href="#" class="link">登录</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">注册</a>
+                <span class="divider">|</span>
+                <a href="cart.html" class="link"><i class="fas fa-shopping-cart"></i> 购物车 <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主导航栏 -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo区域 -->
+                <div class="logo-area">
+                    <img src="img/icon.jpg" alt="绿动直供" class="logo">
+                    <div class="brand-info">
+                        <h1 class="brand-name">绿动直供</h1>
+                        <p class="brand-slogan">家庭膳食营养调控专家</p>
+                    </div>
+                </div>
+
+                <!-- 搜索区域 -->
+                <div class="search-area">
+                    <div class="search-box">
+                        <input type="text" class="search-input" placeholder="搜索热带水果、新鲜蔬菜...">
+                        <button class="search-btn"><i class="fas fa-search"></i> 搜索</button>
+                    </div>
+                    <div class="hot-keywords">
+                        <span class="label">热门搜索：</span>
+                        <a href="#" class="keyword">海南芒果</a>
+                        <a href="#" class="keyword">椰子</a>
+                        <a href="#" class="keyword">火龙果</a>
+                        <a href="#" class="keyword">膳食套餐</a>
+                    </div>
+                </div>
+
+                <!-- 用户中心 -->
+                <div class="user-center">
+                    <a href="profile.html" class="user-icon-box">
+                        <i class="fas fa-user-circle"></i>
+                        <span>我的</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 分类导航栏 -->
+    <nav class="category-nav">
+        <div class="container">
+            <div class="category-menu">
+                <div class="all-category">
+                    <i class="fas fa-bars"></i>
+                    全部分类
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#today-products">今日优选</a></li>
+                    <li><a href="#dietary-plans">膳食方案</a></li>
+                    <li><a href="#limited-offers">限时优惠</a></li>
+                    <li><a href="#">热带水果</a></li>
+                    <li><a href="#">新鲜蔬菜</a></li>
+                    <li><a href="#">有机粮油</a></li>
+                    <li><a href="#">营养套餐</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 轮播广告区 -->
+    <section class="banner-section">
+        <div class="container">
+            <div class="banner-wrapper">
+                <!-- 左侧分类菜单 -->
+                <div class="side-category" data-aos="fade-right">
+                    <div class="category-item">
+                        <i class="fas fa-lemon"></i>
+                        <span>热带水果</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-leaf"></i>
+                        <span>新鲜蔬菜</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-seedling"></i>
+                        <span>有机粮油</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-fish"></i>
+                        <span>海鲜水产</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-drumstick-bite"></i>
+                        <span>禽蛋肉类</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-apple-alt"></i>
+                        <span>膳食套餐</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>营养调理</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-gift"></i>
+                        <span>礼品礼盒</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </div>
+                </div>
+
+                <!-- 中间轮播图 -->
+                <div class="main-banner" data-aos="fade-up">
+                    <div class="banner-slider">
+                        <div class="banner-item active">
+                            <img src="img/banner-tropical.jpg" alt="热带水果专场">
+                            <div class="banner-text">
+                                <h2>热带水果专场</h2>
+                                <p>新鲜直采 · 当季特惠</p>
+                            </div>
+                        </div>
+                        <div class="banner-item">
+                            <img src="img/banner-dietary.jpg" alt="膳食套餐">
+                            <div class="banner-text">
+                                <h2>营养膳食套餐</h2>
+                                <p>科学搭配 · 健康生活</p>
+                            </div>
+                        </div>
+                        <div class="banner-item">
+                            <img src="img/banner-organic.jpg" alt="有机蔬菜">
+                            <div class="banner-text">
+                                <h2>有机蔬菜直供</h2>
+                                <p>绿色种植 · 品质保证</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="banner-controls">
+                        <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                        <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                    <div class="banner-dots"></div>
+                </div>
+
+                <!-- 右侧活动区 -->
+                <div class="side-promo" data-aos="fade-left">
+                    <div class="promo-card green">
+                        <div class="promo-card-content">
+                            <i class="fas fa-gift promo-icon"></i>
+                            <h3>新人专享</h3>
+                            <p>注册送50元优惠券</p>
+                        </div>
+                    </div>
+                    <div class="promo-card orange">
+                        <div class="promo-card-content">
+                            <i class="fas fa-fire promo-icon"></i>
+                            <h3>限时秒杀</h3>
+                            <p>每日10点准时开抢</p>
+                        </div>
+                    </div>
+                    <div class="promo-card blue">
+                        <div class="promo-card-content">
+                            <i class="fas fa-shipping-fast promo-icon"></i>
+                            <h3>满99包邮</h3>
+                            <p>全国顺丰配送</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 今日优选产品 -->
+    <section id="today-products" class="products-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-down">
+                <div class="section-header-left">
+                    <h2 class="section-title">
+                        <i class="fas fa-star"></i>
+                        今日优选
+                    </h2>
+                    <p class="section-subtitle">精选热带优质农产品 · 新鲜直达您的餐桌</p>
+                </div>
+                <div class="section-header-right">
+                    <a href="#" class="more-link">查看更多 <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- 产品卡片1 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-product-id="p001">
+                    <div class="product-badge hot">热销</div>
+                    <div class="product-image">
+                        <img src="img/product-mango.jpg" alt="海南贵妃芒">
+                        <div class="product-hover">
+                            <button class="quick-view">快速查看</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">
+                            <span class="source-tag origin">源头商家</span>
+                            <span class="product-name-text">海南贵妃芒果</span>
+                        </h3>
+                        <div class="merchant-info">
+                            <i class="fas fa-store merchant-icon"></i>
+                            <a href="#" class="merchant-name" data-merchant="m001">海南三亚热带水果种植基地</a>
+                        </div>
+                        <p class="product-desc">新鲜直采 · 香甜多汁 · 5斤装</p>
+                        <div class="product-nutrition">
+                            <span class="nutrition-tag"><i class="fas fa-heart"></i> 维生素C</span>
+                            <span class="nutrition-tag"><i class="fas fa-heartbeat"></i> 膳食纤维</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">¥68.00</span>
+                            <span class="original-price">¥98.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="trace-btn">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="detail-btn">
+                                <i class="fas fa-info-circle"></i> 详情
+                            </button>
+                        </div>
+                        <button class="add-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> 加入购物车
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 产品卡片2 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200" data-product-id="p002">
+                    <div class="product-badge new">新品</div>
+                    <div class="product-image">
+                        <img src="img/fruit/coconut-2308864_1920.jpg" alt="海南椰子">
+                        <div class="product-hover">
+                            <button class="quick-view">快速查看</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">
+                            <span class="source-tag agent">代理商家</span>
+                            <span class="product-name-text">海南新鲜椰青</span>
+                        </h3>
+                        <div class="merchant-info">
+                            <i class="fas fa-store merchant-icon"></i>
+                            <a href="#" class="merchant-name" data-merchant="m002">椰风热带农产品专营店</a>
+                        </div>
+                        <p class="product-desc">椰香浓郁 · 清凉解渴 · 6个装</p>
+                        <div class="product-nutrition">
+                            <span class="nutrition-tag"><i class="fas fa-tint"></i> 天然椰汁</span>
+                            <span class="nutrition-tag"><i class="fas fa-heartbeat"></i> 矿物质</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">¥58.00</span>
+                            <span class="original-price">¥78.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="trace-btn">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="detail-btn">
+                                <i class="fas fa-info-circle"></i> 详情
+                            </button>
+                        </div>
+                        <button class="add-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> 加入购物车
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 产品卡片3 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300" data-product-id="p003">
+                    <div class="product-badge discount">特惠</div>
+                    <div class="product-image">
+                        <img src="img/product-dragon-fruit.jpg" alt="红心火龙果">
+                        <div class="product-hover">
+                            <button class="quick-view">快速查看</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">
+                            <span class="source-tag seller">销售商家</span>
+                            <span class="product-name-text">红心火龙果</span>
+                        </h3>
+                        <div class="merchant-info">
+                            <i class="fas fa-store merchant-icon"></i>
+                            <a href="#" class="merchant-name" data-merchant="m003">绿野鲜果汇</a>
+                        </div>
+                        <p class="product-desc">营养丰富 · 低糖低脂 · 4斤装</p>
+                        <div class="product-nutrition">
+                            <span class="nutrition-tag"><i class="fas fa-apple-alt"></i> 低糖</span>
+                            <span class="nutrition-tag"><i class="fas fa-heart"></i> 花青素</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">¥45.00</span>
+                            <span class="original-price">¥65.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="trace-btn">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="detail-btn">
+                                <i class="fas fa-info-circle"></i> 详情
+                            </button>
+                        </div>
+                        <button class="add-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> 加入购物车
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 产品卡片4 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400" data-product-id="p004">
+                    <div class="product-badge organic">有机</div>
+                    <div class="product-image">
+                        <img src="img/product-papaya.jpg" alt="木瓜">
+                        <div class="product-hover">
+                            <button class="quick-view">快速查看</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">
+                            <span class="product-name-text">海南红心木瓜</span>
+                        </h3>
+                        <div class="merchant-info">
+                            <i class="fas fa-store merchant-icon"></i>
+                            <a href="#" class="merchant-name" data-merchant="m004">热带果园直供店</a>
+                        </div>
+                        <p class="product-desc">香甜软糯 · 助消化 · 3斤装</p>
+                        <div class="product-nutrition">
+                            <span class="nutrition-tag"><i class="fas fa-leaf"></i> 木瓜酶</span>
+                            <span class="nutrition-tag"><i class="fas fa-heartbeat"></i> 维生素A</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">¥38.00</span>
+                            <span class="original-price">¥52.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="trace-btn">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="detail-btn">
+                                <i class="fas fa-info-circle"></i> 详情
+                            </button>
+                        </div>
+                        <button class="add-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> 加入购物车
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 限时优惠活动 -->
+    <section id="limited-offers" class="offers-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-down">
+                <div class="section-header-left">
+                    <h2 class="section-title">
+                        <i class="fas fa-bolt"></i>
+                        限时优惠
+                    </h2>
+                    <p class="section-subtitle">限时秒杀 · 优惠不停 · 手慢无</p>
+                </div>
+                <div class="section-header-right">
+                    <a href="#" class="more-link">查看更多 <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+
+            <!-- 倒计时横幅 -->
+            <div class="countdown-banner" data-aos="fade-up">
+                <div class="countdown-content">
+                    <div class="countdown-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="countdown-text">
+                        <h3>今日限时秒杀</h3>
+                        <p>距离结束还有</p>
+                    </div>
+                    <div class="countdown-timer">
+                        <div class="time-box">
+                            <span class="time-value" id="hours">02</span>
+                            <span class="time-label">时</span>
+                        </div>
+                        <span class="time-colon">:</span>
+                        <div class="time-box">
+                            <span class="time-value" id="minutes">35</span>
+                            <span class="time-label">分</span>
+                        </div>
+                        <span class="time-colon">:</span>
+                        <div class="time-box">
+                            <span class="time-value" id="seconds">48</span>
+                            <span class="time-label">秒</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 限时优惠产品 -->
+            <div class="offers-grid">
+                <!-- 优惠产品1 -->
+                <div class="offer-card" data-aos="flip-left" data-aos-delay="100" data-product-id="p008">
+                    <div class="offer-badge">5折</div>
+                    <div class="offer-image">
+                        <img src="img/fruit/durian-3568083.jpg" alt="榴莲">
+                    </div>
+                    <div class="offer-info">
+                        <h3 class="offer-name">泰国金枕榴莲</h3>
+                        <p class="offer-desc">香甜浓郁 · 果肉饱满 · 2-3斤/个</p>
+                        <div class="offer-merchant">
+                            <i class="fas fa-store"></i> 泰国进口水果直营店
+                        </div>
+                        <div class="offer-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 68%"></div>
+                            </div>
+                            <span class="progress-text">已抢68%</span>
+                        </div>
+                        <div class="offer-price">
+                            <span class="flash-price">¥99</span>
+                            <span class="origin-price">¥198</span>
+                        </div>
+                        <div class="offer-actions">
+                            <button class="trace-btn-small">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="rush-btn">立即抢购</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 优惠产品2 -->
+                <div class="offer-card" data-aos="flip-left" data-aos-delay="200" data-product-id="p007">
+                    <div class="offer-badge">6折</div>
+                    <div class="offer-image">
+                        <img src="img/fruit/pineapple-1834329.jpg" alt="菠萝">
+                    </div>
+                    <div class="offer-info">
+                        <h3 class="offer-name">海南金钻凤梨</h3>
+                        <p class="offer-desc">香甜爆汁 · 无需泡盐水 · 3斤装</p>
+                        <div class="offer-merchant">
+                            <i class="fas fa-store"></i> 热带果园直供店
+                        </div>
+                        <div class="offer-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 42%"></div>
+                            </div>
+                            <span class="progress-text">已抢42%</span>
+                        </div>
+                        <div class="offer-price">
+                            <span class="flash-price">¥36</span>
+                            <span class="origin-price">¥60</span>
+                        </div>
+                        <div class="offer-actions">
+                            <button class="trace-btn-small">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="rush-btn">立即抢购</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 优惠产品3 -->
+                <div class="offer-card" data-aos="flip-left" data-aos-delay="300" data-product-id="p009">
+                    <div class="offer-badge">7折</div>
+                    <div class="offer-image">
+                        <img src="img/fruit/banana-2449019.jpg" alt="香蕉">
+                    </div>
+                    <div class="offer-info">
+                        <h3 class="offer-name">广西香蕉</h3>
+                        <p class="offer-desc">软糯香甜 · 当季新鲜 · 5斤装</p>
+                        <div class="offer-merchant">
+                            <i class="fas fa-store"></i> 绿野鲜果汇
+                        </div>
+                        <div class="offer-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <span class="progress-text">已抢85%</span>
+                        </div>
+                        <div class="offer-price">
+                            <span class="flash-price">¥21</span>
+                            <span class="origin-price">¥30</span>
+                        </div>
+                        <div class="offer-actions">
+                            <button class="trace-btn-small">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="rush-btn">立即抢购</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 优惠产品4 -->
+                <div class="offer-card" data-aos="flip-left" data-aos-delay="400" data-product-id="p010">
+                    <div class="offer-badge">5.5折</div>
+                    <div class="offer-image">
+                        <img src="img/fruit/lychee-5368361.jpg" alt="荔枝">
+                    </div>
+                    <div class="offer-info">
+                        <h3 class="offer-name">海南妃子笑荔枝</h3>
+                        <p class="offer-desc">肉厚核小 · 清甜多汁 · 3斤装</p>
+                        <div class="offer-merchant">
+                            <i class="fas fa-store"></i> 海南三亚热带水果种植基地
+                        </div>
+                        <div class="offer-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 55%"></div>
+                            </div>
+                            <span class="progress-text">已抢55%</span>
+                        </div>
+                        <div class="offer-price">
+                            <span class="flash-price">¥55</span>
+                            <span class="origin-price">¥100</span>
+                        </div>
+                        <div class="offer-actions">
+                            <button class="trace-btn-small">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="rush-btn">立即抢购</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 新鲜蔬菜区域 -->
+    <section id="vegetables-section" class="products-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-down">
+                <div class="section-header-left">
+                    <h2 class="section-title">
+                        <i class="fas fa-carrot"></i>
+                        新鲜蔬菜
+                    </h2>
+                    <p class="section-subtitle">绿色有机 · 新鲜直供 · 健康美味每一天</p>
+                </div>
+                <div class="section-header-right">
+                    <a href="#" class="more-link">查看更多 <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- 蔬菜卡片1 - 西红柿 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100" data-product-id="p005">
+                    <div class="product-badge hot">热销</div>
+                    <div class="product-image">
+                        <img src="img/vegetables/tomatoes-1561565.jpg" alt="新鲜西红柿">
+                        <div class="product-hover">
+                            <button class="quick-view">快速查看</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">
+                            <span class="source-tag origin">源头商家</span>
+                            <span class="product-name-text">新鲜西红柿</span>
+                        </h3>
+                        <div class="merchant-info">
+                            <i class="fas fa-store merchant-icon"></i>
+                            <a href="#" class="merchant-name" data-merchant="m005">绿色蔬菜种植基地</a>
+                        </div>
+                        <p class="product-desc">自然成熟 · 酸甜可口 · 2斤装</p>
+                        <div class="product-nutrition">
+                            <span class="nutrition-tag"><i class="fas fa-heart"></i> 番茄红素</span>
+                            <span class="nutrition-tag"><i class="fas fa-heartbeat"></i> 维生素C</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">¥12.00</span>
+                            <span class="original-price">¥16.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="trace-btn">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="detail-btn">
+                                <i class="fas fa-info-circle"></i> 详情
+                            </button>
+                        </div>
+                        <button class="add-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> 加入购物车
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 蔬菜卡片2 - 黄瓜 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200" data-product-id="p006">
+                    <div class="product-badge organic">有机</div>
+                    <div class="product-image">
+                        <img src="img/vegetables/cucumbers-863808.jpg" alt="有机黄瓜">
+                        <div class="product-hover">
+                            <button class="quick-view">快速查看</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">
+                            <span class="source-tag origin">源头商家</span>
+                            <span class="product-name-text">有机黄瓜</span>
+                        </h3>
+                        <div class="merchant-info">
+                            <i class="fas fa-store merchant-icon"></i>
+                            <a href="#" class="merchant-name" data-merchant="m006">有机农场直营店</a>
+                        </div>
+                        <p class="product-desc">脆嫩多汁 · 绿色有机 · 3斤装</p>
+                        <div class="product-nutrition">
+                            <span class="nutrition-tag"><i class="fas fa-tint"></i> 水分充足</span>
+                            <span class="nutrition-tag"><i class="fas fa-leaf"></i> 低热量</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">¥15.00</span>
+                            <span class="original-price">¥20.00</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="trace-btn">
+                                <i class="fas fa-search-location"></i> 溯源
+                            </button>
+                            <button class="detail-btn">
+                                <i class="fas fa-info-circle"></i> 详情
+                            </button>
+                        </div>
+                        <button class="add-cart-btn">
+                            <i class="fas fa-shopping-cart"></i> 加入购物车
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门膳食方案 -->
+    <section id="dietary-plans" class="dietary-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-down">
+                <div class="section-header-left">
+                    <h2 class="section-title">
+                        <i class="fas fa-utensils"></i>
+                        热门膳食方案
+                    </h2>
+                    <p class="section-subtitle">科学搭配 · 营养均衡 · 健康生活从这里开始</p>
+                </div>
+                <div class="section-header-right">
+                    <a href="#" class="more-link">查看更多 <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+
+            <div class="dietary-grid">
+                <!-- 膳食方案1 -->
+                <div class="dietary-card large" data-aos="zoom-in">
+                    <img src="img/diet-family.jpg" alt="家庭营养套餐" class="dietary-bg">
+                    <div class="dietary-overlay">
+                        <div class="dietary-content">
+                            <h3 class="dietary-title">家庭营养套餐</h3>
+                            <p class="dietary-desc">4人份 · 7天配送 · 营养师定制</p>
+                            <div class="dietary-tags">
+                                <span class="tag"><i class="fas fa-users"></i> 适合家庭</span>
+                                <span class="tag"><i class="fas fa-balance-scale"></i> 营养均衡</span>
+                            </div>
+                            <div class="dietary-price">
+                                <span class="price">¥398</span>
+                                <span class="unit">/周</span>
+                            </div>
+                            <button class="view-plan-btn">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 膳食方案2 -->
+                <div class="dietary-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/diet-fitness.jpg" alt="健身减脂套餐" class="dietary-bg">
+                    <div class="dietary-overlay">
+                        <div class="dietary-content">
+                            <h3 class="dietary-title">健身减脂套餐</h3>
+                            <p class="dietary-desc">低卡高蛋白 · 科学配比</p>
+                            <div class="dietary-tags">
+                                <span class="tag"><i class="fas fa-dumbbell"></i> 适合健身</span>
+                            </div>
+                            <div class="dietary-price">
+                                <span class="price">¥158</span>
+                                <span class="unit">/周</span>
+                            </div>
+                            <button class="view-plan-btn">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 膳食方案3 -->
+                <div class="dietary-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/diet-senior.jpg" alt="老年营养套餐" class="dietary-bg">
+                    <div class="dietary-overlay">
+                        <div class="dietary-content">
+                            <h3 class="dietary-title">老年营养套餐</h3>
+                            <p class="dietary-desc">软糯易消化 · 补钙强身</p>
+                            <div class="dietary-tags">
+                                <span class="tag"><i class="fas fa-heart"></i> 适合老人</span>
+                            </div>
+                            <div class="dietary-price">
+                                <span class="price">¥188</span>
+                                <span class="unit">/周</span>
+                            </div>
+                            <button class="view-plan-btn">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 膳食方案4 -->
+                <div class="dietary-card" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="img/diet-kids.jpg" alt="儿童成长套餐" class="dietary-bg">
+                    <div class="dietary-overlay">
+                        <div class="dietary-content">
+                            <h3 class="dietary-title">儿童成长套餐</h3>
+                            <p class="dietary-desc">促进发育 · 增强免疫</p>
+                            <div class="dietary-tags">
+                                <span class="tag"><i class="fas fa-child"></i> 适合儿童</span>
+                            </div>
+                            <div class="dietary-price">
+                                <span class="price">¥168</span>
+                                <span class="unit">/周</span>
+                            </div>
+                            <button class="view-plan-btn">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 品质保障 -->
+    <section class="guarantee-section">
+        <div class="container">
+            <div class="guarantee-grid">
+                <div class="guarantee-item" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-leaf guarantee-icon"></i>
+                    <h3>源头直采</h3>
+                    <p>产地直供 · 新鲜保证</p>
+                </div>
+                <div class="guarantee-item" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-snowflake guarantee-icon"></i>
+                    <h3>冷链配送</h3>
+                    <p>全程冷链 · 24小时送达</p>
+                </div>
+                <div class="guarantee-item" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-certificate guarantee-icon"></i>
+                    <h3>品质认证</h3>
+                    <p>有机认证 · 安全可追溯</p>
+                </div>
+                <div class="guarantee-item" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-headset guarantee-icon"></i>
+                    <h3>贴心服务</h3>
+                    <p>7×24小时 · 在线客服</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="shop-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于我们</h3>
+                    <ul>
+                        <li><a href="#">公司简介</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">合作伙伴</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>客户服务</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">常见问题</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>支付方式</h3>
+                    <ul>
+                        <li><a href="#">在线支付</a></li>
+                        <li><a href="#">货到付款</a></li>
+                        <li><a href="#">分期付款</a></li>
+                        <li><a href="#">企业采购</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column contact">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-phone"></i> 400-888-9999</p>
+                    <p><i class="fas fa-envelope"></i> service@hnlcp.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 海南省海口市龙华区</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 绿动直供 - 家庭膳食营养调控专家 | 热带农产品专业供应商</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 悬浮购物车按钮 -->
+    <div class="floating-cart" onclick="goToCart()">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge" id="floating-cart-count">0</span>
+    </div>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- 第三方库脚本 -->
+    <script src="js/aos.js"></script>
+    
+    <!-- 商城专属脚本 -->
+    <script src="js/shop.js"></script>
+</body>
+</html>

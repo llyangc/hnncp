@@ -1,0 +1,21 @@
+{
+  "productId": "p004",
+  "productName": "海南红心木瓜",
+  "summary": {
+    "averageRating": 4.9,
+    "totalReviews": 1420,
+    "goodRatePercent": 92,
+    "ratingDistribution": {"5star": 1150, "4star": 180, "3star": 50, "2star": 25, "1star": 15}
+  },
+  "tags": [
+    {"text": "香甜软糯", "count": 420},
+    {"text": "助消化", "count": 350},
+    {"text": "新鲜饱满", "count": 380},
+    {"text": "品质优良", "count": 270}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u77777", "userName": "木瓜爱好者", "rating": 5, "date": "2025-12-26", "content": "木瓜很甜，果肉橙红色，软糯可口，非常好吃！", "images": [], "helpful": 22, "reply": null},
+    {"id": "r002", "userId": "u88888", "userName": "jd_buyer456", "rating": 5, "date": "2025-12-24", "content": "帮助消化，每天吃一点，肠胃舒服多了。", "images": [], "helpful": 18, "reply": null},
+    {"id": "r003", "userId": "u99999", "userName": "美食家小李", "rating": 5, "date": "2025-12-21", "content": "海南木瓜品质好，木瓜牛奶做起来！", "images": [], "helpful": 15, "reply": {"content": "谢谢好评！木瓜牛奶确实是经典搭配。", "date": "2025-12-22"}}
+  ]
+}

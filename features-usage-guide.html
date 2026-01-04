@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>特色区域使用指南</title>
+    <link rel="stylesheet" href="css/guide.css">
+</head>
+<body>
+    <div class="guide-section">
+        <h1>🌾 特色区域使用指南</h1>
+        <p>本指南介绍如何在"我们的特色"区域使用单图、多图和视频功能。</p>
+    </div>
+
+    <div class="guide-section">
+        <h2>1️⃣ 单张图片（当前默认）</h2>
+        <div class="example">
+            <p><strong>适用场景：</strong>展示单个产品、场景或概念</p>
+            <p><strong>特点：</strong>图片会自动适应容器，最大高度500px，宽度自适应</p>
+        </div>
+        <pre>&lt;div class="feature-image"&gt;
+    &lt;img src="img/首页产品.png" alt="源头直采"&gt;
+&lt;/div&gt;</pre>
+    </div>
+
+    <div class="guide-section">
+        <h2>2️⃣ 多张图片网格布局（2×2或2×N）</h2>
+        <div class="example">
+            <p><strong>适用场景：</strong>展示多个产品、多个案例或多角度展示</p>
+            <p><strong>特点：</strong>自动2列网格布局，每张图片高度200px</p>
+        </div>
+        <pre>&lt;div class="feature-image"&gt;
+    &lt;div class="feature-image-grid"&gt;
+        &lt;img src="img/产品1.jpg" alt="海南芒果"&gt;
+        &lt;img src="img/产品2.jpg" alt="热带水果"&gt;
+        &lt;img src="img/产品3.jpg" alt="新鲜蔬菜"&gt;
+        &lt;img src="img/产品4.jpg" alt="有机食材"&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</pre>
+    </div>
+
+    <div class="guide-section">
+        <h2>3️⃣ 视频展示</h2>
+        <div class="example">
+            <p><strong>适用场景：</strong>展示生产过程、配送流程或用户评价</p>
+            <p><strong>特点：</strong>支持自动播放、循环播放、静音</p>
+        </div>
+        <pre>&lt;div class="feature-image"&gt;
+    &lt;video autoplay loop muted playsinline&gt;
+        &lt;source src="img/农场视频.mp4" type="video/mp4"&gt;
+        您的浏览器不支持视频播放
+    &lt;/video&gt;
+&lt;/div&gt;</pre>
+    </div>
+
+    <div class="guide-section">
+        <h2>4️⃣ 完整示例：修改容器2为多图展示</h2>
+        <p>将"全程冷链"容器的单图改为4张配送流程图：</p>
+        <pre>&lt;!-- 特色2：左文右图（多图示例） --&gt;
+&lt;div class="feature-row feature-row-reverse" data-aos="fade-up" data-aos-duration="1000"&gt;
+    &lt;div class="feature-content"&gt;
+        &lt;h2 class="feature-main-title"&gt;全程冷链 新鲜直达&lt;/h2&gt;
+        &lt;div class="feature-items"&gt;
+            &lt;!-- 4个特色点... --&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="feature-image"&gt;
+        &lt;div class="feature-image-grid"&gt;
+            &lt;img src="img/采摘现场.jpg" alt="新鲜采摘"&gt;
+            &lt;img src="img/冷链包装.jpg" alt="专业包装"&gt;
+            &lt;img src="img/冷链运输.jpg" alt="冷链运输"&gt;
+            &lt;img src="img/送达客户.jpg" alt="送达客户"&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</pre>
+    </div>
+
+    <div class="guide-section">
+        <h2>5️⃣ 混合使用示例</h2>
+        <p>4个容器可以自由组合：</p>
+        <ul>
+            <li>✅ 容器1：左侧单图 + 右侧文字</li>
+            <li>✅ 容器2：左侧文字 + 右侧多图（2×2网格）</li>
+            <li>✅ 容器3：左侧视频 + 右侧文字</li>
+            <li>✅ 容器4：左侧文字 + 右侧单图</li>
+        </ul>
+    </div>
+
+    <div class="guide-section">
+        <h2>📌 重要提示</h2>
+        <ul>
+            <li><strong>图片尺寸：</strong>建议宽度至少800px，确保清晰度</li>
+            <li><strong>视频格式：</strong>推荐MP4格式，H.264编码</li>
+            <li><strong>容器限制：</strong>图片/视频会自动适配容器，不会超出边界</li>
+            <li><strong>响应式：</strong>移动端自动切换为上下布局</li>
+            <li><strong>性能优化：</strong>多图时建议使用压缩后的图片</li>
+        </ul>
+    </div>
+</body>
+</html>

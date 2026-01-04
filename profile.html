@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心 - 绿动直供</title>
+    
+    <link rel="icon" href="img/icon.jpg">
+    
+    <!-- 第三方库 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    
+    <!-- 样式文件 -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar" data-aos="fade-down" data-aos-duration="800">
+        <div class="logo-section">
+            <img id="logo" src="img/icon.jpg" alt="绿动直供">
+            <h3 class="brand-title">海南农产品推荐</h3>
+        </div>
+
+        <ul>
+            <li class="item"><a href="index.html">首页</a></li>
+            <li class="item"><a href="shop.html">商城</a></li>
+            <li class="item"><a href="index.html#features-container">我们的特色</a></li>
+            <li class="item"><a href="index.html#contact-container">关于我们</a></li>
+        </ul>
+
+        <!-- 用户菜单 -->
+        <div class="user-menu">
+            <div class="user-icon" id="userIcon">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="user-dropdown" id="userDropdown">
+                <a href="profile.html" class="dropdown-item active" id="profileLink">
+                    <i class="fas fa-user"></i>
+                    <span>个人中心</span>
+                </a>
+                <a href="#" class="dropdown-item" id="logoutLink">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>退出登录</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 个人中心主体 -->
+    <section class="profile-section">
+        <div class="container">
+            <!-- 用户信息卡片 -->
+            <div class="profile-header" data-aos="fade-down" data-aos-duration="800">
+                <div class="user-avatar-box">
+                    <img src="img/icon.jpg" alt="用户头像" class="user-avatar">
+                    <button class="avatar-edit-btn">
+                        <i class="fas fa-camera"></i>
+                    </button>
+                </div>
+                <div class="user-info-box">
+                    <h2 class="user-name">张先生</h2>
+                    <p class="user-nickname">热带水果爱好者</p>
+                    <div class="user-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-crown"></i>
+                            <span class="stat-label">会员等级</span>
+                            <span class="stat-value gold">黄金会员</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-coins"></i>
+                            <span class="stat-label">积分</span>
+                            <span class="stat-value">12,580</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-calendar-check"></i>
+                            <span class="stat-label">注册时间</span>
+                            <span class="stat-value">2024-03-15</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 主要内容区域 -->
+            <div class="profile-content">
+                <!-- 左侧导航 -->
+                <div class="profile-sidebar" data-aos="fade-right" data-aos-duration="800">
+                    <div class="sidebar-menu">
+                        <div class="menu-item active" data-tab="orders">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>我的订单</span>
+                        </div>
+                        <div class="menu-item" data-tab="favorites">
+                            <i class="fas fa-heart"></i>
+                            <span>产品收藏</span>
+                        </div>
+                        <div class="menu-item" data-tab="meal-favorites">
+                            <i class="fas fa-utensils"></i>
+                            <span>膳食收藏</span>
+                        </div>
+                        <div class="menu-item" data-tab="addresses">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>收货地址</span>
+                        </div>
+                        <div class="menu-item" data-tab="account">
+                            <i class="fas fa-user-cog"></i>
+                            <span>账户设置</span>
+                        </div>
+                        <div class="menu-item" data-tab="security">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>安全中心</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧内容 -->
+                <div class="profile-main" data-aos="fade-left" data-aos-duration="800">
+                    <!-- 我的订单 -->
+                    <div class="tab-content active" id="orders-tab">
+                        <div class="content-header">
+                            <h3 class="content-title">
+                                <i class="fas fa-shopping-bag"></i>
+                                我的订单
+                            </h3>
+                        </div>
+
+                        <!-- 订单状态筛选 -->
+                        <div class="order-filters">
+                            <button class="filter-btn active" data-status="all">全部订单</button>
+                            <button class="filter-btn" data-status="pending">待付款</button>
+                            <button class="filter-btn" data-status="processing">待发货</button>
+                            <button class="filter-btn" data-status="shipped">待收货</button>
+                            <button class="filter-btn" data-status="completed">已完成</button>
+                        </div>
+
+                        <!-- 订单列表 -->
+                        <div class="orders-list">
+                            <!-- 订单1 -->
+                            <div class="order-card">
+                                <div class="order-header">
+                                    <div class="order-info">
+                                        <span class="order-number">订单号：202512280001</span>
+                                        <span class="order-time">2025-12-23 10:30:00</span>
+                                    </div>
+                                    <span class="order-status delivered">已送达</span>
+                                </div>
+                                <div class="order-body">
+                                    <div class="order-product">
+                                        <img src="img/product-mango.jpg" alt="海南贵妃芒果" class="product-img">
+                                        <div class="product-details">
+                                            <h4 class="product-name">海南贵妃芒果</h4>
+                                            <p class="product-spec">规格：5斤装</p>
+                                            <p class="product-quantity">数量：x2</p>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price">¥68.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="order-footer">
+                                    <div class="order-total">
+                                        <span class="total-label">实付款：</span>
+                                        <span class="total-amount">¥126.00</span>
+                                    </div>
+                                    <div class="order-actions">
+                                        <button class="action-btn secondary">查看物流</button>
+                                        <button class="action-btn primary">再次购买</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 订单2 -->
+                            <div class="order-card">
+                                <div class="order-header">
+                                    <div class="order-info">
+                                        <span class="order-number">订单号：202512200002</span>
+                                        <span class="order-time">2025-12-15 14:20:00</span>
+                                    </div>
+                                    <span class="order-status completed">已完成</span>
+                                </div>
+                                <div class="order-body">
+                                    <div class="order-product">
+                                        <img src="img/product-coconut.jpg" alt="海南新鲜椰青" class="product-img">
+                                        <div class="product-details">
+                                            <h4 class="product-name">海南新鲜椰青</h4>
+                                            <p class="product-spec">规格：6个装</p>
+                                            <p class="product-quantity">数量：x1</p>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price">¥58.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="order-footer">
+                                    <div class="order-total">
+                                        <span class="total-label">实付款：</span>
+                                        <span class="total-amount">¥58.00</span>
+                                    </div>
+                                    <div class="order-actions">
+                                        <button class="action-btn secondary">评价晒单</button>
+                                        <button class="action-btn primary">再次购买</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 产品收藏 -->
+                    <div class="tab-content" id="favorites-tab">
+                        <div class="content-header">
+                            <h3 class="content-title">
+                                <i class="fas fa-heart"></i>
+                                产品收藏
+                            </h3>
+                        </div>
+                        <div class="favorites-grid">
+                            <div class="favorite-card">
+                                <img src="img/product-mango.jpg" alt="海南贵妃芒果" class="favorite-img">
+                                <div class="favorite-info">
+                                    <h4 class="favorite-name">海南贵妃芒果</h4>
+                                    <p class="favorite-price">¥68.00</p>
+                                    <div class="favorite-actions">
+                                        <button class="fav-btn remove"><i class="fas fa-trash"></i> 取消收藏</button>
+                                        <button class="fav-btn cart"><i class="fas fa-shopping-cart"></i> 加入购物车</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="favorite-card">
+                                <img src="img/product-coconut.jpg" alt="海南新鲜椰青" class="favorite-img">
+                                <div class="favorite-info">
+                                    <h4 class="favorite-name">海南新鲜椰青</h4>
+                                    <p class="favorite-price">¥58.00</p>
+                                    <div class="favorite-actions">
+                                        <button class="fav-btn remove"><i class="fas fa-trash"></i> 取消收藏</button>
+                                        <button class="fav-btn cart"><i class="fas fa-shopping-cart"></i> 加入购物车</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="favorite-card">
+                                <img src="img/product-dragon-fruit.jpg" alt="红心火龙果" class="favorite-img">
+                                <div class="favorite-info">
+                                    <h4 class="favorite-name">红心火龙果</h4>
+                                    <p class="favorite-price">¥45.00</p>
+                                    <div class="favorite-actions">
+                                        <button class="fav-btn remove"><i class="fas fa-trash"></i> 取消收藏</button>
+                                        <button class="fav-btn cart"><i class="fas fa-shopping-cart"></i> 加入购物车</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 膳食收藏 -->
+                    <div class="tab-content" id="meal-favorites-tab">
+                        <div class="content-header">
+                            <h3 class="content-title">
+                                <i class="fas fa-utensils"></i>
+                                膳食搭配收藏
+                            </h3>
+                        </div>
+                        <div class="meal-favorites-grid">
+                            <div class="meal-favorite-card">
+                                <img src="img/dish-tomato-egg.jpg" alt="西红柿炒鸡蛋" class="meal-favorite-img">
+                                <div class="meal-favorite-info">
+                                    <h4 class="meal-favorite-name">西红柿炒鸡蛋</h4>
+                                    <p class="meal-favorite-desc">营养丰富 · 色香味俱全</p>
+                                    <div class="meal-favorite-tags">
+                                        <span class="meal-tag"><i class="fas fa-apple-alt"></i> 营养均衡</span>
+                                        <span class="meal-tag"><i class="fas fa-leaf"></i> 简单易做</span>
+                                    </div>
+                                    <div class="meal-favorite-nutrition">
+                                        <div class="nutrition-item">
+                                            <span class="nutrition-label">热量</span>
+                                            <span class="nutrition-value">200-250卡</span>
+                                        </div>
+                                        <div class="nutrition-item">
+                                            <span class="nutrition-label">蛋白质</span>
+                                            <span class="nutrition-value">15-20g</span>
+                                        </div>
+                                    </div>
+                                    <div class="meal-favorite-footer">
+                                        <div class="meal-favorite-price">
+                                            <span class="price-label">¥15.00</span>
+                                            <span class="price-unit">份</span>
+                                        </div>
+                                        <div class="meal-favorite-actions">
+                                            <button class="meal-fav-btn remove"><i class="fas fa-trash"></i></button>
+                                            <button class="meal-fav-btn add-cart"><i class="fas fa-shopping-cart"></i> 加入购物车</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="meal-favorite-card">
+                                <img src="img/dish-tomato-beef-soup.jpg" alt="西红柿牛肉汤" class="meal-favorite-img">
+                                <div class="meal-favorite-info">
+                                    <h4 class="meal-favorite-name">西红柿牛肉汤</h4>
+                                    <p class="meal-favorite-desc">温胃暖身 · 增强体质</p>
+                                    <div class="meal-favorite-tags">
+                                        <span class="meal-tag"><i class="fas fa-heart"></i> 温胃暖身</span>
+                                        <span class="meal-tag"><i class="fas fa-apple-alt"></i> 营养搭配</span>
+                                    </div>
+                                    <div class="meal-favorite-nutrition">
+                                        <div class="nutrition-item">
+                                            <span class="nutrition-label">热量</span>
+                                            <span class="nutrition-value">250-300卡</span>
+                                        </div>
+                                        <div class="nutrition-item">
+                                            <span class="nutrition-label">蛋白质</span>
+                                            <span class="nutrition-value">20-25g</span>
+                                        </div>
+                                    </div>
+                                    <div class="meal-favorite-footer">
+                                        <div class="meal-favorite-price">
+                                            <span class="price-label">¥28.00</span>
+                                            <span class="price-unit">份</span>
+                                        </div>
+                                        <div class="meal-favorite-actions">
+                                            <button class="meal-fav-btn remove"><i class="fas fa-trash"></i></button>
+                                            <button class="meal-fav-btn add-cart"><i class="fas fa-shopping-cart"></i> 加入购物车</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="meal-favorite-card">
+                                <img src="img/fruit-mixed.jpg" alt="芒果燕麦牛奶" class="meal-favorite-img">
+                                <div class="meal-favorite-info">
+                                    <h4 class="meal-favorite-name">芒果燕麦牛奶</h4>
+                                    <p class="meal-favorite-desc">香甜可口 · 促进消化</p>
+                                    <div class="meal-favorite-tags">
+                                        <span class="meal-tag"><i class="fas fa-apple-alt"></i> 促进消化</span>
+                                        <span class="meal-tag"><i class="fas fa-bolt"></i> 营养丰富</span>
+                                    </div>
+                                    <div class="meal-favorite-nutrition">
+                                        <div class="nutrition-item">
+                                            <span class="nutrition-label">热量</span>
+                                            <span class="nutrition-value">180-220卡</span>
+                                        </div>
+                                        <div class="nutrition-item">
+                                            <span class="nutrition-label">维生素C</span>
+                                            <span class="nutrition-value">30-40mg</span>
+                                        </div>
+                                    </div>
+                                    <div class="meal-favorite-footer">
+                                        <div class="meal-favorite-price">
+                                            <span class="price-label">¥18.00</span>
+                                            <span class="price-unit">份</span>
+                                        </div>
+                                        <div class="meal-favorite-actions">
+                                            <button class="meal-fav-btn remove"><i class="fas fa-trash"></i></button>
+                                            <button class="meal-fav-btn add-cart"><i class="fas fa-shopping-cart"></i> 加入购物车</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 收货地址 -->
+                    <div class="tab-content" id="addresses-tab">
+                        <div class="content-header">
+                            <h3 class="content-title">
+                                <i class="fas fa-map-marker-alt"></i>
+                                收货地址
+                            </h3>
+                            <button class="add-address-btn">
+                                <i class="fas fa-plus"></i> 新增地址
+                            </button>
+                        </div>
+                        <div class="addresses-list">
+                            <div class="address-card default">
+                                <div class="address-tag">默认</div>
+                                <div class="address-info">
+                                    <div class="address-contact">
+                                        <span class="contact-name">张先生</span>
+                                        <span class="contact-phone">138****8888</span>
+                                    </div>
+                                    <p class="address-detail">海南省 海口市 龙华区 金龙路188号海口大厦1506室</p>
+                                </div>
+                                <div class="address-actions">
+                                    <button class="addr-btn"><i class="fas fa-edit"></i> 编辑</button>
+                                    <button class="addr-btn"><i class="fas fa-trash"></i> 删除</button>
+                                </div>
+                            </div>
+                            <div class="address-card">
+                                <div class="address-info">
+                                    <div class="address-contact">
+                                        <span class="contact-name">张先生</span>
+                                        <span class="contact-phone">138****8888</span>
+                                    </div>
+                                    <p class="address-detail">海南省 海口市 美兰区 海府路66号办公楼8楼</p>
+                                </div>
+                                <div class="address-actions">
+                                    <button class="addr-btn"><i class="fas fa-star"></i> 设为默认</button>
+                                    <button class="addr-btn"><i class="fas fa-edit"></i> 编辑</button>
+                                    <button class="addr-btn"><i class="fas fa-trash"></i> 删除</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 账户设置 -->
+                    <div class="tab-content" id="account-tab">
+                        <div class="content-header">
+                            <h3 class="content-title">
+                                <i class="fas fa-user-cog"></i>
+                                账户设置
+                            </h3>
+                        </div>
+                        <div class="account-form">
+                            <div class="form-group">
+                                <label class="form-label">用户名</label>
+                                <input type="text" class="form-input" value="张先生" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">昵称</label>
+                                <input type="text" class="form-input" value="热带水果爱好者">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">手机号</label>
+                                <div class="input-with-btn">
+                                    <input type="text" class="form-input" value="138****8888" readonly>
+                                    <button class="input-btn">修改</button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">邮箱</label>
+                                <div class="input-with-btn">
+                                    <input type="email" class="form-input" value="zhang***@example.com" readonly>
+                                    <button class="input-btn">修改</button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">性别</label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="gender" value="male" checked>
+                                        <span>男</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="gender" value="female">
+                                        <span>女</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">生日</label>
+                                <input type="date" class="form-input" value="1985-06-15">
+                            </div>
+                            <div class="form-actions">
+                                <button class="form-btn primary">保存修改</button>
+                                <button class="form-btn secondary">取消</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 安全中心 -->
+                    <div class="tab-content" id="security-tab">
+                        <div class="content-header">
+                            <h3 class="content-title">
+                                <i class="fas fa-shield-alt"></i>
+                                安全中心
+                            </h3>
+                        </div>
+                        <div class="security-list">
+                            <div class="security-item">
+                                <div class="security-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <div class="security-info">
+                                    <h4 class="security-title">登录密码</h4>
+                                    <p class="security-desc">定期修改密码可以提高账户安全性</p>
+                                </div>
+                                <button class="security-btn">修改</button>
+                            </div>
+                            <div class="security-item">
+                                <div class="security-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="security-info">
+                                    <h4 class="security-title">手机验证</h4>
+                                    <p class="security-desc">已绑定手机：138****8888</p>
+                                </div>
+                                <button class="security-btn">修改</button>
+                            </div>
+                            <div class="security-item">
+                                <div class="security-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="security-info">
+                                    <h4 class="security-title">邮箱验证</h4>
+                                    <p class="security-desc">已绑定邮箱：zhang***@example.com</p>
+                                </div>
+                                <button class="security-btn">修改</button>
+                            </div>
+                            <div class="security-item">
+                                <div class="security-icon">
+                                    <i class="fas fa-history"></i>
+                                </div>
+                                <div class="security-info">
+                                    <h4 class="security-title">登录记录</h4>
+                                    <p class="security-desc">最近登录：2025-12-28 09:15:00</p>
+                                </div>
+                                <button class="security-btn">查看</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="footer-container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <div class="logo-circle">
+                        <span>G</span>
+                    </div>
+                </div>
+                <p class="footer-copyright">© 2025 欢迎关注我们推荐</p>
+                <p class="footer-handle">@hnlcp</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-title">Features</h3>
+                <ul class="footer-links">
+                    <li><a href="#">产品直供</a></li>
+                    <li><a href="#">膳食搭配</a></li>
+                    <li><a href="#">产品溯源</a></li>
+                    <li><a href="#">社区交流</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-title">Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="#">帮助中心</a></li>
+                    <li><a href="#">使用指南</a></li>
+                    <li><a href="#">常见问题</a></li>
+                    <li><a href="#">资源下载</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-title">Utilities</h3>
+                <ul class="footer-links">
+                    <li><a href="#">企业服务</a></li>
+                    <li><a href="#">教育机构</a></li>
+                    <li><a href="#">政府采购</a></li>
+                    <li><a href="#">合作伙伴</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-title">About</h3>
+                <ul class="footer-links">
+                    <li><a href="#">关于我们</a></li>
+                    <li><a href="#">联系方式</a></li>
+                    <li><a href="#">隐私政策</a></li>
+                    <li><a href="#">服务条款</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 退出登录模态框 -->
+    <div class="logout-modal" id="logoutModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-sign-out-alt"></i>
+            </div>
+            <h3>退出登录</h3>
+            <p>您已成功退出登录！</p>
+        </div>
+    </div>
+
+    <!-- AOS动画库初始化 -->
+    <script src="js/aos.js"></script>
+    <script src="js/user-menu.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

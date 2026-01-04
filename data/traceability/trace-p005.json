@@ -1,0 +1,169 @@
+{
+  "productId": "p005",
+  "productName": "新鲜西红柿",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "新鲜西红柿",
+      "category": "新鲜蔬菜",
+      "origin": "海南琼海",
+      "currentPrice": 12.00,
+      "originalPrice": 16.00,
+      "specs": {
+        "weight": "约500g/份",
+        "shelfLife": "7天",
+        "storage": "常温或冷藏"
+      },
+      "description": "精选优质西红柿，色泽鲜艳，口感酸甜，富含番茄红素和维生素C。产自海南优质蔬菜基地，全程有机种植，无农药残留。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1224-005",
+      "issueDate": "2025-12-24",
+      "issuer": "海南省农产品质量安全检测中心",
+      "result": "合格",
+      "images": [
+         "img/trace/西红柿检测报告 (1).jpeg"
+      ],
+      "pdfUrl": "files/quality-report-p005.pdf",
+      "items": [
+        {
+          "name": "农药残留",
+          "standard": "≤0.5 mg/kg",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "leaf"
+        },
+        {
+          "name": "重金属（铅）",
+          "standard": "≤0.1 mg/kg",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "atom"
+        },
+        {
+          "name": "菌落总数",
+          "standard": "≤10000 CFU/g",
+          "result": "580 CFU/g",
+          "status": "合格",
+          "icon": "microscope"
+        }
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "琼海市",
+        "district": "嘉积镇",
+        "detail": "有机蔬菜种植基地",
+        "fullAddress": "海南省琼海市嘉积镇有机蔬菜种植基地",
+        "coordinates": {
+          "lng": 110.474579,
+          "lat": 19.259017
+        }
+      },
+      "climate": {
+        "type": "热带季风气候",
+        "temperature": "年均温度24°C",
+        "features": ["光照充足", "雨量充沛", "适合蔬菜生长"]
+      },
+      "soil": {
+        "type": "沙壤土",
+        "features": ["有机质丰富", "透气性好", "保水保肥"]
+      },
+      "media": [
+        {"type": "image", "url": "img/trace/西红柿种植地 (1).jpeg", "alt": "基地全景"},
+        {"type": "image", "url": "img/trace/西红柿种植地 (1).png", "alt": "西红柿大棚"},
+        {"type": "image", "url": " img/trace/西红柿种植地 (2).jpeg", "alt": "成熟西红柿"}
+      ]
+    },
+    "processingInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "琼海市",
+        "district": "嘉积镇",
+        "detail": "蔬菜配送中心",
+        "distance": "距种植基地20分钟车程"
+      },
+      "steps": [
+        {
+          "name": "采摘分拣",
+          "description": "清晨采摘，严格筛选优质产品。",
+          "icon": "check-circle"
+        },
+        {
+          "name": "清洗包装",
+          "description": "清水清洗，食品级包装。",
+          "icon": "box"
+        },
+        {
+          "name": "冷链配送",
+          "description": "全程冷链，保持新鲜。",
+          "icon": "truck-loading"
+        }
+      ],
+      "images": [
+        {"url": "img/trace/trace/西红柿种植 (1).jpeg", "alt": "采摘"},
+        {"url": "img/logistics-process.jpg", "alt": "处理"},
+        {"url": "img/logistics-package.jpg", "alt": "包装"}
+      ]
+    },
+    "productionProcess": [
+      {
+        "title": "播种育苗",
+        "date": "2024年9月",
+        "description": "选用优质种子，有机育苗。",
+        "images": ["img/process-plant-1.jpg"]
+      },
+      {
+        "title": "移栽管理",
+        "date": "2024年10月",
+        "description": "科学移栽，精心管理。",
+        "images": ["img/trace/西红柿种植 (3).jpeg"]
+      },
+      {
+        "title": "生长期",
+        "date": "2024年11月-12月",
+        "description": "定期施肥，绿色防控。",
+        "images": ["img/trace/西红柿种植 (1).jpeg", "img/trace/西红柿种植 (2).jpeg"]
+      },
+      {
+        "title": "采摘上市",
+        "date": "2024年12月-2025年1月",
+        "description": "适时采摘，新鲜上市。",
+        "images": ["img/trace/西红柿采摘上市.jpeg"]
+      }
+    ],
+    "logisticsChain": [
+      {
+        "step": "采摘",
+        "description": "清晨采摘 新鲜保证",
+        "icon": "hand-holding-seedling",
+        "image": "img/trace/西红柿采摘.jpg"
+      },
+      {
+        "step": "分拣",
+        "description": "严格分拣 品质把控",
+        "icon": "tasks",
+        "image": "img/logistics-process.jpg"
+      },
+      {
+        "step": "包装",
+        "description": "专业包装 保鲜密封",
+        "icon": "box",
+        "image": "img/logistics-package.jpg"
+      },
+      {
+        "step": "运输",
+        "description": "全程冷链 保持新鲜",
+        "icon": "truck-loading",
+        "image": "img/logistics-transport.jpg"
+      },
+      {
+        "step": "配送",
+        "description": "24小时 送达到家",
+        "icon": "shipping-fast",
+        "image": "img/trace/配送.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绿动直供</title>
+
+    <link rel="icon" href="img/icon.jpg">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/aos.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar" data-aos="fade-down" data-aos-duration="800">
+
+        <div class="logo-section">
+            <img id="logo" src="img/icon.jpg" alt="Myonlinemeals.com">
+            <h3 class="brand-title">海南农产品推荐</h3>
+        </div>
+
+        <ul>
+            <li class="item"><a href="#home">首页</a></li>
+            <li class="item"><a href="#services-container">我们提供</a></li>
+            <li class="item"><a href="#features-container">我们的特色</a></li>
+            <li class="item"><a href="#contact-container">关于我们</a></li>
+
+
+        </ul>
+
+        <!-- 用户菜单 -->
+        <div class="user-menu">
+            <div class="user-icon" id="userIcon">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="user-dropdown" id="userDropdown">
+                <a href="login.html" class="dropdown-item">
+                    <i class="fas fa-sign-in-alt"></i>
+                    <span>登录/注册</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <h1 class="h-primary" data-aos="fade-down" data-aos-duration="800" data-aos-delay="200">绿动直供——家庭膳食营养调控管家</h1>
+        <h2 data-aos="fade-down" data-aos-duration="800" data-aos-delay="400">Discover the best food & drinks in Delhi NCR</h2>
+        <p data-aos="fade-down" data-aos-duration="800" data-aos-delay="600">welcome to HaiNan and serve to you</p>
+
+        <button class="btn" data-aos="fade-down" data-aos-duration="800" data-aos-delay="800"onclick="window.location.href='shop.html'">Order Now</button>
+    </section>
+
+    <section id="services-container">
+
+        <h1 class="h-primary" data-aos="fade-down" data-aos-duration="800">我们提供</h1>
+        
+        <div class="services-carousel">
+            <button class="carousel-btn prev-btn" id="prevBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            
+            <div class="services-wrapper">
+                <div class="services">
+
+                    <div class="box" data-aos="fade-down" data-aos-duration="800" data-aos-delay="200" data-url="shop.html">
+                        <div class="image-container">
+                            <img src="img/首页产品.png" alt="Product">
+                            <div class="image-overlay">
+                                <div class="click-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer-content">
+                            <i class="fas fa-utensils icon"></i>
+                            <h1 class="secondary">精选产品，打造一站式直供</h1>
+                        </div>
+                    </div>
+                    <div class="box" data-aos="fade-down" data-aos-duration="800" data-aos-delay="400" data-url="product-detail.html?id=p001#diet">
+                        <div class="image-container">
+                            <img src="img/膳食搭配.jpg" alt="Dietary Planning">
+                            <div class="image-overlay">
+                                <div class="click-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer-content">
+                            <i class="fas fa-shopping-cart icon"></i>
+                            <h1 class="secondary">膳食营养搭配，健康生活</h1>
+                        </div>
+                    </div>
+                    <div class="box" data-aos="fade-down" data-aos-duration="800" data-aos-delay="600" data-url="product-trace.html?productId=p001">
+                        <div class="image-container">
+                            <img src="img/农产品溯源.jpg" alt="Farm Product Traceability">
+                            <div class="image-overlay">
+                                <div class="click-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer-content">
+                            <i class="fas fa-motorcycle icon"></i>
+                            <h1 class="secondary">产品溯源，透明监督</h1>
+                        </div>
+                    </div>
+                    <div class="box" data-aos="fade-down" data-aos-duration="800" data-aos-delay="800" data-url="#drinks-beverages">
+                        <div class="image-container">
+                            <img src="img/社区交流.jpg" alt="Community Exchange">
+                            <div class="image-overlay">
+                                <div class="click-arrow">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer-content">
+                            <i class="fas fa-cocktail icon"></i>
+                            <h1 class="secondary">社区交流 共享绿色成果</h1>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <button class="carousel-btn next-btn" id="nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+    </section>
+
+    <section id="features-container">
+        <h1 class="h-primary" data-aos="fade-down" data-aos-duration="800">我们的特色</h1>
+        <p class="features-subtitle" data-aos="fade-down" data-aos-duration="800" data-aos-delay="200">
+            从海南热带田园到您的餐桌，绿色直供让新鲜看得见
+        </p>
+
+        <!-- 特色1：左图集（多图）+ 右文字集 -->
+        <div class="feature-row" data-aos="fade-up" data-aos-duration="1000">
+            <div class="feature-image">
+                <div class="feature-image-grid">
+                    <img src="img/fruit/coconut-2308864_1920.jpg" alt="热带水果">
+                    <img src="img/膳食搭配.jpg" alt="新鲜蔬菜">
+                    <!-- 视频容器 -->
+                    <div class="video-container">
+                        <video id="featureVideo1" loop muted controls>
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            您的浏览器不支持视频播放
+                        </video>
+                    </div>
+                    <img src="img/handshake-4293861_1920.jpg" alt="绿色生态">
+                </div>
+            </div>
+            <div class="feature-content">
+                <h2 class="feature-main-title">源头直采 品质保证</h2>
+                <div class="feature-items">
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>产地直供</h3>
+                            <p>深入海南热带农业基地，与当地农户建立长期合作</p>
+                        </div>
+                    </div>
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>品质溯源</h3>
+                            <p>每一份食材都经过严格筛选，全程可追溯</p>
+                        </div>
+                    </div>
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>绿色生态</h3>
+                            <p>坚持有机种植，拒绝化学农药，保护生态环境</p>
+                        </div>
+                    </div>
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>农户合作</h3>
+                            <p>与500+农户建立长期合作，助力乡村振兴</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 特色2：左文字集 + 右图集（多图） -->
+        <div class="feature-row feature-row-reverse" data-aos="fade-up" data-aos-duration="1000">
+            <div class="feature-content">
+                <h2 class="feature-main-title">全程冷链 新鲜直达</h2>
+                <div class="feature-items">
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-temperature-low"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>冷链运输</h3>
+                            <p>采用先进的冷链物流系统，从采摘到配送全程保鲜</p>
+                        </div>
+                    </div>
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>24小时送达</h3>
+                            <p>最长24小时内送达，确保食材新鲜与营养</p>
+                        </div>
+                    </div>
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>专业配送</h3>
+                            <p>专业配送团队，让新鲜的食材直送到您家门口</p>
+                        </div>
+                    </div>
+                    <div class="feature-item-inline">
+                        <div class="feature-icon-small">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>品质保障</h3>
+                            <p>如有质量问题，支持无理由退换货</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-image">
+                <div class="feature-image-grid">
+                    <img src="img/fruit/palm-tree-1027984_1920.jpg" alt="采摘现场">
+                    <img src="img/highway-3392100.jpg" alt="冷链包装">
+                    <img src="img/农产品溯源.jpg" alt="冷链运输">
+                    <img src="img/basket-1770719_1920.jpg" alt="送达客户">
+                </div>
+            </div>
+        </div>
+
+        <!-- 农产品生产溯源时间线 -->
+        <div class="trace-timeline" data-aos="fade-up" data-aos-duration="1000">
+            <div class="trace-timeline-header">
+                <h2 class="feature-main-title">农产品生产全程溯源</h2>
+                <p class="trace-timeline-subtitle">
+                    用一条时间线串联从田间到餐桌的每一个关键节点，让消费者一眼看懂农产品的来龙去脉。
+                </p>
+            </div>
+
+            <div class="trace-timeline-body">
+                <!-- 种植规划 -->
+                <div class="trace-step trace-step-start" data-aos="fade-right" data-aos-delay="100">
+                    <div class="trace-step-content trace-step-content-right">
+                        <div class="trace-step-card">
+                            <img src="img/process-plant-1.jpg" alt="种植规划" class="trace-step-image">
+                            <div class="trace-step-text">
+                                <div class="trace-step-subtitle">种植规划</div>
+                                <div class="trace-step-desc">
+                                    选择<strong>通过认证的基地</strong>与地块，制定种植计划，确定品种、播种时间和<strong>用肥用药标准</strong>。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trace-line-col">
+                        <div class="trace-node trace-node-start">
+                            <div class="trace-node-inner"></div>
+                        </div>
+                        <div class="trace-line"></div>
+                    </div>
+                    <div class="trace-step-placeholder"></div>
+                </div>
+
+                <!-- 田间种植 -->
+                <div class="trace-step" data-aos="fade-left" data-aos-delay="200">
+                    <div class="trace-step-placeholder"></div>
+                    <div class="trace-line-col">
+                        <div class="trace-line"></div>
+                        <div class="trace-node">
+                            <div class="trace-node-inner"></div>
+                        </div>
+                        <div class="trace-line"></div>
+                    </div>
+                    <div class="trace-step-content trace-step-content-left">
+                        <div class="trace-step-card">
+                            <div class="trace-step-text">
+                                <div class="trace-step-subtitle">田间种植</div>
+                                <div class="trace-step-desc">
+                                    <strong>全程记录</strong>播种、浇灌、施肥、病虫害防治等作业，<strong>真实还原</strong>每一次田间管理操作。
+                                </div>
+                            </div>
+                            <img src="img/process-grow-1.jpg" alt="田间种植" class="trace-step-image">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 采收分级 -->
+                <div class="trace-step" data-aos="fade-right" data-aos-delay="300">
+                    <div class="trace-step-content trace-step-content-right">
+                        <div class="trace-step-card">
+                            <img src="img/process-harvest-1.jpg" alt="采收分级" class="trace-step-image">
+                            <div class="trace-step-text">
+                                <div class="trace-step-subtitle">采收分级</div>
+                                <div class="trace-step-desc">
+                                    到达适宜成熟度后<strong>统一采收</strong>，按大小与品质进行分级，<strong>剔除不达标果蔬</strong>，确保源头品质。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trace-line-col">
+                        <div class="trace-line"></div>
+                        <div class="trace-node">
+                            <div class="trace-node-inner"></div>
+                        </div>
+                        <div class="trace-line"></div>
+                    </div>
+                    <div class="trace-step-placeholder"></div>
+                </div>
+
+                <!-- 检测与加工 -->
+                <div class="trace-step" data-aos="fade-left" data-aos-delay="400">
+                    <div class="trace-step-placeholder"></div>
+                    <div class="trace-line-col">
+                        <div class="trace-line"></div>
+                        <div class="trace-node">
+                            <div class="trace-node-inner"></div>
+                        </div>
+                        <div class="trace-line"></div>
+                    </div>
+                    <div class="trace-step-content trace-step-content-left">
+                        <div class="trace-step-card">
+                            <div class="trace-step-text">
+                                <div class="trace-step-subtitle">检测与加工</div>
+                                <div class="trace-step-desc">
+                                    进入冷库与加工车间，完成<strong>农残检测</strong>、外观抽检与清洗包装，生成<strong>批次检测报告</strong>。
+                                </div>
+                            </div>
+                            <img src="img/process-test-1.jpg" alt="检测与加工" class="trace-step-image">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 冷链运输 -->
+                <div class="trace-step" data-aos="fade-right" data-aos-delay="500">
+                    <div class="trace-step-content trace-step-content-right">
+                        <div class="trace-step-card">
+                            <img src="img/logistics-transport.jpg" alt="冷链运输" class="trace-step-image">
+                            <div class="trace-step-text">
+                                <div class="trace-step-subtitle">冷链运输</div>
+                                <div class="trace-step-desc">
+                                    通过<strong>冷链车辆</strong>与仓网体系，将产品在低温环境中稳定运输，实现<strong>全程温度与节点可追踪</strong>。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trace-line-col">
+                        <div class="trace-line"></div>
+                        <div class="trace-node">
+                            <div class="trace-node-inner"></div>
+                        </div>
+                        <div class="trace-line"></div>
+                    </div>
+                    <div class="trace-step-placeholder"></div>
+                </div>
+
+                <!-- 到达餐桌 -->
+                <div class="trace-step trace-step-end" data-aos="fade-left" data-aos-delay="600">
+                    <div class="trace-step-placeholder"></div>
+                    <div class="trace-line-col">
+                        <div class="trace-line"></div>
+                        <div class="trace-node trace-node-end">
+                            <div class="trace-node-inner"></div>
+                        </div>
+                    </div>
+                    <div class="trace-step-content trace-step-content-left">
+                        <div class="trace-step-card">
+                            <div class="trace-step-text">
+                                <div class="trace-step-subtitle">到达餐桌</div>
+                                <div class="trace-step-desc">
+                                    每一箱产品关联唯一溯源码，消费者扫码即可查看完整生产、检测与物流链路，吃得安心更放心。
+                                </div>
+                            </div>
+                            <img src="img/logistics-deliver.jpg" alt="到达餐桌" class="trace-step-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 农业病虫害识别模块 -->
+        <div class="pest-recognition-section" data-aos="fade-up" data-aos-duration="1000">
+            <div class="pest-recognition-header" id="pestRecognitionHeader">
+                <h2 class="feature-main-title">
+                    <i class="fas fa-microscope"></i>
+                    农业病虫害识别
+                </h2>
+                <button class="toggle-btn" id="pestToggleBtn">
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+            
+            <div class="pest-recognition-content" id="pestRecognitionContent">
+                <div class="pest-recognition-inner">
+                    <!-- 左侧：病虫害示例 -->
+                    <div class="pest-examples">
+                        <h3 class="pest-examples-title">常见病虫害</h3>
+                        <div class="pest-cards">
+                            <div class="pest-card" data-pest-id="p003" onclick="window.location.href='pest-detail.html?id=p003'">
+                                <div class="pest-card-image">
+                                    <img src="img/disease/椰心叶甲 (1).jpeg" alt="椰心叶甲">
+                                </div>
+                                <div class="pest-card-info">
+                                    <h4>椰心叶甲</h4>
+                                    <p>严重危害棕榈科植物</p>
+                                </div>
+                            </div>
+                            <div class="pest-card" data-pest-id="p001" onclick="window.location.href='pest-detail.html?id=p001'">
+                                <div class="pest-card-image">
+                                    <img src="img/disease/芒果炭疽病 (1).jpeg" alt="芒果炭疽病">
+                                </div>
+                                <div class="pest-card-info">
+                                    <h4>芒果炭疽病</h4>
+                                    <p>影响芒果品质和产量</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 右侧：上传识别 -->
+                    <div class="pest-upload">
+                        <h3 class="pest-upload-title">智能识别</h3>
+                        <div class="upload-area" id="uploadArea">
+                            <div class="upload-icon">
+                                <i class="fas fa-qrcode"></i>
+                            </div>
+                            <p class="upload-text">点击上传病虫害图片</p>
+                            <p class="upload-hint">支持 JPG、PNG 格式</p>
+                            <input type="file" id="pestImageInput" accept="image/*" style="display: none;">
+                        </div>
+                        <div class="upload-preview" id="uploadPreview" style="display: none;">
+                            <img id="previewImage" src="" alt="预览图片">
+                            <div class="preview-overlay">
+                                <div class="loading-spinner">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                    <p>正在识别中...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="contact-container">
+
+        <h1 class="h-primary" data-aos="fade-down" data-aos-duration="800">关于我们</h1>
+        
+        <!-- 关于我们内容区域 -->
+        <div class="about-content" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+            
+            <!-- 公司简介 -->
+            <div class="about-section">
+                <div class="about-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h2 class="about-title">我们的使命</h2>
+                <p class="about-text">
+                    我们致力于搭建从海南热带田园到您餐桌的绿色通道，让新鲜看得见、吃得放心。通过源头直采、冷链直送，为每一位消费者带来真正的田园新鲜体验。
+                </p>
+            </div>
+
+            <!-- 核心价值观 -->
+            <div class="about-values">
+                <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>品质保障</h3>
+                    <p>从源头严控，每一份食材都经过严格筛选，确保新鲜安全</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="value-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>助农共赢</h3>
+                    <p>与500+农户建立长期合作，共同推动乡村振兴事业</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="value-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>绿色生态</h3>
+                    <p>坚持有机种植，拒绝化学农药，保护生态环境</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="value-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>快速配送</h3>
+                    <p>24小时内送达，全程冷链保鲜，确保食材营养不流失</p>
+                </div>
+            </div>
+
+            <!-- 联系信息 -->
+            <div class="about-contact">
+                <h2 class="about-title" data-aos="fade-up">联系我们</h2>
+                <div class="contact-info-grid" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>邮箱</h4>
+                            <p>contact@hnlcp.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>电话</h4>
+                            <p>400-888-9999</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>地址</h4>
+                            <p>海南省海口市龙华区</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>工作时间</h4>
+                            <p>周一至周日 8:00-22:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 页脚板块 -->
+    <footer id="footer-container">
+        <div class="footer-content">
+            <!-- Logo和版权信息 -->
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <div class="logo-circle">
+                        <span>G</span>
+                    </div>
+                </div>
+                <p class="footer-copyright">© 2025 欢迎关注我们推荐</p>
+                <p class="footer-handle">@hnlcp</p>
+            </div>
+
+            <!-- Features列 -->
+            <div class="footer-column">
+                <h3 class="footer-title">Features</h3>
+                <ul class="footer-links">
+                    <li><a href="#">产品直供</a></li>
+                    <li><a href="#">膳食搭配</a></li>
+                    <li><a href="#">产品溯源</a></li>
+                    <li><a href="#">社区交流</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources列 -->
+            <div class="footer-column">
+                <h3 class="footer-title">Resources</h3>
+                <ul class="footer-links">
+                    <li><a href="#">帮助中心</a></li>
+                    <li><a href="#">使用指南</a></li>
+                    <li><a href="#">常见问题</a></li>
+                    <li><a href="#">资源下载</a></li>
+                </ul>
+            </div>
+
+            <!-- Utilities列 -->
+            <div class="footer-column">
+                <h3 class="footer-title">Utilities</h3>
+                <ul class="footer-links">
+                    <li><a href="#">企业服务</a></li>
+                    <li><a href="#">教育机构</a></li>
+                    <li><a href="#">政府采购</a></li>
+                    <li><a href="#">合作伙伴</a></li>
+                </ul>
+            </div>
+
+            <!-- About列 -->
+            <div class="footer-column">
+                <h3 class="footer-title">About</h3>
+                <ul class="footer-links">
+                    <li><a href="#">关于我们</a></li>
+                    <li><a href="#">联系方式</a></li>
+                    <li><a href="#">隐私政策</a></li>
+                    <li><a href="#">服务条款</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- AOS动画库初始化 -->
+    <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- 病虫害识别模块脚本 -->
+    <script src="js/pest-recognition.js"></script>
+
+    <!-- 退出登录模态框 -->
+    <div class="logout-modal" id="logoutModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-sign-out-alt"></i>
+            </div>
+            <h3>退出登录</h3>
+            <p>您已成功退出登录！</p>
+        </div>
+    </div>
+
+    <!-- 用户菜单交互脚本 -->
+    <script src="js/user-menu.js"></script>
+</body>
+
+</html>

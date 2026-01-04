@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录注册 - 绿动直供</title>
+    <link rel="icon" href="img/icon.jpg">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            overflow: hidden;
+        }
+
+        .login-container {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* 左侧区域 */
+        .left-section {
+            width: 60%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 视频背景 */
+        .video-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 1;
+        }
+
+        /* 视频遮罩 */
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 2;
+        }
+
+        /* 左侧内容 */
+        .left-content {
+            position: relative;
+            z-index: 3;
+            color: white;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+        }
+
+        /* 系统特点 */
+        .features {
+            margin-top: 50px;
+            position: relative;
+            /* 以右侧区域为中心进行旋转 */
+            perspective: 1000px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            opacity: 0;
+            transform-origin: right center;
+            animation: rotateIn 1.5s ease forwards;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* 不同特点项的旋转角度和延迟 */
+        .feature-item:nth-child(1) {
+            animation-delay: 0.2s;
+            animation-duration: 1.2s;
+        }
+
+        .feature-item:nth-child(2) {
+            animation-delay: 0.5s;
+            animation-duration: 1.4s;
+        }
+
+        .feature-item:nth-child(3) {
+            animation-delay: 0.8s;
+            animation-duration: 1.6s;
+        }
+
+        .feature-item:nth-child(4) {
+            animation-delay: 1.1s;
+            animation-duration: 1.8s;
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 28px;
+            animation: rotate 4s linear infinite;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .feature-content h3 {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .feature-content p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* 右侧区域 */
+        .right-section {
+            width: 40%;
+            background: white;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: -5px 0 25px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 表单容器 */
+        .form-container {
+            max-width: 400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .logo-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo-section img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        .logo-section h1 {
+            font-size: 28px;
+            color: #333;
+            margin: 0;
+        }
+
+        .logo-section p {
+            color: #666;
+            margin: 5px 0 0 0;
+        }
+
+        /* 表单切换 */
+        .form-tabs {
+            display: flex;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 15px 0;
+            background: none;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            color: #666;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn.active {
+            color: #6CBEDE;
+            border-bottom: 2px solid #6CBEDE;
+        }
+
+        /* 表单样式 */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #6CBEDE;
+            box-shadow: 0 0 0 3px rgba(108, 190, 222, 0.1);
+        }
+
+        /* 密码显示切换 */
+        .password-input {
+            position: relative;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #666;
+        }
+
+        /* 记住我和忘记密码 */
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+        }
+
+        .remember-me input {
+            margin-right: 8px;
+        }
+
+        .forgot-password {
+            color: #6CBEDE;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .forgot-password:hover {
+            text-decoration: underline;
+        }
+
+        /* 登录内容样式 */
+        .login-content {
+            display: none;
+        }
+
+        .login-content.active {
+            display: block;
+        }
+
+        /* 验证码输入组样式 */
+        .code-input-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .send-code-btn {
+            padding: 12px 20px;
+            background: transparent;
+            border: 2px solid #4DA8DA;
+            border-radius: 8px;
+            color: #4DA8DA;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .send-code-btn:hover {
+            background: #4DA8DA;
+            color: white;
+            transform: translateY(-1px);
+        }
+
+        .send-code-btn:disabled {
+            background: #6c757d;
+            border-color: #6c757d;
+            color: white;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* 微信登录样式 */
+        .wechat-login-container {
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        .wechat-qr-code {
+            margin-bottom: 15px;
+        }
+
+        .wechat-hint {
+            color: #666;
+            margin: 0;
+        }
+
+        /* 按钮样式 */
+        .btn-primary {
+            width: 100%;
+            padding: 15px;
+            background: transparent;
+            border: 2px solid #6CBEDE;
+            border-radius: 8px;
+            color: #6CBEDE;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background: #4DA8DA;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(77, 168, 218, 0.3);
+        }
+
+        /* 分隔线 */
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 30px 0;
+        }
+
+        .divider::before, .divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #e0e0e0;
+        }
+
+        .divider-text {
+            padding: 0 15px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* 第三方登录 - 现在用于切换登录方式 */
+        .social-login {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .social-btn {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #6CBEDE;
+            border-radius: 8px;
+            background: transparent;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: #6CBEDE;
+        }
+
+        .social-btn:hover {
+            background: rgba(108, 190, 222, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .social-btn.active {
+            border-width: 3px;
+            font-weight: bold;
+        }
+
+        /* 注册提示 */
+        .register-prompt {
+            text-align: center;
+            color: #666;
+        }
+
+        .register-prompt a {
+            color: #6CBEDE;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .register-prompt a:hover {
+            text-decoration: underline;
+        }
+
+        /* 动态图片轮播背景样式 */
+        .dynamic-bg-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .dynamic-bg-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 2s ease-in-out;
+            filter: brightness(0.6);
+        }
+
+        .dynamic-bg-slide.active {
+            opacity: 1;
+        }
+
+        /* 遮罩层 */
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 2;
+        }
+
+        /* Logo和文字样式 */
+        .logo-section {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+            z-index: 4;
+            margin-top: 40px;
+        }
+
+        .logo-section img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            border: 3px solid white;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+
+        .logo-section h1 {
+            font-size: 32px;
+            color: white;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+            font-weight: 700;
+        }
+
+        .logo-section p {
+            color: white;
+            margin: 5px 0 0 0;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+            font-size: 16px;
+        }
+
+        /* 动画效果 */
+        /* 旋转进入动画 */
+        @keyframes rotateIn {
+            from {
+                opacity: 0;
+                transform: rotateY(-90deg) scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: rotateY(0deg) scale(1);
+            }
+        }
+
+        /* 旋转动画 */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* 弹跳动画 */
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* 浮动动画 */
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* 为特点项添加悬浮效果 */
+        .feature-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .btn-primary:hover {
+            background: #6CBEDE;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(108, 190, 222, 0.3);
+            animation: bounce 0.3s ease;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 992px) {
+            .login-container {
+                flex-direction: column;
+            }
+
+            .left-section, .right-section {
+                width: 100%;
+            }
+
+            .left-section {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <!-- 左侧区域 -->
+        <div class="left-section">
+            <!-- 本地动态图片轮播背景 -->
+            <div class="dynamic-bg-container">
+                <div class="dynamic-bg-slide" style="background-image: url('img/fruit/fruit-2280106_1920.jpg');"></div>
+                <div class="dynamic-bg-slide" style="background-image: url('img/fruit/mango-1702898_1920.jpg');"></div>
+                <div class="dynamic-bg-slide" style="background-image: url('img/fruit/coconut-2308864_1920.jpg');"></div>
+                <div class="dynamic-bg-slide" style="background-image: url('img/fruit/pineapple-2454379_1920.jpg');"></div>
+            </div>
+            
+            <!-- 遮罩层 -->
+            <div class="video-overlay"></div>
+            
+            <!-- 左侧内容 -->
+            <div class="left-content">
+                <div class="logo-section">
+                    <img src="img/icon.jpg" alt="绿动直供" class="logo">
+                    <h1>绿动直供</h1>
+                </div>
+                
+                <div class="features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>源头直采 · 品质保证</h3>
+                            <p>深入海南热带农业基地，与当地农户建立长期合作，确保每一份食材新鲜直达</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>全程溯源 · 安全透明</h3>
+                            <p>从种植到餐桌的全流程追溯体系，有机认证，让您吃得安心更放心</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>冷链配送 · 新鲜直达</h3>
+                            <p>采用先进的冷链物流系统，24小时内送达，确保食材新鲜与营养不流失</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>营养搭配 · 健康生活</h3>
+                            <p>专业营养师定制膳食方案，为您和家人提供科学健康的饮食建议</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 右侧区域 -->
+        <div class="right-section">
+            <div class="form-container">
+                <!-- 表单切换 -->
+                <div class="form-tabs">
+                    <button class="tab-btn active" data-tab="login">登录</button>
+                    <button class="tab-btn" data-tab="register">注册</button>
+                </div>
+                
+                <!-- 登录表单 -->
+                <form id="loginForm">
+                    <!-- 登录表单内容 - 动态切换 -->
+                    <div class="login-content active" id="defaultLogin">
+                        <div class="form-group">
+                            <label for="loginUsername">用户名/邮箱</label>
+                            <input type="text" id="loginUsername" class="form-control" placeholder="请输入用户名或邮箱" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loginPassword">密码</label>
+                            <div class="password-input">
+                                <input type="password" id="loginPassword" class="form-control" placeholder="请输入密码" required>
+                                <i class="fas fa-eye password-toggle" onclick="togglePassword('loginPassword', this)"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-options">
+                            <div class="remember-me">
+                                <input type="checkbox" id="rememberMe">
+                                <label for="rememberMe">记住我</label>
+                            </div>
+                            <a href="#" class="forgot-password">忘记密码？</a>
+                        </div>
+                    </div>
+                    
+                    <!-- 邮箱登录内容 -->
+                    <div class="login-content" id="emailLogin">
+                        <div class="form-group">
+                            <label for="email">邮箱</label>
+                            <input type="email" id="email" class="form-control" placeholder="请输入邮箱" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="emailCode">验证码</label>
+                            <div class="code-input-group">
+                                <input type="text" id="emailCode" class="form-control" placeholder="请输入验证码" required>
+                                <button type="button" class="send-code-btn" id="sendEmailCode">获取验证码</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 短信登录内容 -->
+                    <div class="login-content" id="smsLogin">
+                        <div class="form-group">
+                            <label for="phone">手机号码</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="请输入手机号码" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="smsCode">验证码</label>
+                            <div class="code-input-group">
+                                <input type="text" id="smsCode" class="form-control" placeholder="请输入验证码" required>
+                                <button type="button" class="send-code-btn" id="sendSmsCode">获取验证码</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 微信登录内容 -->
+                    <div class="login-content" id="wechatLogin">
+                        <div class="wechat-login-container">
+                            <div class="wechat-qr-code">
+                                <i class="fas fa-qrcode" style="font-size: 120px; color: #6CBEDE;"></i>
+                            </div>
+                            <p class="wechat-hint">使用微信扫描二维码登录</p>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">登录</button>
+                    
+                    <div class="divider">
+                        <span class="divider-text">或使用以下方式登录</span>
+                    </div>
+                    
+                    <div class="social-login">
+                        <button type="button" class="social-btn active" data-method="default">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <button type="button" class="social-btn" data-method="email">
+                            <i class="fas fa-envelope"></i>
+                        </button>
+                        <button type="button" class="social-btn" data-method="sms">
+                            <i class="fas fa-mobile-alt"></i>
+                        </button>
+                        <button type="button" class="social-btn" data-method="wechat">
+                            <i class="fab fa-weixin"></i>
+                        </button>
+                    </div>
+                </form>
+                
+                <!-- 注册表单 -->
+                <form id="registerForm" style="display: none;">
+                    <div class="form-group">
+                        <label for="registerUsername">用户名</label>
+                        <input type="text" id="registerUsername" class="form-control" placeholder="请输入用户名" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerEmail">邮箱</label>
+                        <input type="email" id="registerEmail" class="form-control" placeholder="请输入邮箱" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerPassword">密码</label>
+                        <div class="password-input">
+                            <input type="password" id="registerPassword" class="form-control" placeholder="请输入密码（至少6位）" required minlength="6">
+                            <i class="fas fa-eye password-toggle" onclick="togglePassword('registerPassword', this)"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerConfirmPassword">确认密码</label>
+                        <div class="password-input">
+                            <input type="password" id="registerConfirmPassword" class="form-control" placeholder="请确认密码" required>
+                            <i class="fas fa-eye password-toggle" onclick="togglePassword('registerConfirmPassword', this)"></i>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">注册</button>
+                    
+                    <div class="divider">
+                        <span class="divider-text">或使用以下方式注册</span>
+                    </div>
+                    
+                    <div class="social-login">
+                        <button type="button" class="social-btn">
+                            <i class="fab fa-weixin"></i>
+                        </button>
+                        <button type="button" class="social-btn">
+                            <i class="fab fa-weibo"></i>
+                        </button>
+                        <button type="button" class="social-btn">
+                            <i class="fab fa-qq"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <!-- JavaScript -->
+    <script>
+        // 页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('登录页面加载完成');
+        });
+        
+        // 表单切换
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tab = btn.dataset.tab;
+                
+                // 更新按钮状态
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // 切换表单
+                if (tab === 'login') {
+                    document.getElementById('loginForm').style.display = 'block';
+                    document.getElementById('registerForm').style.display = 'none';
+                } else {
+                    document.getElementById('loginForm').style.display = 'none';
+                    document.getElementById('registerForm').style.display = 'block';
+                }
+            });
+        });
+        
+        // 密码显示切换
+        function togglePassword(inputId, icon) {
+            const input = document.getElementById(inputId);
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.remove('fa-eye');
+                icon.classList.add('fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.classList.remove('fa-eye-slash');
+                icon.classList.add('fa-eye');
+            }
+        }
+        
+        // 登录方式切换 - 通过下方图标按钮
+        document.querySelectorAll('.social-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const method = btn.dataset.method;
+                
+                // 更新按钮状态
+                document.querySelectorAll('.social-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // 切换登录内容
+                document.querySelectorAll('.login-content').forEach(content => {
+                    content.classList.remove('active');
+                });
+                document.getElementById(method + 'Login').classList.add('active');
+            });
+        });
+        
+        // 验证码倒计时功能
+        function startCountdown(button) {
+            let countdown = 60;
+            button.disabled = true;
+            button.textContent = `${countdown}s后重发`;
+            
+            const timer = setInterval(() => {
+                countdown--;
+                button.textContent = `${countdown}s后重发`;
+                
+                if (countdown <= 0) {
+                    clearInterval(timer);
+                    button.disabled = false;
+                    button.textContent = '获取验证码';
+                }
+            }, 1000);
+        }
+        
+        // 发送邮箱验证码
+        document.getElementById('sendEmailCode').addEventListener('click', function() {
+            const email = document.getElementById('email').value;
+            
+            if (!email) {
+                alert('请先输入邮箱');
+                return;
+            }
+            
+            // 前端验证邮箱格式
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('请输入有效的邮箱地址');
+                return;
+            }
+            
+            // 预留后端发送验证码接口调用
+            console.log('发送邮箱验证码:', { email });
+            
+            // 启动倒计时
+            startCountdown(this);
+        });
+        
+        // 发送短信验证码
+        document.getElementById('sendSmsCode').addEventListener('click', function() {
+            const phone = document.getElementById('phone').value;
+            
+            if (!phone) {
+                alert('请先输入手机号码');
+                return;
+            }
+            
+            // 前端验证手机号格式
+            const phoneRegex = /^1[3-9]\d{9}$/;
+            if (!phoneRegex.test(phone)) {
+                alert('请输入有效的手机号码');
+                return;
+            }
+            
+            // 预留后端发送验证码接口调用
+            console.log('发送短信验证码:', { phone });
+            
+            // 启动倒计时
+            startCountdown(this);
+        });
+        
+        // 登录表单提交
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 获取当前激活的登录内容
+            const activeContent = document.querySelector('.login-content.active');
+            let loginData = {};
+            
+            // 根据不同登录方式获取数据
+            if (activeContent.id === 'defaultLogin') {
+                const username = document.getElementById('loginUsername').value;
+                const password = document.getElementById('loginPassword').value;
+                const rememberMe = document.getElementById('rememberMe').checked;
+                
+                // 前端验证
+                if (!username || !password) {
+                    alert('请输入用户名和密码');
+                    return;
+                }
+                
+                loginData = { method: 'default', username, password, rememberMe };
+            } else if (activeContent.id === 'emailLogin') {
+                const email = document.getElementById('email').value;
+                const code = document.getElementById('emailCode').value;
+                
+                if (!email || !code) {
+                    alert('请输入邮箱和验证码');
+                    return;
+                }
+                
+                loginData = { method: 'email', email, code };
+            } else if (activeContent.id === 'smsLogin') {
+                const phone = document.getElementById('phone').value;
+                const code = document.getElementById('smsCode').value;
+                
+                if (!phone || !code) {
+                    alert('请输入手机号码和验证码');
+                    return;
+                }
+                
+                loginData = { method: 'sms', phone, code };
+            } else if (activeContent.id === 'wechatLogin') {
+                alert('微信登录功能开发中');
+                return;
+            }
+            
+            // 预留后端接口调用（暂时模拟成功）
+            console.log('登录请求:', loginData);
+            
+            // 模拟登录成功，跳转到首页
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 1000);
+        });
+        
+        // 注册表单提交
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('registerUsername').value;
+            const email = document.getElementById('registerEmail').value;
+            const password = document.getElementById('registerPassword').value;
+            const confirmPassword = document.getElementById('registerConfirmPassword').value;
+            
+            // 前端验证
+            if (!username || !email || !password || !confirmPassword) {
+                alert('请填写所有必填字段');
+                return;
+            }
+            
+            if (password !== confirmPassword) {
+                alert('两次输入的密码不一致');
+                return;
+            }
+            
+            if (password.length < 6) {
+                alert('密码长度不能少于6位');
+                return;
+            }
+            
+            // 预留后端接口调用（暂时模拟成功）
+            console.log('注册请求:', { username, email, password });
+            
+            // 模拟注册成功，跳转到首页
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 1000);
+        });
+        
+        // 本地动态图片轮播功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.dynamic-bg-slide');
+            let currentSlide = 0;
+            const slideInterval = 4000;
+            
+            // 初始化第一张幻灯片
+            slides[0].classList.add('active');
+            
+            // 自动轮播函数
+            function startSlideShow() {
+                setInterval(() => {
+                    // 移除当前幻灯片的active类
+                    slides[currentSlide].classList.remove('active');
+                    
+                    // 计算下一张幻灯片的索引
+                    currentSlide = (currentSlide + 1) % slides.length;
+                    
+                    // 添加active类到下一张幻灯片
+                    slides[currentSlide].classList.add('active');
+                }, slideInterval);
+            }
+            
+            // 启动轮播
+            startSlideShow();
+        });
+        
+        // 确保登录方式图标正确对应
+        document.addEventListener('DOMContentLoaded', function() {
+            const socialBtns = document.querySelectorAll('.social-btn');
+            socialBtns.forEach(btn => {
+                const method = btn.dataset.method;
+                const icon = btn.querySelector('i');
+                if (icon) {
+                    // 移除所有现有图标类
+                    icon.className = '';
+                    
+                    // 根据方法设置正确图标
+                    if (method === 'default') {
+                        // 默认登录 - 用户图标
+                        icon.classList.add('fas', 'fa-user');
+                    } else if (method === 'email') {
+                        // 邮箱登录 - 邮件图标
+                        icon.classList.add('fas', 'fa-envelope');
+                    } else if (method === 'sms') {
+                        // 短信登录 - 手机图标
+                        icon.classList.add('fas', 'fa-mobile-alt');
+                    } else if (method === 'wechat') {
+                        // 微信登录 - 微信图标
+                        icon.classList.add('fas', 'fa-weixin');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

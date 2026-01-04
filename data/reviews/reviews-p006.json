@@ -1,0 +1,21 @@
+{
+  "productId": "p006",
+  "productName": "有机黄瓜",
+  "summary": {
+    "averageRating": 4.9,
+    "totalReviews": 1680,
+    "goodRatePercent": 93,
+    "ratingDistribution": {"5star": 1420, "4star": 150, "3star": 70, "2star": 25, "1star": 15}
+  },
+  "tags": [
+    {"text": "脆嫩多汁", "count": 480},
+    {"text": "有机无农残", "count": 520},
+    {"text": "口感清爽", "count": 420},
+    {"text": "新鲜度高", "count": 380}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u104", "userName": "沙拉达人", "rating": 5, "date": "2025-12-26", "content": "黄瓜很脆，做沙拉特别好吃，有机的很放心。", "images": [], "helpful": 22, "reply": null},
+    {"id": "r002", "userId": "u105", "userName": "jd_user789", "rating": 5, "date": "2025-12-24", "content": "个头均匀，无农药残留，低热量减肥好选择！", "images": [], "helpful": 19, "reply": null},
+    {"id": "r003", "userId": "u106", "userName": "养生专家", "rating": 5, "date": "2025-12-21", "content": "水分充足，清脆爽口，夏天必备！", "images": [], "helpful": 16, "reply": null}
+  ]
+}

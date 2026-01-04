@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车 - 绿动直供</title>
+    
+    <link rel="icon" href="img/icon.jpg">
+    
+    <!-- 第三方库 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    
+    <!-- 购物车专属样式 -->
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="top-left">
+                <a href="index.html" class="link">返回首页</a>
+                <span class="divider">|</span>
+                <a href="shop.html" class="link">继续购物</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">我的订单</a>
+            </div>
+            <div class="top-right">
+                <a href="#" class="link">登录</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">注册</a>
+                <span class="divider">|</span>
+                <a href="cart.html" class="link active"><i class="fas fa-shopping-cart"></i> 购物车 <span class="cart-count" id="topCartCount">0</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 面包屑导航 -->
+    <div class="breadcrumb-wrapper">
+        <div class="container breadcrumb-container">
+            <div class="breadcrumb">
+                <a href="index.html">首页</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="shop.html">商城</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>购物车</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 购物车主体内容 -->
+    <div class="cart-wrapper">
+        <div class="container">
+            <div class="cart-layout">
+                <!-- 左侧：购物车商品列表 -->
+                <div class="cart-left">
+                    <div class="cart-header">
+                        <h2 class="cart-title">
+                            <i class="fas fa-shopping-cart"></i>
+                            购物车
+                        </h2>
+                        <div class="cart-actions">
+                            <button class="btn-select-all" id="selectAllBtn">
+                                <i class="fas fa-check-square"></i>
+                                全选
+                            </button>
+                            <button class="btn-delete-selected" id="deleteSelectedBtn">
+                                <i class="fas fa-trash-alt"></i>
+                                删除选中
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- 购物车为空提示 -->
+                    <div class="cart-empty" id="cartEmpty" style="display: none;">
+                        <div class="empty-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>您的购物车还是空的</h3>
+                        <p>快去挑选新鲜的农产品吧！</p>
+                        <a href="shop.html" class="btn-go-shopping">
+                            <i class="fas fa-arrow-left"></i>
+                            去购物
+                        </a>
+                    </div>
+
+                    <!-- 购物车商品列表 -->
+                    <div class="cart-items" id="cartItems">
+                        <!-- 商品项将通过JavaScript动态渲染 -->
+                    </div>
+                </div>
+
+                <!-- 右侧：结算区域 -->
+                <div class="cart-right">
+                    <div class="checkout-panel">
+                        <!-- 优惠券区域 -->
+                        <div class="coupon-section">
+                            <div class="section-title">
+                                <i class="fas fa-ticket-alt"></i>
+                                优惠券
+                            </div>
+                            <div class="coupon-input-group">
+                                <input type="text" class="coupon-input" placeholder="输入优惠券码" id="couponCode">
+                                <button class="btn-apply-coupon" id="applyCouponBtn">使用</button>
+                            </div>
+                            <div class="coupon-list" id="couponList">
+                                <div class="coupon-item">
+                                    <div class="coupon-info">
+                                        <span class="coupon-name">新人专享券</span>
+                                        <span class="coupon-value">满99减10</span>
+                                    </div>
+                                    <button class="btn-use-coupon">使用</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 价格明细 -->
+                        <div class="price-summary">
+                            <div class="summary-item">
+                                <span class="label">商品总额</span>
+                                <span class="value" id="subtotal">¥0.00</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="label">运费</span>
+                                <span class="value" id="shipping">¥0.00</span>
+                            </div>
+                            <div class="summary-item discount" id="discountRow" style="display: none;">
+                                <span class="label">优惠券</span>
+                                <span class="value" id="discount">-¥0.00</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-item total">
+                                <span class="label">合计</span>
+                                <span class="value" id="total">¥0.00</span>
+                            </div>
+                        </div>
+
+                        <!-- 结算按钮 -->
+                        <div class="checkout-actions">
+                            <button class="btn-checkout" id="checkoutBtn">
+                                <i class="fas fa-credit-card"></i>
+                                去结算
+                            </button>
+                            <p class="checkout-note">
+                                <i class="fas fa-shield-alt"></i>
+                                安全支付 · 7天无理由退货
+                            </p>
+                        </div>
+
+                        <!-- 推荐商品 -->
+                        <div class="recommend-section">
+                            <div class="section-title">
+                                <i class="fas fa-thumbs-up"></i>
+                                为您推荐
+                            </div>
+                            <div class="recommend-list" id="recommendList">
+                                <!-- 推荐商品将通过JavaScript动态渲染 -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="cart-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于我们</h3>
+                    <ul>
+                        <li><a href="#">公司简介</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">合作伙伴</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>客户服务</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">常见问题</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>支付方式</h3>
+                    <ul>
+                        <li><a href="#">在线支付</a></li>
+                        <li><a href="#">货到付款</a></li>
+                        <li><a href="#">分期付款</a></li>
+                        <li><a href="#">企业采购</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column contact">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-phone"></i> 400-888-9999</p>
+                    <p><i class="fas fa-envelope"></i> service@hnlcp.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 海南省海口市龙华区</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 绿动直供 - 家庭膳食营养调控专家 | 热带农产品专业供应商</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 购物车专属脚本 -->
+    <script src="js/cart.js"></script>
+</body>
+</html>

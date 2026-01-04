@@ -1,0 +1,21 @@
+{
+  "productId": "p003",
+  "productName": "红心火龙果",
+  "summary": {
+    "averageRating": 4.7,
+    "totalReviews": 980,
+    "goodRatePercent": 88,
+    "ratingDistribution": {"5star": 750, "4star": 130, "3star": 60, "2star": 25, "1star": 15}
+  },
+  "tags": [
+    {"text": "低糖健康", "count": 280},
+    {"text": "营养丰富", "count": 320},
+    {"text": "口感细腻", "count": 260},
+    {"text": "包装精美", "count": 180}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u44444", "userName": "减肥小能手", "rating": 5, "date": "2025-12-24", "content": "火龙果很甜但不腻，低糖健康，减肥期间的最爱！", "images": [], "helpful": 16, "reply": null},
+    {"id": "r002", "userId": "u55555", "userName": "水果控", "rating": 5, "date": "2025-12-22", "content": "颜色鲜艳，果肉饱满，花青素含量高，美容养颜。", "images": [], "helpful": 14, "reply": null},
+    {"id": "r003", "userId": "u66666", "userName": "健康生活家", "rating": 4, "date": "2025-12-19", "content": "品质不错，有一个有点生，其他都很好。", "images": [], "helpful": 8, "reply": {"content": "感谢反馈，我们会加强品控。", "date": "2025-12-20"}}
+  ]
+}

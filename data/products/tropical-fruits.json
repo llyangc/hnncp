@@ -1,0 +1,94 @@
+{
+  "category": "tropical-fruits",
+  "categoryName": "热带水果",
+  "updateTime": "2025-12-25",
+  "products": [
+    {
+      "id": "p001",
+      "name": "海南贵妃芒果",
+      "description": "新鲜直采 · 香甜多汁 · 5斤装",
+      "price": 68.00,
+      "originalPrice": 98.00,
+      "image": "img/product-mango.jpg",
+      "badge": "hot",
+      "nutrition": [
+        {"icon": "heart", "text": "维生素C"},
+        {"icon": "heartbeat", "text": "膳食纤维"}
+      ],
+      "sourceType": "origin",
+      "merchant": {
+        "name": "海南三亚热带水果种植基地",
+        "id": "m001",
+        "rating": 4.9,
+        "sales": 12580
+      },
+      "stock": 998,
+      "unit": "份"
+    },
+    {
+      "id": "p002",
+      "name": "海南新鲜椰青",
+      "description": "椰香浓郁 · 清凉解渴 · 6个装",
+      "price": 58.00,
+      "originalPrice": 78.00,
+      "image": "img/product-coconut.jpg",
+      "badge": "new",
+      "nutrition": [
+        {"icon": "tint", "text": "天然椰汁"},
+        {"icon": "heartbeat", "text": "矿物质"}
+      ],
+      "sourceType": "agent",
+      "merchant": {
+        "name": "椰风热带农产品专营店",
+        "id": "m002",
+        "rating": 4.8,
+        "sales": 8650
+      },
+      "stock": 520,
+      "unit": "份"
+    },
+    {
+      "id": "p003",
+      "name": "红心火龙果",
+      "description": "营养丰富 · 低糖低脂 · 4斤装",
+      "price": 45.00,
+      "originalPrice": 65.00,
+      "image": "img/product-dragon-fruit.jpg",
+      "badge": "discount",
+      "nutrition": [
+        {"icon": "apple-alt", "text": "低糖"},
+        {"icon": "heart", "text": "花青素"}
+      ],
+      "sourceType": "seller",
+      "merchant": {
+        "name": "绿野鲜果汇",
+        "id": "m003",
+        "rating": 4.7,
+        "sales": 5420
+      },
+      "stock": 350,
+      "unit": "份"
+    },
+    {
+      "id": "p004",
+      "name": "海南红心木瓜",
+      "description": "香甜软糯 · 助消化 · 3斤装",
+      "price": 38.00,
+      "originalPrice": 52.00,
+      "image": "img/product-papaya.jpg",
+      "badge": "organic",
+      "nutrition": [
+        {"icon": "leaf", "text": "木瓜酶"},
+        {"icon": "heartbeat", "text": "维生素A"}
+      ],
+      "merchant": {
+        "name": "热带果园直供店",
+        "id": "m004",
+        "rating": 4.9,
+        "sales": 9870
+      },
+      "stock": 680,
+      "unit": "份"
+    }
+  ]
+}

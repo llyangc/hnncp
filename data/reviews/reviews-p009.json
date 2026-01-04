@@ -1,0 +1,21 @@
+{
+  "productId": "p009",
+  "productName": "广西香蕉",
+  "summary": {
+    "averageRating": 4.7,
+    "totalReviews": 1320,
+    "goodRatePercent": 87,
+    "ratingDistribution": {"5star": 1000, "4star": 180, "3star": 80, "2star": 40, "1star": 20}
+  },
+  "tags": [
+    {"text": "软糯香甜", "count": 450},
+    {"text": "当季新鲜", "count": 380},
+    {"text": "性价比高", "count": 320},
+    {"text": "包装完好", "count": 280}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u113", "userName": "香蕉爱好者", "rating": 5, "date": "2025-12-27", "content": "广西香蕉品质好，软糯香甜，秒杀价格超划算！", "images": [], "helpful": 22, "reply": null},
+    {"id": "r002", "userId": "u114", "userName": "健身教练", "rating": 5, "date": "2025-12-25", "content": "香蕉是健身必备，补充能量，富含钾元素。", "images": [], "helpful": 18, "reply": null},
+    {"id": "r003", "userId": "u115", "userName": "家庭主妇", "rating": 4, "date": "2025-12-23", "content": "味道不错，有几个有点生，放两天就好了。", "images": [], "helpful": 12, "reply": {"content": "香蕉可以常温催熟，感谢理解！", "date": "2025-12-24"}}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "categories": [
+    {
+      "id": "cat001",
+      "name": "热带水果",
+      "slug": "tropical-fruits",
+      "icon": "lemon",
+      "description": "新鲜热带水果直供",
+      "productCount": 156,
+      "image": "img/category-tropical.jpg"
+    },
+    {
+      "id": "cat002",
+      "name": "新鲜蔬菜",
+      "slug": "fresh-vegetables",
+      "icon": "leaf",
+      "description": "有机蔬菜 健康生活",
+      "productCount": 89,
+      "image": "img/category-vegetables.jpg"
+    },
+    {
+      "id": "cat003",
+      "name": "有机粮油",
+      "slug": "organic-grains",
+      "icon": "seedling",
+      "description": "绿色粮油 品质保证",
+      "productCount": 45,
+      "image": "img/category-grains.jpg"
+    },
+    {
+      "id": "cat004",
+      "name": "海鲜水产",
+      "slug": "seafood",
+      "icon": "fish",
+      "description": "深海捕捞 新鲜直达",
+      "productCount": 67,
+      "image": "img/category-seafood.jpg"
+    },
+    {
+      "id": "cat005",
+      "name": "禽蛋肉类",
+      "slug": "meat-eggs",
+      "icon": "drumstick-bite",
+      "description": "优质肉禽 健康之选",
+      "productCount": 52,
+      "image": "img/category-meat.jpg"
+    },
+    {
+      "id": "cat006",
+      "name": "膳食套餐",
+      "slug": "meal-plans",
+      "icon": "apple-alt",
+      "description": "营养搭配 科学膳食",
+      "productCount": 28,
+      "image": "img/category-meals.jpg"
+    },
+    {
+      "id": "cat007",
+      "name": "营养调理",
+      "slug": "nutrition",
+      "icon": "heartbeat",
+      "description": "专业营养 健康调理",
+      "productCount": 34,
+      "image": "img/category-nutrition.jpg"
+    },
+    {
+      "id": "cat008",
+      "name": "礼品礼盒",
+      "slug": "gift-boxes",
+      "icon": "gift",
+      "description": "精美礼盒 送礼佳品",
+      "productCount": 21,
+      "image": "img/category-gifts.jpg"
+    }
+  ]
+}

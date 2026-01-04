@@ -1,0 +1,21 @@
+{
+  "productId": "p008",
+  "productName": "泰国金枕榴莲",
+  "summary": {
+    "averageRating": 4.8,
+    "totalReviews": 2580,
+    "goodRatePercent": 89,
+    "ratingDistribution": {"5star": 2100, "4star": 280, "3star": 120, "2star": 50, "1star": 30}
+  },
+  "tags": [
+    {"text": "香甜浓郁", "count": 780},
+    {"text": "果肉饱满", "count": 850},
+    {"text": "水果之王", "count": 620},
+    {"text": "品质上乘", "count": 480}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u110", "userName": "榴莲狂热者", "rating": 5, "date": "2025-12-27", "content": "金枕榴莲太好吃了，果肉金黄浓郁，秒杀价太划算！", "images": [], "helpful": 35, "reply": null},
+    {"id": "r002", "userId": "u111", "userName": "泰国控", "rating": 5, "date": "2025-12-26", "content": "泰国进口品质有保证，果肉多籽小，满满幸福感。", "images": [], "helpful": 30, "reply": null},
+    {"id": "r003", "userId": "u112", "userName": "榴莲爱好者", "rating": 5, "date": "2025-12-24", "content": "香味超级浓郁，口感绵密，真的是水果之王！", "images": [], "helpful": 28, "reply": {"content": "感谢支持！泰国金枕榴莲确实品质卓越。", "date": "2025-12-25"}}
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "productId": "p007",
+  "productName": "海南金钻凤梨",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "海南金钻凤梨",
+      "category": "限时秒杀",
+      "origin": "海南三亚",
+      "currentPrice": 36.00,
+      "originalPrice": 60.00,
+      "specs": {"weight": "3斤装（约2-3个）", "shelfLife": "常温3-5天", "storage": "阴凉干燥处或冷藏"},
+      "description": "海南金钻凤梨，果肉金黄，香甜爆汁，无需泡盐水直接食用。富含维生素C和菠萝蛋白酶，有助于消化和美容养颜。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1225-007",
+      "issueDate": "2025-12-25",
+      "issuer": "海南省农产品质量安全检测中心",
+      "result": "合格",
+      "images": ["img/report-main.jpg", "img/report-1.jpg"],
+      "items": [
+        {"name": "农药残留", "standard": "≤0.5 mg/kg", "result": "未检出", "status": "合格", "icon": "leaf"},
+        {"name": "重金属（铅）", "standard": "≤0.1 mg/kg", "result": "未检出", "status": "合格", "icon": "atom"}
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "三亚市",
+        "district": "崖州区",
+        "detail": "凤梨种植基地",
+        "fullAddress": "海南省三亚市崖州区凤梨种植基地"
+      },
+      "climate": {"type": "热带季风气候", "temperature": "年均温度25°C", "features": ["日照充足", "雨量适中"]},
+      "media": [
+        {"type": "image", "url": "img/origin-farm-1.jpg", "alt": "凤梨基地"},
+        {"type": "image", "url": "img/origin-field-1.jpg", "alt": "凤梨果实"}
+      ]
+    },
+    "processingInfo": {
+      "location": {"province": "海南省", "city": "三亚市", "detail": "水果配送中心"},
+      "steps": [
+        {"name": "原料验收", "description": "严格筛选，确保品质。", "icon": "check-circle"},
+        {"name": "清洗包装", "description": "清水清洗，专业包装。", "icon": "box"}
+      ]
+    },
+    "productionProcess": [
+      {"title": "种植阶段", "date": "2023年1月-12月", "description": "凤梨生长周期约18个月。", "images": ["img/process-plant-1.jpg"]},
+      {"title": "果实成熟", "date": "2024年7月-12月", "description": "自然成熟，确保香甜多汁。", "images": ["img/process-grow-1.jpg"]}
+    ],
+    "logisticsChain": [
+      {"step": "采摘", "description": "清晨采摘 新鲜保证", "icon": "hand-holding-seedling", "image": "img/logistics-pick.jpg"},
+      {"step": "包装", "description": "专业包装 保鲜密封", "icon": "box", "image": "img/logistics-package.jpg"},
+      {"step": "配送", "description": "24小时 送达到家", "icon": "shipping-fast", "image": "img/logistics-deliver.jpg"}
+    ]
+  }
+}

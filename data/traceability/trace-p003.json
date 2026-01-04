@@ -1,0 +1,179 @@
+{
+  "productId": "p003",
+  "productName": "红心火龙果",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "红心火龙果",
+      "category": "热带水果",
+      "origin": "海南省海口市美兰区",
+      "currentPrice": 45.00,
+      "originalPrice": 65.00,
+      "specs": {
+        "weight": "4斤装（约3-4个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处或冷藏"
+      },
+      "description": "红心火龙果，又称红龙果，是一种营养丰富的热带水果。富含花青素、维生素C和膳食纤维，低糖低脂，是减肥期间的理想水果。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1222-003",
+      "issueDate": "2025-12-22",
+      "issuer": "海南农产品质量安全检测中心",
+      "result": "合格",
+      "images": [
+        "img/trace/火龙果检测报告 (1).jpeg",
+        "img/trace/火龙果检测报告 (2).jpeg",
+        "img/trace/火龙果检测报告 (3).jpeg"
+      ],
+      "pdfUrl": "files/quality-report-p003.pdf",
+      "items": [
+        {
+          "name": "农药残留",
+          "standard": "≤0.5 mg/kg",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "leaf"
+        },
+        {
+          "name": "重金属（铅）",
+          "standard": "≤0.1 mg/kg",
+          "result": "0.01 mg/kg",
+          "status": "合格",
+          "icon": "atom"
+        },
+        {
+          "name": "菌落总数",
+          "standard": "≤10000 CFU/g",
+          "result": "720 CFU/g",
+          "status": "合格",
+          "icon": "microscope"
+        },
+        {
+          "name": "大肠菌群",
+          "standard": "≤100 MPN/100g",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "virus"
+        }
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "海口市",
+        "district": "美兰区",
+        "detail": "火龙果种植基地",
+        "fullAddress": "海南省海口市美兰区火龙果种植基地",
+        "coordinates": {
+          "lng": 107.124548,
+          "lat": 23.596932
+        }
+      },
+      "climate": {
+        "type": "亚热带季风气候",
+        "temperature": "年均温度21°C",
+        "features": ["光照充足", "昼夜温差大", "适合火龙果生长"]
+      },
+      "soil": {
+        "type": "红壤土",
+        "features": ["有机质丰富", "排水性好", "微量元素充足"]
+      },
+      "media": [
+        {"type": "image", "url": "img/trace/火龙果生产地 (2).jpeg", "alt": "基地全景"},
+        {"type": "image", "url": "img/trace/火龙果生产地 (3).jpeg ", "alt": "火龙果种植"},
+        {"type": "image", "url": "img/trace/火龙果生产地 (1).jpeg", "alt": "成熟果实"}
+      ]
+    },
+    "processingInfo": {
+      "location": {
+        "province": "广西壮族自治区",
+        "city": "百色市",
+        "district": "田东县",
+        "detail": "水果加工配送中心",
+        "distance": "距种植基地30分钟车程"
+      },
+      "steps": [
+        {
+          "name": "原料验收",
+          "description": "严格筛选，确保果实成熟度和品质。",
+          "icon": "check-circle"
+        },
+        {
+          "name": "清洗消毒",
+          "description": "臭氧水清洗，去除表面杂质。",
+          "icon": "shower"
+        },
+        {
+          "name": "分级包装",
+          "description": "按大小分级，专业包装保鲜。",
+          "icon": "box"
+        }
+      ],
+      
+      "images": [
+        {"url": "img/trace/火龙果采摘 (1).png", "alt": "采摘"},
+        {"url": "img/trace/火龙果打包分拣 (2).jpeg", "alt": "处理"},
+        {"url": "img/trace/火龙果打包分拣 (4).jpeg", "alt": "包装"}
+      ]
+    },
+    "productionProcess": [
+      {
+        "title": "种植阶段",
+        "date": "2024年1月-3月",
+        "description": "选用优质种苗，科学种植管理。",
+        "images": ["img/process-plant-1.jpg", "img/process-plant-2.jpg"]
+      },
+      {
+        "title": "生长管理",
+        "date": "2024年4月-7月",
+        "description": "定期施肥灌溉，绿色防控病虫害。",
+        "images": ["img/trace/火龙果管理 (1).jpeg", "img/trace/火龙果管理 (2).jpeg", "img/trace/火龙果管理 (3).jpeg"]
+      },
+      {
+        "title": "果实成熟",
+        "date": "2024年8月-10月",
+        "description": "等待果实自然成熟，确保营养充足。",
+        "images": ["img/trace/火龙果成熟 (1).jpeg", "img/trace/火龙果成熟 (1).png", "img/trace/火龙果成熟 (2).jpeg"]
+      },
+      {
+        "title": "采摘包装",
+        "date": "2024年11月-12月",
+        "description": "专业采摘，轻拿轻放，保证品质。",
+        "images": ["img/trace/火龙果采摘 (1).jpeg", "img/trace/火龙果打包分拣 (3).jpeg", "img/trace/火龙果打包分拣 (4).jpeg"]
+      }
+    ],
+    "logisticsChain": [
+      {
+        "step": "采摘",
+        "description": "清晨采摘 新鲜保证",
+        "icon": "hand-holding-seedling",
+        "image": "img/trace/火龙果采摘 (1).png"
+      },
+      {
+        "step": "分拣",
+        "description": "严格分拣 品质把控",
+        "icon": "tasks",
+        "image": "img/trace/火龙果打包分拣 (5).jpeg"
+      },
+      {
+        "step": "包装",
+        "description": "专业包装 保鲜密封",
+        "icon": "box",
+        "image": "img/logistics-package.jpg"
+      },
+      {
+        "step": "运输",
+        "description": "全程冷链 保持新鲜",
+        "icon": "truck-loading",
+        "image": "img/logistics-transport.jpg"
+      },
+      {
+        "step": "配送",
+        "description": "24小时 送达到家",
+        "icon": "shipping-fast",
+        "image": "img/trace/配送.png"
+      }
+    ]
+  }
+}

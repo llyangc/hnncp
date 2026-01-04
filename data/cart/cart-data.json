@@ -1,0 +1,79 @@
+{
+  "updateTime": "2025-12-30",
+  "description": "购物车示例数据，用于演示购物车功能",
+  "sampleItems": [
+    {
+      "productId": "p001",
+      "name": "海南贵妃芒果",
+      "price": 68.00,
+      "image": "img/product-mango.jpg",
+      "quantity": 2,
+      "specs": {
+        "重量": "5斤装",
+        "类型": "新鲜果"
+      }
+    },
+    {
+      "productId": "p002",
+      "name": "海南新鲜椰青",
+      "price": 58.00,
+      "image": "img/fruit/coconut-2308864_1920.jpg",
+      "quantity": 1,
+      "specs": {
+        "重量": "6个装",
+        "类型": "新鲜果"
+      }
+    },
+    {
+      "productId": "p003",
+      "name": "红心火龙果",
+      "price": 45.00,
+      "image": "img/fruit/palm-3172634.jpg.jpg",
+      "quantity": 1,
+      "specs": {
+        "重量": "4斤装",
+        "类型": "礼盒装"
+      }
+    }
+  ],
+  "availableCoupons": [
+    {
+      "code": "NEW10",
+      "name": "新人专享券",
+      "type": "fixed",
+      "value": 10,
+      "minAmount": 99,
+      "description": "新用户注册专享，满99元减10元"
+    },
+    {
+      "code": "SAVE20",
+      "name": "满200减20",
+      "type": "fixed",
+      "value": 20,
+      "minAmount": 200,
+      "description": "购物满200元可使用"
+    },
+    {
+      "code": "PERCENT10",
+      "name": "全场9折",
+      "type": "percentage",
+      "value": 10,
+      "minAmount": 50,
+      "description": "全场商品通用，满50元可用"
+    },
+    {
+      "code": "FREESHIP",
+      "name": "免运费券",
+      "type": "shipping",
+      "value": 10,
+      "minAmount": 50,
+      "description": "满50元免运费"
+    }
+  ],
+  "recommendProducts": [
+    "p004",
+    "p005",
+    "p006",
+    "p007"
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "products": {
+    "p001": {
+      "productId": "p001",
+      "productName": "海南贵妃芒果",
+      "currentPrice": 68.00,
+      "originalPrice": 98.00,
+      "is_fruits": true,
+      "category": "热带水果",
+      "stock": 998,
+      "images": [
+        "img/product-mango.jpg",
+        "img/fruit/mango-344501_1920.jpg",
+        "img/fruit/mango-8283268_1920.jpg",
+        "img/fruit/mango-2215041_1920.jpg"
+      ],
+      "merchant": {
+        "name": "海南三亚热带水果种植基地",
+        "badge": "源头商家"
+      },
+      "fullDescription": "海南贵妃芒果，又称红金龙，是台湾自育品种。果实椭円形，果皮青红色，向阳面紫红色扶粉霜。果肉橙黄色，肉质细嫩，纤维极少，味香甘爆口，品质極佳。",
+      "features": [
+        "源产地直供，新鲜保证",
+        "香甘多污，口感细腑",
+        "富含维生素C，营养丰富",
+        "冷采配送，24小时送达"
+      ],
+      "storage": "常温保存3-5天，冷藏可保塗7-10天。建议尽快食用，以保持最佳口感。",
+      "specs": {
+        "name": "海南贵妃芒果",
+        "origin": "海南三亚",
+        "specification": "5斤装（约8-10个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阻冰干燥处或冷藏"
+      },
+      "suggestions": [
+        {
+          "id": "sugg001",
+          "title": "早餐搭配",
+          "description": "芒果 + 燕麦片 + 牛奶，提供丰富的维生素和膳食纤维，促进肠胃蠕动。",
+          "image": "img/fruit/mango-1702898_1920.jpg"
+        },
+        {
+          "id": "sugg002",
+          "title": "下午茶",
+          "description": "芒果沙冰或芒果布丁，搭配酸奶和坚果，美味又健康。",
+          "image": "img/fruit/mango-3932597_1920.jpg"
+        },
+        {
+          "id": "sugg003",
+          "title": "晚餐甜品",
+          "description": "饭后1小时食用半个芒果，助于消化，但不宜过量。",
+          "image": "img/fruit/chaise-mans-2215040_1920.jpg"
+        }
+      ],
+      "detailImages": [
+        "img/product-mango.jpg",
+        "img/banner-tropical.jpg",
+        "img/fruit/mango-344501_1920.jpg",
+        "img/fruit/mango-8283268_1920.jpg",
+        "img/fruit/mango-344497.jpg",
+        "img/fruit/mango-2215041_1920.jpg",
+        "img/fruit/mango-1702898_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 72.00},
+        {"date": "12-12", "price": 71.50},
+        {"date": "12-13", "price": 70.00},
+        {"date": "12-14", "price": 69.50},
+        {"date": "12-15", "price": 68.00},
+        {"date": "12-16", "price": 68.00},
+        {"date": "12-17", "price": 67.50},
+        {"date": "12-18", "price": 68.00},
+        {"date": "12-19", "price": 69.00},
+        {"date": "12-20", "price": 68.50},
+        {"date": "12-21", "price": 68.00},
+        {"date": "12-22", "price": 67.00},
+        {"date": "12-23", "price": 68.00},
+        {"date": "12-24", "price": 68.00},
+        {"date": "12-25", "price": 68.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 85.00},
+        {"date": "10-02", "price": 83.00},
+        {"date": "10-09", "price": 80.00},
+        {"date": "10-16", "price": 78.00},
+        {"date": "10-23", "price": 76.00},
+        {"date": "10-30", "price": 75.00},
+        {"date": "11-06", "price": 74.00},
+        {"date": "11-13", "price": 73.00},
+        {"date": "11-20", "price": 72.00},
+        {"date": "11-27", "price": 71.00},
+        {"date": "12-04", "price": 70.00},
+        {"date": "12-11", "price": 69.00},
+        {"date": "12-18", "price": 68.00},
+        {"date": "12-25", "price": 68.00}
+      ]
+    },
+    "p002": {
+      "productId": "p002",
+      "productName": "海南新鲜椰青",
+      "currentPrice": 58.00,
+      "originalPrice": 78.00,
+      "is_fruits": true,
+      "category": "热带水果",
+      "stock": 520,
+      "images": [
+        "img/fruit/palm.jpg",
+        "img/fruit/coconut-1036198.jpg",
+        "img/fruit/coconut-2308864_1920.jpg",
+        "img/fruit/coconut-4671640_1920.jpg",
+        "img/fruit/coconut-7259124_1920.jpg"
+      ],
+      "merchant": {
+        "name": "椰风热带农产品专营店",
+        "badge": "代理商家"
+      },
+      "fullDescription": "海南新鲜椰青，采用海南天然椰林直采，椰汁清甜爽口，富含天然电解质和矿物质。每个椰青都充满新鲜椰汁，是夏日解渴消暑的佳品。",
+      "features": [
+        "海南直采，新鲜保证",
+        "天然椰汁，清甜爽口",
+        "富含电解质和矿物质",
+        "冷链配送，24小时送达"
+      ],
+      "storage": "常温保存3-5天，冷藏可保存7-10天。建议尽快饮用，以保持最佳口感。",
+      "specs": {
+        "name": "海南新鲜椰青",
+        "origin": "海南三亚",
+        "specification": "6个装（约1.5kg/个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处或冷藏"
+      },
+      "suggestions": [
+        {
+          "id": "sugg001",
+          "title": "早餐搭配",
+          "description": "椰青 + 面包 + 水果，提供丰富的能量和营养。",
+          "image":"img/fruit/coconut-182857_1920.jpg"
+        },
+        {
+          "id": "sugg002",
+          "title": "运动后",
+          "description": "运动后饮用椰青，补充电解质，快速恢复体力。",
+          "image": "img/fruit/coconut-coffee-7575607_1920.jpg"
+        },
+        {
+          "id": "sugg003",
+          "title": "夏日消暑",
+          "description": "冰镇后饮用，清凉解渴，消暑降温。",
+          "image":"img/fruit/coconut-3526369_1920.jpg"
+        }
+      ],
+      "detailImages": [
+        "img/fruit/palm.jpg", 
+        "img/fruit/palm-2559202_1920.jpg", 
+        "img/fruit/palm-tree-1027984_1920.jpg",
+         "img/fruit/coconut-4671640_1920.jpg",
+        "img/fruit/coconut-7259124_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 48.00},
+        {"date": "12-12", "price": 47.50},
+        {"date": "12-13", "price": 47.00},
+        {"date": "12-14", "price": 46.50},
+        {"date": "12-15", "price": 46.00},
+        {"date": "12-16", "price": 45.50},
+        {"date": "12-17", "price": 45.00},
+        {"date": "12-18", "price": 45.00},
+        {"date": "12-19", "price": 46.00},
+        {"date": "12-20", "price": 45.50},
+        {"date": "12-21", "price": 45.00},
+        {"date": "12-22", "price": 44.50},
+        {"date": "12-23", "price": 45.00},
+        {"date": "12-24", "price": 45.00},
+        {"date": "12-25", "price": 45.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 58.00},
+        {"date": "10-02", "price": 56.00},
+        {"date": "10-09", "price": 54.00},
+        {"date": "10-16", "price": 52.00},
+        {"date": "10-23", "price": 51.00},
+        {"date": "10-30", "price": 50.00},
+        {"date": "11-06", "price": 49.00},
+        {"date": "11-13", "price": 48.00},
+        {"date": "11-20", "price": 47.50},
+        {"date": "11-27", "price": 47.00},
+        {"date": "12-04", "price": 46.50},
+        {"date": "12-11", "price": 46.00},
+        {"date": "12-18", "price": 45.50},
+        {"date": "12-25", "price": 45.00}
+      ]
+    },
+    "p003": {
+      "productId": "p003",
+      "productName": "红心火龙果",
+      "currentPrice": 45.00,
+      "originalPrice": 65.00,
+      "is_fruits": true,
+      "category": "热带水果",
+      "stock": 350,
+      "images": [
+        "img/fruit/fruit-6929371_1920.jpg",
+        "img/fruit/dragon-fruits-6757664_1920.jpg",
+        "img/fruit/still-life-562357_1920.jpg",
+        "img/fruit/palm-3172634.jpg"
+      ],
+      "merchant": {
+        "name": "绿野鲜果汇",
+        "badge": "销售商家"
+      },
+      "fullDescription": "红心火龙果，又称红龙果，是一种营养丰富的热带水果。富含花青素、维生素C和膀食纤维，低糖低脂，是减肥期间的理想水果。",
+      "features": [
+        "营养丰富，低糖低脂",
+        "富含花青素，抗氧化",
+        "促进肠胃蠕动，帮助消化",
+        "冷链配送，新鲜保证"
+      ],
+      "storage": "常温保存3-5天，冷藏可保存7-10天。建议尽快食用，以保持最佳口感。",
+      "specs": {
+        "name": "红心火龙果",
+        "origin": "广西百色",
+        "specification": "4斤装（约3-4个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处或冷藏"
+      },
+      "suggestions": [
+        {
+          "id": "sugg001",
+          "title": "早餐搭配",
+          "description": "火龙果 + 酸奶 + 燕麦片，低卡高纤，健康清爽。",
+          "image": "img/fruit/food-2587994_1920.jpg"
+        },
+        {
+          "id": "sugg002",
+          "title": "沙拉搭配",
+          "description": "火龙果 + 甜罗卡 + 生菜，色彩缤纷，营养丰富。",
+          "image": "img/fruit/fruit-2280106_1920.jpg"
+        },
+        {
+          "id": "sugg003",
+          "title": "饮品制作",
+          "description": "火龙果 + 牛奶 + 蜂蜜，打成奶昔，美味又健康。",
+          "image": "img/fruit/honey-1852934_1920.jpg"
+        }
+      ],
+      "detailImages": [
+        "img/fruit/still-life-562357_1920.jpg",
+        "img/fruit/stone-plants-5454042_1920.jpg",
+        "img/fruit/thorn-4400213_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 40.00},
+        {"date": "12-12", "price": 39.50},
+        {"date": "12-13", "price": 39.00},
+        {"date": "12-14", "price": 38.50},
+        {"date": "12-15", "price": 38.00},
+        {"date": "12-16", "price": 38.00},
+        {"date": "12-17", "price": 37.50},
+        {"date": "12-18", "price": 38.00},
+        {"date": "12-19", "price": 38.50},
+        {"date": "12-20", "price": 38.00},
+        {"date": "12-21", "price": 37.50},
+        {"date": "12-22", "price": 38.00},
+        {"date": "12-23", "price": 38.00},
+        {"date": "12-24", "price": 38.00},
+        {"date": "12-25", "price": 38.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 46.00},
+        {"date": "10-02", "price": 45.00},
+        {"date": "10-09", "price": 44.00},
+        {"date": "10-16", "price": 43.00},
+        {"date": "10-23", "price": 42.00},
+        {"date": "10-30", "price": 41.00},
+        {"date": "11-06", "price": 40.50},
+        {"date": "11-13", "price": 40.00},
+        {"date": "11-20", "price": 39.50},
+        {"date": "11-27", "price": 39.00},
+        {"date": "12-04", "price": 38.50},
+        {"date": "12-11", "price": 38.00},
+        {"date": "12-18", "price": 38.00},
+        {"date": "12-25", "price": 38.00}
+      ]
+    },
+    "p004": {
+      "productId": "p004",
+      "productName": "海南红心木瓜",
+      "currentPrice": 38.00,
+      "originalPrice": 52.00,
+      "is_fruits": true,
+      "category": "热带水果",
+      "stock": 680,
+      "images": [
+        "img/product-papaya.jpg",
+        "img/fruit/papaya-1572190_1920.jpg",
+        "img/fruit/papaya-1623023_1920.jpg",
+        "img/fruit/papaya-2484240_1920.jpg"
+      ],
+      "merchant": {
+        "name": "热带果园直供店",
+        "badge": "源头商家"
+      },
+      "fullDescription": "海南红心木瓜，果肉橙红色，质地细腻，香甜软糯。富含木瓜酝和维生素A，有助于消化和美容养颜。",
+      "features": [
+        "海南直采，新鲜保证",
+        "香甜软糯，口感细腻",
+        "富含木瓜酝，助于消化",
+        "冷链配送，24小时送达"
+      ],
+      "storage": "常温保存3-5天，冷藏可保存7-10天。建议尽快食用，以保持最佳口感。",
+      "specs": {
+        "name": "海南红心木瓜",
+        "origin": "海南三亚",
+        "specification": "3斤装（约2-3个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处或冷藏"
+      },
+      "suggestions": [
+        {
+          "id": "sugg001",
+          "title": "早餐搭配",
+          "description": "木瓜 + 牛奶 + 麦片，促进肠胃蠕动，帮助消化。",
+          "image": "img/fruit/papaya-3024330_1920.jpg"
+        },
+        {
+          "id": "sugg002",
+          "title": "饮品制作",
+          "description": "木瓜 + 牛奶，打成木瓜奶昔，美容养颜。",
+          "image": "img/fruit/papaya-fruit-4587625_1920.jpg"
+        },
+        {
+          "id": "sugg003",
+          "title": "甜品制作",
+          "description": "木瓜 + 冰糖 + 银耳，炖成木瓜银耳糖水。",
+          "image":"img/fruit/papaya-7756880_1920.jpg"
+        }
+      ],
+     "detailImages": [
+        "img/fruit/papaya-2484240_1920.jpg",
+        "img/fruit/papaya-grape-juice-320720_1920.jpg",
+        "img/fruit/papaya-papaya-243241_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 29.00},
+        {"date": "12-12", "price": 29.00},
+        {"date": "12-13", "price": 28.50},
+        {"date": "12-14", "price": 28.50},
+        {"date": "12-15", "price": 28.00},
+        {"date": "12-16", "price": 28.00},
+        {"date": "12-17", "price": 28.00},
+        {"date": "12-18", "price": 28.50},
+        {"date": "12-19", "price": 28.50},
+        {"date": "12-20", "price": 28.00},
+        {"date": "12-21", "price": 28.00},
+        {"date": "12-22", "price": 27.50},
+        {"date": "12-23", "price": 28.00},
+        {"date": "12-24", "price": 28.00},
+        {"date": "12-25", "price": 28.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 32.00},
+        {"date": "10-02", "price": 31.50},
+        {"date": "10-09", "price": 31.00},
+        {"date": "10-16", "price": 30.50},
+        {"date": "10-23", "price": 30.00},
+        {"date": "10-30", "price": 29.50},
+        {"date": "11-06", "price": 29.00},
+        {"date": "11-13", "price": 29.00},
+        {"date": "11-20", "price": 28.50},
+        {"date": "11-27", "price": 28.50},
+        {"date": "12-04", "price": 28.00},
+        {"date": "12-11", "price": 28.00},
+        {"date": "12-18", "price": 28.00},
+        {"date": "12-25", "price": 28.00}
+      ]
+    },
+    "p005": {
+      "productId": "p005",
+      "productName": "新鲜西红柿",
+      "currentPrice": 12.00,
+      "originalPrice": 18.00,
+      "is_fruits": false,
+      "category": "新鲜蔬菜",
+      "stock": 1520,
+      "images": [
+        "img/fruit/beef-tomato-4062505_1920.jpg",
+        "img/fruit/cherry-tomato-4330441_1920.jpg",
+        "img/fruit/cherry-tomato-945198_1920.jpg",
+        "img/fruit/tomato-5431651_1920.jpg"
+      ],
+      "merchant": {
+        "name": "海南省琼海市有机蔬菜种植基地",
+        "badge": "源头商家"
+      },
+      "fullDescription": "精选优质西红柿，色泽鲜艳，口感酸甜，富含番茄红素和维生素C。产自海南优质蔬菜基地，全程有机种植，无农药残留，让您吃得放心。",
+      "features": [
+        "有机种植，无农药残留",
+        "自然成熟，口感酸甜",
+        "富含番茄红素和维生素",
+        "新鲜采摘，冷链配送"
+      ],
+      "storage": "常温保存5-7天，或冷藏保存10-15天",
+      "specs": {
+        "name": "新鲜西红柿",
+        "origin": "海南琼海",
+        "specification": "约500g/份",
+        "shelfLife": "7天"
+      },
+      "pairings": [
+        {
+          "id": "pair001",
+          "name": "西红柿炒鸡蛋",
+          "ingredients": [
+            {"name": "西红柿", "amount": "2个", "image": "img/tomato.jpg"},
+            {"name": "鸡蛋", "amount": "3个", "image": "img/egg.jpg"}
+          ],
+          "resultImage": "img/dish-tomato-egg.jpg",
+          "steps": [
+            "西红柿洗净切块，鸡蛋打散",
+            "鸡蛋炒熟后盛出备用",
+            "热油炒西红柿至出汁",
+            "加入鸡蛋，调味翻炒均匀"
+          ],
+          "benefits": [
+            "富含优质蛋白质，增强免疫力",
+            "番茄红素抗氧化，美容养颜",
+            "促进肠胃蠕动，助于消化",
+            "低脂低卡，适合减肥人群"
+          ]
+        },
+        {
+          "id": "pair002",
+          "name": "西红柿牛肉汤",
+          "ingredients": [
+            {"name": "西红柿", "amount": "3个", "image": "img/tomato.jpg"},
+            {"name": "牛肉", "amount": "200g", "image": "img/beef.jpg"},
+            {"name": "土豆", "amount": "1个", "image": "img/potato.jpg"}
+          ],
+          "resultImage": "img/dish-tomato-beef-soup.jpg",
+          "steps": [
+            "牛肉切块焦水去腥",
+            "西红柿、土豆切块备用",
+            "所有食材加水热煔1.5小时",
+            "调味后即可享用"
+          ],
+          "benefits": [
+            "补充优质蛋白，增强体质",
+            "温胃暖身，适合冬季食用",
+            "促进血液循环，改善贫血",
+            "均衡营养，适合全家食用"
+          ]
+        }
+      ],
+      "detailImages": [
+        "img/fruit/basket-2648251_1920.jpg",
+        "img/fruit/tomato-61738_1920.jpg",
+        "img/fruit/tomato-4323136_1920.jpg",
+        "img/fruit/tomato-plant-3821282_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 13.00},
+        {"date": "12-12", "price": 12.50},
+        {"date": "12-13", "price": 12.50},
+        {"date": "12-14", "price": 12.00},
+        {"date": "12-15", "price": 12.00},
+        {"date": "12-16", "price": 12.00},
+        {"date": "12-17", "price": 11.50},
+        {"date": "12-18", "price": 12.00},
+        {"date": "12-19", "price": 12.00},
+        {"date": "12-20", "price": 12.00},
+        {"date": "12-21", "price": 11.50},
+        {"date": "12-22", "price": 12.00},
+        {"date": "12-23", "price": 12.00},
+        {"date": "12-24", "price": 12.00},
+        {"date": "12-25", "price": 12.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 16.00},
+        {"date": "10-02", "price": 15.50},
+        {"date": "10-09", "price": 15.00},
+        {"date": "10-16", "price": 14.50},
+        {"date": "10-23", "price": 14.00},
+        {"date": "10-30", "price": 13.50},
+        {"date": "11-06", "price": 13.00},
+        {"date": "11-13", "price": 13.00},
+        {"date": "11-20", "price": 12.50},
+        {"date": "11-27", "price": 12.50},
+        {"date": "12-04", "price": 12.00},
+        {"date": "12-11", "price": 12.00},
+        {"date": "12-18", "price": 12.00},
+        {"date": "12-25", "price": 12.00}
+      ]
+    },
+    "p006": {
+      "productId": "p006",
+      "productName": "有机黄瓜",
+      "currentPrice": 15.00,
+      "originalPrice": 20.00,
+      "is_fruits": false,
+      "category": "新鲜蔬菜",
+      "stock": 850,
+      "images": [
+        "img/vegetables/cucumber-4255392.jpg",
+        "img/vegetables/cucumbers-863808.jpg",
+        "img/vegetables/cucumbers-8702238.jpg"
+      ],
+      "merchant": {
+        "name": "有机农场直营店",
+        "badge": "源头商家"
+      },
+      "fullDescription": "精选有机黄瓜，脆嫩多汁，口感清爽。全程有机种植，无农药残留，富含水分和维生素，低热量高营养。",
+      "features": [
+        "有机种植，无农药残留",
+        "脆嫩多汁，口感清爽",
+        "富含水分，低热量",
+        "新鲜采摘，冷链配送"
+      ],
+      "storage": "常温保存3-5天，或冷藏保存7-10天",
+      "specs": {
+        "name": "有机黄瓜",
+        "origin": "山东寿光",
+        "specification": "约750g/份",
+        "shelfLife": "5天"
+      },
+      "detailImages": [
+        "img/vegetables/cucumber-3579227.jpg",
+        "img/vegetables/cucumber-salad-4607317_1920.jpg",
+        "img/vegetables/cucumber-5089995_1280.jpg",
+        "img/vegetables/pickled-cucumbers-4403297_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 16.00},
+        {"date": "12-12", "price": 15.50},
+        {"date": "12-13", "price": 15.50},
+        {"date": "12-14", "price": 15.00},
+        {"date": "12-15", "price": 15.00},
+        {"date": "12-16", "price": 15.00},
+        {"date": "12-17", "price": 14.50},
+        {"date": "12-18", "price": 15.00},
+        {"date": "12-19", "price": 15.50},
+        {"date": "12-20", "price": 15.00},
+        {"date": "12-21", "price": 15.00},
+        {"date": "12-22", "price": 14.50},
+        {"date": "12-23", "price": 15.00},
+        {"date": "12-24", "price": 15.00},
+        {"date": "12-25", "price": 15.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 19.00},
+        {"date": "10-02", "price": 18.50},
+        {"date": "10-09", "price": 18.00},
+        {"date": "10-16", "price": 17.50},
+        {"date": "10-23", "price": 17.00},
+        {"date": "10-30", "price": 16.50},
+        {"date": "11-06", "price": 16.00},
+        {"date": "11-13", "price": 16.00},
+        {"date": "11-20", "price": 15.50},
+        {"date": "11-27", "price": 15.50},
+        {"date": "12-04", "price": 15.00},
+        {"date": "12-11", "price": 15.00},
+        {"date": "12-18", "price": 15.00},
+        {"date": "12-25", "price": 15.00}
+      ]
+    },
+    "p007": {
+      "productId": "p007",
+      "productName": "海南金钻凤梨",
+      "currentPrice": 36.00,
+      "originalPrice": 60.00,
+      "is_fruits": true,
+      "category": "限时秒杀",
+      "stock": 280,
+      "images": [
+        "img/fruit/pineapple-867245.jpg",
+        "img/fruit/pineapple-1834329.jpg",
+        "img/fruit/pineapple-3413953_1920.jpg"
+      ],
+      "merchant": {
+        "name": "热带果园直供店",
+        "badge": "源头商家"
+      },
+      "fullDescription": "海南金钻凤梨，果肉金黄，香甜爆汁，无需泡盐水直接食用。富含维生素C和菠萝蛋白酝，有助于消化和美容养颜。",
+      "features": [
+        "海南直采，新鲜保证",
+        "香甜爆汁，无需泡盐水",
+        "富含维生素C和菠萝蛋白酝",
+        "冷链配送，24小时送达"
+      ],
+      "storage": "常温保存3-5天，冷藏可保存7-10天。",
+      "specs": {
+        "name": "海南金钻凤梨",
+        "origin": "海南三亚",
+        "specification": "3斤装（约2-3个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处或冷藏"
+      },
+      "detailImages": [
+        "img/fruit/pineapple.jpg",
+        "img/fruit/pineapple-2454379_1920.jpg",
+        "img/fruit/pineapple-3413953_1920.jpg",
+        "img/fruit/pineapple-3808963_1920.jpg",
+        "img/fruit/pineapples-7294089_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 40.00},
+        {"date": "12-12", "price": 39.00},
+        {"date": "12-13", "price": 38.50},
+        {"date": "12-14", "price": 38.00},
+        {"date": "12-15", "price": 37.00},
+        {"date": "12-16", "price": 36.50},
+        {"date": "12-17", "price": 36.00},
+        {"date": "12-18", "price": 36.00},
+        {"date": "12-19", "price": 37.00},
+        {"date": "12-20", "price": 36.50},
+        {"date": "12-21", "price": 36.00},
+        {"date": "12-22", "price": 35.50},
+        {"date": "12-23", "price": 36.00},
+        {"date": "12-24", "price": 36.00},
+        {"date": "12-25", "price": 36.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 52.00},
+        {"date": "10-02", "price": 50.00},
+        {"date": "10-09", "price": 48.00},
+        {"date": "10-16", "price": 46.00},
+        {"date": "10-23", "price": 44.00},
+        {"date": "10-30", "price": 42.00},
+        {"date": "11-06", "price": 40.00},
+        {"date": "11-13", "price": 39.00},
+        {"date": "11-20", "price": 38.00},
+        {"date": "11-27", "price": 37.00},
+        {"date": "12-04", "price": 36.50},
+        {"date": "12-11", "price": 36.00},
+        {"date": "12-18", "price": 36.00},
+        {"date": "12-25", "price": 36.00}
+      ]
+    },
+    "p008": {
+      "productId": "p008",
+      "productName": "泰国金枕榴莲",
+      "currentPrice": 99.00,
+      "originalPrice": 198.00,
+      "is_fruits": true,
+      "category": "限时秒杀",
+      "stock": 120,
+      "images": [
+        "img/fruit/durian-3568083.jpg",
+        "img/fruit/durian-3597242_1920.jpg",
+        "img/fruit/durian-6655579.jpg",
+        "img/fruit/tropical-fruit-3596787_1920.jpg"
+      ],
+      "merchant": {
+        "name": "泰国进口水果直营店",
+        "badge": "代理商家"
+      },
+      "fullDescription": "泰国金枕榴莲，果肉金黄色，香甜浓郁，果肉饱满。富含蛋白质、脂肪和多种维生素，被誉为“水果之王”。",
+      "features": [
+        "泰国进口，品质保证",
+        "果肉饱满，香甜浓郁",
+        "富含蛋白质和维生素",
+        "冷链运输，新鲜送达"
+      ],
+      "storage": "常温保存2-3天，开壳后尽快食用完毕。",
+      "specs": {
+        "name": "泰国金枕榴莲",
+        "origin": "泰国",
+        "specification": "2-3斤/个",
+        "shelfLife": "常温2-3天",
+        "storage": "阴凉通风处"
+      },
+      "detailImages": [
+        "img/fruit/fruit-4712678_1920.jpg",
+        "img/fruit/durian-fruit-2720386_1920.jpg",
+        "img/fruit/durian-pizza-2142069_1920.jpg",
+        "img/fruit/durian-puff-1748032_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 108.00},
+        {"date": "12-12", "price": 105.00},
+        {"date": "12-13", "price": 102.00},
+        {"date": "12-14", "price": 100.00},
+        {"date": "12-15", "price": 99.00},
+        {"date": "12-16", "price": 99.00},
+        {"date": "12-17", "price": 98.00},
+        {"date": "12-18", "price": 99.00},
+        {"date": "12-19", "price": 100.00},
+        {"date": "12-20", "price": 99.00},
+        {"date": "12-21", "price": 99.00},
+        {"date": "12-22", "price": 97.00},
+        {"date": "12-23", "price": 99.00},
+        {"date": "12-24", "price": 99.00},
+        {"date": "12-25", "price": 99.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 135.00},
+        {"date": "10-02", "price": 130.00},
+        {"date": "10-09", "price": 125.00},
+        {"date": "10-16", "price": 120.00},
+        {"date": "10-23", "price": 115.00},
+        {"date": "10-30", "price": 110.00},
+        {"date": "11-06", "price": 108.00},
+        {"date": "11-13", "price": 105.00},
+        {"date": "11-20", "price": 102.00},
+        {"date": "11-27", "price": 100.00},
+        {"date": "12-04", "price": 99.00},
+        {"date": "12-11", "price": 99.00},
+        {"date": "12-18", "price": 99.00},
+        {"date": "12-25", "price": 99.00}
+      ]
+    },
+    "p009": {
+      "productId": "p009",
+      "productName": "广西香蕉",
+      "currentPrice": 21.00,
+      "originalPrice": 30.00,
+      "is_fruits": true,
+      "category": "限时秒杀",
+      "stock": 50,
+      "images": [
+        "img/fruit/banana-2449019.jpg",
+        "img/fruit/bananas-21686.jpg",
+        "img/fruit/bananas-3474872.jpg"
+      ],
+      "merchant": {
+        "name": "绿野鲜果汇",
+        "badge": "销售商家"
+      },
+      "fullDescription": "广西香蕉，果肉软糯香甜，富含膀食纤维和钾元素，有助于消化和缓解便秘。当季新鲜，口感绝佳。",
+      "features": [
+        "当季新鲜，品质优良",
+        "软糯香甜，口感绝佳",
+        "富含膀食纤维和钾元素",
+        "新鲜采摘，冷链配送"
+      ],
+      "storage": "常温保存3-5天，避免阳光直射。",
+      "specs": {
+        "name": "广西香蕉",
+        "origin": "广西灵山",
+        "specification": "5斤装（约10-12根）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处"
+      },
+      "detailImages": [
+        "img/fruit/bananas-3474872.jpg",
+        "img/fruit/bananas-404536_1920.jpg",
+        "img/fruit/bananas-3700718_1920.jpg",
+        "img/fruit/bananas-8364511_1920.jpg",
+        "img/fruit/bananas-1119790_1920.jpg"
+      ],
+      "halfMonth": [
+        {"date": "12-11", "price": 23.00},
+        {"date": "12-12", "price": 22.50},
+        {"date": "12-13", "price": 22.00},
+        {"date": "12-14", "price": 21.50},
+        {"date": "12-15", "price": 21.00},
+        {"date": "12-16", "price": 21.00},
+        {"date": "12-17", "price": 20.50},
+        {"date": "12-18", "price": 21.00},
+        {"date": "12-19", "price": 21.50},
+        {"date": "12-20", "price": 21.00},
+        {"date": "12-21", "price": 21.00},
+        {"date": "12-22", "price": 20.00},
+        {"date": "12-23", "price": 21.00},
+        {"date": "12-24", "price": 21.00},
+        {"date": "12-25", "price": 21.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 28.00},
+        {"date": "10-02", "price": 27.00},
+        {"date": "10-09", "price": 26.00},
+        {"date": "10-16", "price": 25.00},
+        {"date": "10-23", "price": 24.00},
+        {"date": "10-30", "price": 23.00},
+        {"date": "11-06", "price": 22.50},
+        {"date": "11-13", "price": 22.00},
+        {"date": "11-20", "price": 21.50},
+        {"date": "11-27", "price": 21.00},
+        {"date": "12-04", "price": 21.00},
+        {"date": "12-11", "price": 21.00},
+        {"date": "12-18", "price": 21.00},
+        {"date": "12-25", "price": 21.00}
+      ]
+    },
+    "p010": {
+      "productId": "p010",
+      "productName": "海南妃子笑荔枝",
+      "currentPrice": 55.00,
+      "originalPrice": 100.00,
+      "is_fruits": true,
+      "category": "限时秒杀",
+      "stock": 180,
+      "images": [
+        "img/fruit/litchi-3507366.jpg",
+        "img/fruit/lychee-5368361.jpg",
+        "img/fruit/lychee-5368362.jpg",
+        "img/fruit/lychees-520481_1920.jpg"
+      ],
+      "merchant": {
+        "name": "海南三亚热带水果种植基地",
+        "badge": "源头商家"
+      },
+      "fullDescription": "海南妃子笑荔枝，果肉洁白透明，肉厚核小，清甜多汁。富含维生素C和蛋白质，是夏日佳果。",
+      "features": [
+        "海南直采，新鲜保证",
+        "肉厚核小，清甜多汁",
+        "富含维生素C和蛋白质",
+        "冷链配送，24小时送达"
+      ],
+      "storage": "常温保存2-3天，冷藏可保存5-7天。",
+      "specs": {
+        "name": "海南妃子笑荔枝",
+        "origin": "海南三亚",
+        "specification": "3斤装",
+        "shelfLife": "常温2-3天",
+        "storage": "阴凉处或冷藏"
+      },
+      "halfMonth": [
+        {"date": "12-11", "price": 60.00},
+        {"date": "12-12", "price": 58.00},
+        {"date": "12-13", "price": 57.00},
+        {"date": "12-14", "price": 56.00},
+        {"date": "12-15", "price": 55.00},
+        {"date": "12-16", "price": 55.00},
+        {"date": "12-17", "price": 54.00},
+        {"date": "12-18", "price": 55.00},
+        {"date": "12-19", "price": 56.00},
+        {"date": "12-20", "price": 55.00},
+        {"date": "12-21", "price": 55.00},
+        {"date": "12-22", "price": 53.00},
+        {"date": "12-23", "price": 55.00},
+        {"date": "12-24", "price": 55.00},
+        {"date": "12-25", "price": 55.00}
+      ],
+      "threeMonths": [
+        {"date": "09-25", "price": 80.00},
+        {"date": "10-02", "price": 78.00},
+        {"date": "10-09", "price": 75.00},
+        {"date": "10-16", "price": 72.00},
+        {"date": "10-23", "price": 70.00},
+        {"date": "10-30", "price": 68.00},
+        {"date": "11-06", "price": 65.00},
+        {"date": "11-13", "price": 62.00},
+        {"date": "11-20", "price": 60.00},
+        {"date": "11-27", "price": 58.00},
+        {"date": "12-04", "price": 56.00},
+        {"date": "12-11", "price": 55.00},
+        {"date": "12-18", "price": 55.00},
+        {"date": "12-25", "price": 55.00}
+      ]
+    }
+  }
+}

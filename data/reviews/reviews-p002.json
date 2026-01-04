@@ -1,0 +1,21 @@
+{
+  "productId": "p002",
+  "productName": "海南新鲜椰青",
+  "summary": {
+    "averageRating": 4.8,
+    "totalReviews": 1580,
+    "goodRatePercent": 91,
+    "ratingDistribution": {"5star": 1200, "4star": 240, "3star": 80, "2star": 40, "1star": 20}
+  },
+  "tags": [
+    {"text": "椰汁清甜", "count": 450},
+    {"text": "新鲜天然", "count": 380},
+    {"text": "解渴消暑", "count": 320},
+    {"text": "包装完好", "count": 280}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u11111", "userName": "椰香爱好者", "rating": 5, "date": "2025-12-25", "content": "椰青很新鲜，椰汁清甜爽口，夏天必备！", "images": [], "helpful": 18, "reply": null},
+    {"id": "r002", "userId": "u22222", "userName": "jd_user123", "rating": 5, "date": "2025-12-23", "content": "非常棒，椰汁很多，味道正宗，下次还会买。", "images": [], "helpful": 12, "reply": null},
+    {"id": "r003", "userId": "u33333", "userName": "健身达人", "rating": 5, "date": "2025-12-20", "content": "运动后喝椰青，补充电解质，天然健康！", "images": [], "helpful": 20, "reply": {"content": "感谢支持！运动后饮用确实是最佳选择。", "date": "2025-12-21"}}
+  ]
+}

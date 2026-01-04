@@ -1,0 +1,41 @@
+{
+  "hotKeywords": [
+    {"text": "海南芒果", "count": 15800, "rank": 1},
+    {"text": "椰子", "count": 12500, "rank": 2},
+    {"text": "火龙果", "count": 9800, "rank": 3},
+    {"text": "膳食套餐", "count": 8600, "rank": 4},
+    {"text": "有机蔬菜", "count": 7200, "rank": 5},
+    {"text": "榴莲", "count": 6500, "rank": 6},
+    {"text": "荔枝", "count": 5800, "rank": 7},
+    {"text": "凤梨", "count": 5200, "rank": 8}
+  ],
+  "recentSearches": [
+    {"userId": "u001", "keyword": "海南芒果", "time": "2025-12-28 10:30:00"},
+    {"userId": "u001", "keyword": "有机黄瓜", "time": "2025-12-27 15:20:00"},
+    {"userId": "u001", "keyword": "家庭套餐", "time": "2025-12-26 09:15:00"}
+  ],
+  "recommendations": [
+    "海南贵妃芒果",
+    "红心火龙果",
+    "金钻凤梨",
+    "妃子笑荔枝",
+    "家庭营养套餐",
+    "有机西红柿",
+    "新鲜椰青",
+    "泰国金枕榴莲"
+  ],
+  "categorySearchConfig": {
+    "cat001": {
+      "name": "热带水果",
+      "popularKeywords": ["芒果", "椰子", "火龙果", "木瓜", "榴莲", "荔枝", "凤梨", "香蕉"]
+    },
+    "cat002": {
+      "name": "新鲜蔬菜",
+      "popularKeywords": ["西红柿", "黄瓜", "青菜", "菠菜", "生菜", "茄子", "辣椒", "豆角"]
+    },
+    "cat006": {
+      "name": "膳食套餐",
+      "popularKeywords": ["家庭套餐", "减脂套餐", "老年套餐", "儿童套餐", "营养均衡", "科学配餐"]
+    }
+  }
+}

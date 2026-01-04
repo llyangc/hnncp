@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>搜索结果 - 绿动直供</title>
+    
+    <link rel="icon" href="img/icon.jpg">
+    
+    <!-- 第三方库 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    
+    <!-- 搜索结果页面专属样式 -->
+    <link rel="stylesheet" href="css/search.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="top-left">
+                <a href="index.html" class="link">返回首页</a>
+                <span class="divider">|</span>
+                <a href="shop.html" class="link">商城</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">我的订单</a>
+            </div>
+            <div class="top-right">
+                <a href="#" class="link">登录</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">注册</a>
+                <span class="divider">|</span>
+                <a href="cart.html" class="link"><i class="fas fa-shopping-cart"></i> 购物车 <span class="cart-count" id="topCartCount">0</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 搜索栏 -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-bar">
+                <div class="search-input-wrapper">
+                    <input type="text" class="search-input" id="searchInput" placeholder="搜索热带水果、新鲜蔬菜...">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                        搜索
+                    </button>
+                </div>
+                <div class="search-suggestions" id="searchSuggestions">
+                    <!-- 搜索建议将通过JavaScript动态渲染 -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 搜索结果主体 -->
+    <div class="search-wrapper">
+        <div class="container">
+            <div class="search-layout">
+                <!-- 左侧：筛选区域 -->
+                <div class="search-left">
+                    <div class="filter-section">
+                        <div class="filter-header">
+                            <h3>筛选条件</h3>
+                            <button class="clear-filters" id="clearFiltersBtn">
+                                <i class="fas fa-redo"></i>
+                                重置
+                            </button>
+                        </div>
+                        
+                        <!-- 分类筛选 -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">
+                                <i class="fas fa-th-large"></i>
+                                商品分类
+                            </h4>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="tropical-fruits" checked>
+                                    <span>热带水果</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="vegetables" checked>
+                                    <span>新鲜蔬菜</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="organic-grains" checked>
+                                    <span>有机粮油</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="seafood" checked>
+                                    <span>海鲜水产</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="poultry" checked>
+                                    <span>禽蛋肉类</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="diet-plans" checked>
+                                    <span>膳食套餐</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- 价格筛选 -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">
+                                <i class="fas fa-tag"></i>
+                                价格区间
+                            </h4>
+                            <div class="price-range">
+                                <div class="range-inputs">
+                                    <input type="number" class="price-input" id="minPrice" placeholder="最低价" min="0">
+                                    <span class="range-separator">-</span>
+                                    <input type="number" class="price-input" id="maxPrice" placeholder="最高价" min="0">
+                                </div>
+                                <button class="apply-price-btn" id="applyPriceBtn">应用</button>
+                            </div>
+                        </div>
+                        
+                        <!-- 商家类型筛选 -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">
+                                <i class="fas fa-store"></i>
+                                商家类型
+                            </h4>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="merchantType" value="origin" checked>
+                                    <span>源头商家</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="merchantType" value="agent" checked>
+                                    <span>代理商家</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="merchantType" value="seller" checked>
+                                    <span>销售商家</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- 商品标签筛选 -->
+                        <div class="filter-group">
+                            <h4 class="filter-title">
+                                <i class="fas fa-tags"></i>
+                                商品标签
+                            </h4>
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="tag" value="新鲜" checked>
+                                    <span>新鲜</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="tag" value="有机" checked>
+                                    <span>有机</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="tag" value="直采" checked>
+                                    <span>直采</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="tag" value="当季" checked>
+                                    <span>当季</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧：搜索结果区域 -->
+                <div class="search-right">
+                    <!-- 搜索结果统计 -->
+                    <div class="search-stats">
+                        <div class="stats-left">
+                            <h2 class="results-title">搜索结果</h2>
+                            <p class="results-count" id="resultsCount">找到 0 件商品</p>
+                        </div>
+                        <div class="stats-right">
+                            <div class="sort-options">
+                                <label for="sortSelect">排序：</label>
+                                <select class="sort-select" id="sortSelect">
+                                    <option value="relevance">相关度</option>
+                                    <option value="price-asc">价格从低到高</option>
+                                    <option value="price-desc">价格从高到低</option>
+                                    <option value="sales">销量</option>
+                                    <option value="rating">评分</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 搜索结果列表 -->
+                    <div class="search-results" id="searchResults">
+                        <!-- 搜索结果将通过JavaScript动态渲染 -->
+                    </div>
+                    
+                    <!-- 加载更多按钮 -->
+                    <div class="load-more-wrapper" id="loadMoreWrapper" style="display: none;">
+                        <button class="load-more-btn" id="loadMoreBtn">
+                            <i class="fas fa-spinner fa-spin" id="loadingIcon" style="display: none;"></i>
+                            <span id="loadMoreText">加载更多</span>
+                        </button>
+                    </div>
+                    
+                    <!-- 无搜索结果提示 -->
+                    <div class="no-results" id="noResults" style="display: none;">
+                        <div class="no-results-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>未找到相关商品</h3>
+                        <p>请尝试使用其他关键词或调整筛选条件</p>
+                        <div class="no-results-actions">
+                            <button class="clear-search-btn" id="clearSearchBtn">
+                                <i class="fas fa-times"></i>
+                                清空搜索
+                            </button>
+                            <a href="shop.html" class="browse-all-btn">
+                                <i class="fas fa-th-large"></i>
+                                浏览全部商品
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="search-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于我们</h3>
+                    <ul>
+                        <li><a href="#">公司简介</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">合作伙伴</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>客户服务</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">常见问题</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>支付方式</h3>
+                    <ul>
+                        <li><a href="#">在线支付</a></li>
+                        <li><a href="#">货到付款</a></li>
+                        <li><a href="#">分期付款</a></li>
+                        <li><a href="#">企业采购</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column contact">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-phone"></i> 400-888-9999</p>
+                    <p><i class="fas fa-envelope"></i> service@hnlcp.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 海南省海口市龙华区</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 绿动直供 - 家庭膳食营养调控专家 | 热带农产品专业供应商</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS动画库初始化 -->
+    <script src="js/aos.js"></script>
+    
+    <!-- 搜索结果页面专属脚本 -->
+    <script src="js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "title": "膳食方案",
+  "updateTime": "2025-12-28",
+  "plans": [
+    {
+      "id": "mp001",
+      "name": "家庭营养套餐",
+      "description": "4人份 · 7天配送 · 营养师定制",
+      "image": "img/diet-family.jpg",
+      "price": 398.00,
+      "unit": "周",
+      "tags": [
+        {"icon": "users", "text": "适合家庭"},
+        {"icon": "balance-scale", "text": "营养均衡"}
+      ],
+      "suitableFor": ["家庭4人", "均衡营养", "多样化"],
+      "includes": [
+        "热带水果5种",
+        "新鲜蔬菜8种",
+        "优质粮油2种",
+        "海鲜水产1种"
+      ],
+      "nutrition": {
+        "calories": "2000-2200 kcal/天/人",
+        "protein": "80-100g/天/人",
+        "fat": "60-80g/天/人",
+        "carbs": "250-300g/天/人"
+      },
+      "sales": 1250,
+      "rating": 4.8,
+      "reviewCount": 580
+    },
+    {
+      "id": "mp002",
+      "name": "健身减脂套餐",
+      "description": "低卡高蛋白 · 科学配比",
+      "image": "img/diet-fitness.jpg",
+      "price": 158.00,
+      "unit": "周",
+      "tags": [
+        {"icon": "dumbbell", "text": "适合健身"}
+      ],
+      "suitableFor": ["健身人群", "减脂塑形", "高蛋白"],
+      "includes": [
+        "低糖水果4种",
+        "绿色蔬菜10种",
+        "禽蛋肉类3种",
+        "全麦粮食1种"
+      ],
+      "nutrition": {
+        "calories": "1200-1500 kcal/天",
+        "protein": "120-150g/天",
+        "fat": "30-40g/天",
+        "carbs": "100-150g/天"
+      },
+      "sales": 850,
+      "rating": 4.9,
+      "reviewCount": 420
+    },
+    {
+      "id": "mp003",
+      "name": "老年营养套餐",
+      "description": "软糯易消化 · 补钙强身",
+      "image": "img/diet-senior.jpg",
+      "price": 188.00,
+      "unit": "周",
+      "tags": [
+        {"icon": "heart", "text": "适合老人"}
+      ],
+      "suitableFor": ["老年人群", "易消化", "补钙"],
+      "includes": [
+        "软糯水果3种",
+        "易消化蔬菜6种",
+        "高钙食品2种",
+        "营养粥品4种"
+      ],
+      "nutrition": {
+        "calories": "1600-1800 kcal/天",
+        "protein": "60-80g/天",
+        "calcium": "1200mg/天",
+        "fiber": "25-30g/天"
+      },
+      "sales": 680,
+      "rating": 4.9,
+      "reviewCount": 350
+    },
+    {
+      "id": "mp004",
+      "name": "儿童成长套餐",
+      "description": "促进发育 · 增强免疫",
+      "image": "img/diet-kids.jpg",
+      "price": 168.00,
+      "unit": "周",
+      "tags": [
+        {"icon": "child", "text": "适合儿童"}
+      ],
+      "suitableFor": ["3-12岁儿童", "促进发育", "增强免疫"],
+      "includes": [
+        "维C水果5种",
+        "彩色蔬菜7种",
+        "优质蛋白2种",
+        "钙质食品2种"
+      ],
+      "nutrition": {
+        "calories": "1400-1800 kcal/天",
+        "protein": "50-70g/天",
+        "calcium": "800-1000mg/天",
+        "vitaminC": "80-100mg/天"
+      },
+      "sales": 920,
+      "rating": 4.8,
+      "reviewCount": 480
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "productId": "p008",
+  "productName": "泰国金枕榴莲",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "泰国金枕榴莲",
+      "category": "限时秒杀",
+      "origin": "泰国",
+      "currentPrice": 99.00,
+      "originalPrice": 198.00,
+      "specs": {"weight": "2-3斤/个", "shelfLife": "常温2-3天", "storage": "阴凉通风处"},
+      "description": "泰国金枕榴莲，果肉金黄色，香甜浓郁，果肉饱满。富含蛋白质、脂肪和多种维生素，被誉为'水果之王'。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1225-008",
+      "issueDate": "2025-12-25",
+      "issuer": "泰国农产品出口质检中心",
+      "result": "合格",
+      "images": ["img/report-main.jpg", "img/report-1.jpg"],
+      "items": [
+        {"name": "农药残留", "standard": "≤0.5 mg/kg", "result": "未检出", "status": "合格", "icon": "leaf"},
+        {"name": "重金属", "standard": "符合标准", "result": "合格", "status": "合格", "icon": "atom"}
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "泰国",
+        "city": "春武里府",
+        "detail": "榴莲种植园",
+        "fullAddress": "泰国春武里府榴莲种植园"
+      },
+      "climate": {"type": "热带季风气候", "temperature": "年均温度28°C", "features": ["高温多雨", "适合榴莲生长"]},
+      "media": [
+        {"type": "image", "url": "img/origin-farm-1.jpg", "alt": "榴莲种植园"},
+        {"type": "image", "url": "img/origin-field-1.jpg", "alt": "榴莲树"}
+      ]
+    },
+    "processingInfo": {
+      "location": {"province": "泰国", "city": "春武里府", "detail": "水果出口中心"},
+      "steps": [
+        {"name": "严格筛选", "description": "确保成熟度和品质。", "icon": "check-circle"},
+        {"name": "检验检疫", "description": "符合出口标准。", "icon": "certificate"}
+      ]
+    },
+    "productionProcess": [
+      {"title": "种植阶段", "date": "2020年-2023年", "description": "榴莲树生长周期长，需4-5年结果。", "images": ["img/process-plant-1.jpg"]},
+      {"title": "果实成熟", "date": "2024年6月-12月", "description": "自然成熟，香味浓郁。", "images": ["img/process-grow-1.jpg"]}
+    ],
+    "logisticsChain": [
+      {"step": "采摘", "description": "成熟采摘 品质保证", "icon": "hand-holding-seedling", "image": "img/logistics-pick.jpg"},
+      {"step": "检疫", "description": "海关检疫 安全保证", "icon": "certificate", "image": "img/logistics-process.jpg"},
+      {"step": "运输", "description": "冷链运输 新鲜到家", "icon": "truck-loading", "image": "img/logistics-transport.jpg"}
+    ]
+  }
+}

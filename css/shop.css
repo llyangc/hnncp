@@ -1,0 +1,1442 @@
+/* ==================== 商城页面样式 ==================== */
+
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==================== 顶部导航栏 ==================== */
+.top-nav {
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 8px 0;
+    font-size: 12px;
+}
+
+.top-nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-left,
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.top-nav .link {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.top-nav .link:hover {
+    color: #1890ff;
+}
+
+.top-nav .divider {
+    color: #d9d9d9;
+    margin: 0 8px;
+}
+
+.cart-count {
+    background-color: #ff4d4f;
+    color: #fff;
+    border-radius: 10px;
+    padding: 2px 6px;
+    font-size: 10px;
+    margin-left: 4px;
+}
+
+/* ==================== 主导航栏 ==================== */
+.main-header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Logo区域 */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+}
+
+.brand-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1890ff;
+    margin: 0;
+}
+
+.brand-slogan {
+    font-size: 12px;
+    color: #999;
+    margin: 0;
+}
+
+/* 搜索区域 */
+.search-area {
+    flex: 1;
+    max-width: 600px;
+}
+
+.search-box {
+    display: flex;
+    border: 2px solid #1890ff;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.search-input {
+    flex: 1;
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-btn {
+    padding: 12px 30px;
+    background: #1890ff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: normal;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background: #40a9ff;
+}
+
+.hot-keywords {
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.hot-keywords .label {
+    color: #999;
+    margin-right: 10px;
+}
+
+.hot-keywords .keyword {
+    color: #666;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.hot-keywords .keyword:hover {
+    color: #1890ff;
+}
+
+/* 用户中心 */
+.user-center {
+    display: flex;
+    align-items: center;
+}
+
+.user-icon-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: color 0.3s;
+    text-decoration: none;
+    color: #333;
+}
+
+.user-icon-box:hover {
+    color: #1890ff;
+}
+
+.user-icon-box i {
+    font-size: 32px;
+    margin-bottom: 4px;
+}
+
+.user-icon-box span {
+    font-size: 12px;
+}
+
+/* ==================== 分类导航栏 ==================== */
+.category-nav {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.category-menu {
+    display: flex;
+    align-items: center;
+    height: 50px;
+}
+
+.all-category {
+    background: #1890ff;
+    color: #fff;
+    padding: 0 30px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: normal;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.all-category:hover {
+    background: #40a9ff;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-left: 30px;
+}
+
+.nav-list li a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-list li a:hover {
+    color: #1890ff;
+}
+
+/* ==================== 轮播广告区 ==================== */
+.banner-section {
+    padding: 20px 0;
+}
+
+.banner-wrapper {
+    display: grid;
+    grid-template-columns: 200px 1fr 240px;
+    gap: 10px;
+}
+
+/* 左侧分类菜单 */
+.side-category {
+    background-color: #fff;
+    border-radius: 0;
+    padding: 10px 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.category-item:hover {
+    background-color: #f5f5f5;
+    color: #1890ff;
+}
+
+.category-item i:first-child {
+    font-size: 18px;
+    margin-right: 12px;
+}
+
+.category-item span {
+    flex: 1;
+    font-size: 14px;
+}
+
+.category-item .arrow {
+    font-size: 12px;
+    opacity: 0.5;
+}
+
+/* 中间轮播图 */
+.main-banner {
+    position: relative;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: none;
+}
+
+.banner-slider {
+    position: relative;
+    height: 400px;
+}
+
+.banner-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+.banner-item.active {
+    opacity: 1;
+}
+
+.banner-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(1.15);
+}
+
+.banner-text {
+    position: absolute;
+    bottom: 30px;
+    left: 40px;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.banner-text h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.banner-controls {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    transform: translateY(-50%);
+}
+
+.banner-controls button {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.banner-controls button:hover {
+    background-color: rgba(24, 144, 255, 0.8);
+}
+
+.banner-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.banner-dot {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.banner-dot.active {
+    background-color: #fff;
+    width: 24px;
+    border-radius: 4px;
+}
+
+/* 右侧活动区 */
+.side-promo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.promo-card {
+    background-color: #fff;
+    border-radius: 0;
+    padding: 0;
+    text-align: center;
+    border: 1px solid #e5e5e5;
+    transition: border-color 0.2s;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    height: 126px;
+}
+
+.promo-card:hover {
+    border-color: #1890ff;
+}
+
+.promo-card-content {
+    padding: 20px 15px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.promo-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.85) 0%, rgba(255,255,255,0.6) 100%);
+    z-index: 0;
+}
+
+.promo-card.green {
+    background: linear-gradient(135deg, #52c41a 0%, #73d13d 100%);
+}
+
+.promo-card.green::before {
+    background: linear-gradient(135deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.5) 100%);
+}
+
+.promo-card.green h3,
+.promo-card.green p {
+    color: #2f7d0f;
+    font-weight: 600;
+}
+
+.promo-card.orange {
+    background: linear-gradient(135deg, #fa8c16 0%, #ffa940 100%);
+}
+
+.promo-card.orange::before {
+    background: linear-gradient(135deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.5) 100%);
+}
+
+.promo-card.orange h3,
+.promo-card.orange p {
+    color: #ad4e00;
+    font-weight: 600;
+}
+
+.promo-card.blue {
+    background: linear-gradient(135deg, #1890ff 0%, #40a9ff 100%);
+}
+
+.promo-card.blue::before {
+    background: linear-gradient(135deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.5) 100%);
+}
+
+.promo-card.blue h3,
+.promo-card.blue p {
+    color: #0050b3;
+    font-weight: 600;
+}
+
+.promo-icon {
+    font-size: 36px;
+    margin-bottom: 8px;
+    opacity: 0.9;
+}
+
+.promo-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.promo-card p {
+    font-size: 12px;
+    opacity: 0.95;
+    margin: 0;
+}
+
+/* ==================== 通用区块样式 ==================== */
+.products-section,
+.dietary-section,
+.offers-section {
+    padding: 60px 0;
+    background-color: #fff;
+    margin-top: 20px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-header-left {
+    text-align: left;
+}
+
+.section-header-right {
+    flex-shrink: 0;
+}
+
+.more-link {
+    color: #999;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.2s;
+}
+
+.more-link:hover {
+    color: #1890ff;
+}
+
+.more-link i {
+    font-size: 12px;
+}
+
+.section-title {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title i {
+    color: #64B5F6;
+}
+
+.section-subtitle {
+    font-size: 13px;
+    color: #999;
+    margin: 0;
+}
+
+/* ==================== 今日优选产品 ==================== */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 0;
+    overflow: hidden;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.product-card:hover {
+    border-color: #52c41a;
+    border-radius: 8px;
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(82, 196, 26, 0.15);
+}
+
+.product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+    z-index: 2;
+}
+
+.product-badge.hot {
+    background: #ff4d4f;
+}
+
+.product-badge.new {
+    background: #52c41a;
+}
+
+.product-badge.discount {
+    background: #fa8c16;
+}
+
+.product-badge.organic {
+    background: #1890ff;
+}
+
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.1);
+}
+
+.product-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.product-card:hover .product-hover {
+    opacity: 1;
+}
+
+.quick-view {
+    padding: 10px 20px;
+    background-color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.quick-view:hover {
+    background-color: #1890ff;
+    color: #fff;
+}
+
+.product-info {
+    padding: 15px 15px 12px;
+}
+
+.product-name {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* 商品来源标签 */
+.source-tag {
+    display: inline-block;
+    padding: 2px 6px;
+    font-size: 10px;
+    border-radius: 2px;
+    font-weight: normal;
+    flex-shrink: 0;
+}
+
+.source-tag.origin {
+    background: #52c41a;
+    color: #fff;
+}
+
+.source-tag.agent {
+    background: #1890ff;
+    color: #fff;
+}
+
+.source-tag.seller {
+    background: #fa8c16;
+    color: #fff;
+}
+
+.product-name-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 商家信息 */
+.merchant-info {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.merchant-icon {
+    color: #999;
+    font-size: 11px;
+}
+
+.merchant-name {
+    color: #666;
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    transition: color 0.2s;
+    flex: 1;
+}
+
+.merchant-name:hover {
+    color: #1890ff;
+}
+
+.product-desc {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.product-nutrition {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.nutrition-tag {
+    font-size: 11px;
+    padding: 2px 6px;
+    background-color: #f5f5f5;
+    color: #999;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.product-price {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.current-price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #FF5252;
+}
+
+.original-price {
+    font-size: 14px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+/* 商品操作按钮组 */
+.product-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.trace-btn,
+.detail-btn {
+    flex: 1;
+    padding: 6px 10px;
+    border: 1px solid #e5e5e5;
+    background: #fff;
+    color: #666;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.trace-btn:hover {
+    border-color: #52c41a;
+    color: #52c41a;
+}
+
+.detail-btn:hover {
+    border-color: #1890ff;
+    color: #1890ff;
+}
+
+.add-cart-btn {
+    width: 100%;
+    padding: 10px;
+    background: #1890ff;
+    color: #fff;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: normal;
+    transition: background 0.2s;
+}
+
+.add-cart-btn:hover {
+    background: #40a9ff;
+}
+
+/* ==================== 热门膳食方案 ==================== */
+.dietary-section {
+    background: linear-gradient(180deg, #fff 0%, #f8f9fa 100%);
+}
+
+.dietary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dietary-card {
+    position: relative;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s;
+    cursor: pointer;
+    height: 280px;
+}
+
+.dietary-card.large {
+    grid-row: span 2;
+    height: auto;
+}
+
+.dietary-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.dietary-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dietary-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.7));
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    transition: background 0.3s;
+}
+
+.dietary-card:hover .dietary-overlay {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8));
+}
+
+.dietary-content {
+    color: #fff;
+}
+
+.dietary-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.dietary-desc {
+    font-size: 14px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.dietary-tags {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.dietary-tags .tag {
+    font-size: 12px;
+    padding: 3px 8px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dietary-price {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+}
+
+.dietary-price .price {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.dietary-price .unit {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.view-plan-btn {
+    padding: 8px 24px;
+    background-color: #fff;
+    color: #333;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: normal;
+    transition: background 0.2s;
+}
+
+.view-plan-btn:hover {
+    background-color: #1890ff;
+    color: #fff;
+}
+
+/* ==================== 限时优惠活动 ==================== */
+.offers-section {
+    background-color: #fff5f5;
+}
+
+.countdown-banner {
+    background: #ff4d4f;
+    border-radius: 2px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: none;
+}
+
+.countdown-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    color: #fff;
+}
+
+.countdown-icon {
+    font-size: 48px;
+}
+
+.countdown-text h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.countdown-text p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.countdown-timer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.time-box {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    border-radius: 2px;
+    min-width: 70px;
+    text-align: center;
+}
+
+.time-value {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.time-label {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.time-colon {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.offer-card {
+    background-color: #fff;
+    border-radius: 0;
+    overflow: hidden;
+    border: 1px solid #e5e5e5;
+    transition: border-color 0.2s;
+    position: relative;
+}
+
+.offer-card:hover {
+    border-color: #ff4d4f;
+}
+
+.offer-badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 4px 8px;
+    background: #ff4d4f;
+    color: #fff;
+    border-radius: 0 0 2px 0;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.offer-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.offer-card:hover .offer-image img {
+    transform: scale(1.1);
+}
+
+.offer-info {
+    padding: 15px;
+}
+
+.offer-name {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.offer-desc {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.offer-merchant {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.offer-progress {
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background-color: #f0f0f0;
+    border-radius: 0;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #ff4d4f;
+    transition: width 0.3s;
+}
+
+.progress-text {
+    font-size: 12px;
+    color: #FF5252;
+}
+
+.offer-price {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.flash-price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #FF5252;
+}
+
+.origin-price {
+    font-size: 14px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+/* 限时优惠按钮组 */
+.offer-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.trace-btn-small {
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    border: 1px solid #52c41a;
+    background: #fff;
+    color: #52c41a;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.trace-btn-small:hover {
+    background: #52c41a;
+    color: #fff;
+}
+
+.rush-btn {
+    flex: 1;
+    padding: 10px;
+    background: #ff4d4f;
+    color: #fff;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: normal;
+    transition: background 0.2s;
+}
+
+.rush-btn:hover {
+    background: #ff5555;
+}
+
+/* ==================== 品质保障 ==================== */
+.guarantee-section {
+    background-color: #fff;
+    padding: 60px 0;
+    margin-top: 20px;
+}
+
+.guarantee-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.guarantee-item {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #fafafa;
+    border-radius: 0;
+    transition: background 0.2s;
+}
+
+.guarantee-item:hover {
+    background-color: #fff;
+}
+
+.guarantee-icon {
+    font-size: 48px;
+    color: #1890ff;
+    margin-bottom: 15px;
+}
+
+.guarantee-item h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.guarantee-item p {
+    font-size: 14px;
+    color: #999;
+}
+
+/* ==================== 页脚 ==================== */
+.shop-footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px 0 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #1890ff;
+}
+
+.footer-column.contact p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    width: 36px;
+    height: 36px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ecf0f1;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #1890ff;
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #95a5a6;
+}
+
+/* ==================== 悬浮购物车按钮 ==================== */
+.floating-cart {
+    position: fixed;
+    right: 30px;
+    bottom: 100px;
+    width: 60px;
+    height: 60px;
+    background: #1890ff;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(24, 144, 255, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.floating-cart:hover {
+    background: #40a9ff;
+    transform: scale(1.1);
+    box-shadow: 0 6px 16px rgba(24, 144, 255, 0.5);
+}
+
+.floating-cart i {
+    font-size: 26px;
+    color: #fff;
+}
+
+.cart-badge {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: #ff4d4f;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    min-width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+    border: 2px solid #fff;
+}
+
+/* ==================== 返回顶部按钮 ==================== */
+.back-to-top {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 50px;
+    height: 50px;
+    background: #fff;
+    color: #666;
+    border: 1px solid #e5e5e5;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s;
+    z-index: 1000;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    color: #1890ff;
+    border-color: #1890ff;
+}
+
+/* ==================== 响应式设计 ==================== */
+@media (max-width: 1200px) {
+    .products-grid,
+    .offers-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .dietary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .banner-wrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .side-category,
+    .side-promo {
+        display: none;
+    }
+    
+    .products-grid,
+    .guarantee-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .search-area {
+        max-width: 100%;
+    }
+    
+    .category-menu {
+        flex-direction: column;
+        height: auto;
+    }
+    
+    .nav-list {
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+    
+    .products-grid,
+    .dietary-grid,
+    .offers-grid,
+    .guarantee-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}

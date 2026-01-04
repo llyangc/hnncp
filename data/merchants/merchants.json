@@ -1,0 +1,64 @@
+{
+  "merchants": [
+    {
+      "id": "m001",
+      "name": "海南三亚热带水果种植基地",
+      "type": "origin",
+      "rating": 4.9,
+      "sales": 12580,
+      "location": "海南省三亚市",
+      "description": "20年种植经验，1000亩自有果园",
+      "certification": ["有机认证", "绿色食品"],
+      "avatar": "img/merchant-avatar-001.jpg",
+      "cover": "img/merchant-cover-001.jpg"
+    },
+    {
+      "id": "m002",
+      "name": "椰风热带农产品专营店",
+      "type": "agent",
+      "rating": 4.8,
+      "sales": 8650,
+      "location": "海南省海口市",
+      "description": "海南特产一站式采购平台",
+      "certification": ["质量保证"],
+      "avatar": "img/merchant-avatar-002.jpg",
+      "cover": "img/merchant-cover-002.jpg"
+    },
+    {
+      "id": "m003",
+      "name": "绿野鲜果汇",
+      "type": "seller",
+      "rating": 4.7,
+      "sales": 5420,
+      "location": "广东省广州市",
+      "description": "精选优质水果，冷链直达",
+      "certification": ["食品经营许可"],
+      "avatar": "img/merchant-avatar-003.jpg",
+      "cover": "img/merchant-cover-003.jpg"
+    },
+    {
+      "id": "m004",
+      "name": "热带果园直供店",
+      "type": "origin",
+      "rating": 4.9,
+      "sales": 9870,
+      "location": "海南省海口市",
+      "description": "果园直供，新鲜看得见",
+      "certification": ["有机认证", "溯源认证"],
+      "avatar": "img/merchant-avatar-004.jpg",
+      "cover": "img/merchant-cover-004.jpg"
+    },
+    {
+      "id": "m005",
+      "name": "泰国进口水果直营店",
+      "type": "agent",
+      "rating": 4.8,
+      "sales": 15200,
+      "location": "广东省深圳市",
+      "description": "泰国水果专业进口商",
+      "certification": ["进口许可", "质检报告"],
+      "avatar": "img/merchant-avatar-005.jpg",
+      "cover": "img/merchant-cover-005.jpg"
+    }
+  ]
+}

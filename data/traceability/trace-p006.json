@@ -1,0 +1,63 @@
+{
+  "productId": "p006",
+  "productName": "有机黄瓜",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "有机黄瓜",
+      "category": "新鲜蔬菜",
+      "origin": "山东寿光",
+      "currentPrice": 15.00,
+      "originalPrice": 20.00,
+      "specs": {
+        "weight": "约750g/份",
+        "shelfLife": "5天",
+        "storage": "常温或冷藏"
+      },
+      "description": "精选有机黄瓜，脆嫩多汁，口感清爽。全程有机种植，无农药残留，富含水分和维生素，低热量高营养。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1224-006",
+      "issueDate": "2025-12-24",
+      "issuer": "山东省农产品质量安全检测中心",
+      "result": "合格",
+      "images": ["img/report-main.jpg", "img/report-1.jpg"],
+      "pdfUrl": "files/quality-report-p006.pdf",
+      "items": [
+        {"name": "农药残留", "standard": "≤0.5 mg/kg", "result": "未检出", "status": "合格", "icon": "leaf"},
+        {"name": "重金属（铅）", "standard": "≤0.1 mg/kg", "result": "未检出", "status": "合格", "icon": "atom"},
+        {"name": "菌落总数", "standard": "≤10000 CFU/g", "result": "510 CFU/g", "status": "合格", "icon": "microscope"}
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "山东省",
+        "city": "潍坊市",
+        "district": "寿光市",
+        "detail": "有机蔬菜大棚基地",
+        "fullAddress": "山东省潍坊市寿光市有机蔬菜大棚基地"
+      },
+      "climate": {"type": "温带季风气候", "temperature": "年均温度13°C", "features": ["四季分明", "光照充足"]},
+      "media": [
+        {"type": "image", "url": "img/origin-farm-1.jpg", "alt": "大棚基地"},
+        {"type": "image", "url": "img/origin-field-1.jpg", "alt": "黄瓜生长"}
+      ]
+    },
+    "processingInfo": {
+      "location": {"province": "山东省", "city": "潍坊市", "district": "寿光市", "detail": "蔬菜配送中心"},
+      "steps": [
+        {"name": "采摘分拣", "description": "清晨采摘，严格筛选。", "icon": "check-circle"},
+        {"name": "清洗包装", "description": "清水清洗，食品级包装。", "icon": "box"}
+      ]
+    },
+    "productionProcess": [
+      {"title": "播种育苗", "date": "2024年10月", "description": "有机育苗，无化肥农药。", "images": ["img/process-plant-1.jpg"]},
+      {"title": "生长管理", "date": "2024年11月-12月", "description": "科学管理，绿色防控。", "images": ["img/process-grow-1.jpg"]}
+    ],
+    "logisticsChain": [
+      {"step": "采摘", "description": "清晨采摘 新鲜保证", "icon": "hand-holding-seedling", "image": "img/logistics-pick.jpg"},
+      {"step": "包装", "description": "专业包装 保鲜密封", "icon": "box", "image": "img/logistics-package.jpg"},
+      {"step": "配送", "description": "24小时 送达到家", "icon": "shipping-fast", "image": "img/logistics-deliver.jpg"}
+    ]
+  }
+}

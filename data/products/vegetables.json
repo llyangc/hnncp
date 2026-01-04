@@ -1,0 +1,53 @@
+{
+  "category": "vegetables",
+  "categoryName": "新鲜蔬菜",
+  "updateTime": "2025-12-25",
+  "products": [
+    {
+      "id": "p005",
+      "name": "新鲜西红柿",
+      "description": "自然成熟 · 酸甜可口 · 2斤装",
+      "price": 12.00,
+      "originalPrice": 16.00,
+      "image": "img/product-tomato.jpg",
+      "badge": "hot",
+      "nutrition": [
+        {"icon": "heart", "text": "番茄红素"},
+        {"icon": "heartbeat", "text": "维生素C"}
+      ],
+      "sourceType": "origin",
+      "merchant": {
+        "name": "绿色蔬菜种植基地",
+        "id": "m005",
+        "rating": 4.8,
+        "sales": 15680
+      },
+      "stock": 1200,
+      "unit": "份",
+      "productType": "vegetable"
+    },
+    {
+      "id": "p006",
+      "name": "有机黄瓜",
+      "description": "脆嫩多汁 · 绿色有机 · 3斤装",
+      "price": 15.00,
+      "originalPrice": 20.00,
+      "image": "img/product-cucumber.jpg",
+      "badge": "organic",
+      "nutrition": [
+        {"icon": "tint", "text": "水分充足"},
+        {"icon": "leaf", "text": "低热量"}
+      ],
+      "sourceType": "origin",
+      "merchant": {
+        "name": "有机农场直营店",
+        "id": "m006",
+        "rating": 4.9,
+        "sales": 8950
+      },
+      "stock": 850,
+      "unit": "份",
+      "productType": "vegetable"
+    }
+  ]
+}

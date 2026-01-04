@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品详情 - 绿动直供</title>
+    
+    <link rel="icon" href="img/icon.jpg">
+    
+    <!-- 第三方库 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    
+    <!-- 详情页专属样式 -->
+    <link rel="stylesheet" href="css/product-detail.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="top-left">
+                <a href="index.html" class="link">返回首页</a>
+                <span class="divider">|</span>
+                <a href="shop.html" class="link">继续购物</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">我的订单</a>
+            </div>
+            <div class="top-right">
+                <a href="#" class="link">登录</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">注册</a>
+                <span class="divider">|</span>
+                <a href="#" class="link"><i class="fas fa-shopping-cart"></i> 购物车 <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 面包岌导航 -->
+    <div class="breadcrumb-wrapper">
+        <div class="container breadcrumb-container">
+            <div class="breadcrumb" id="breadcrumb">
+                <!-- 动态渲染面包岌 -->
+            </div>
+            <!-- 搜索框 -->
+            <div class="breadcrumb-search">
+                <input type="text" class="search-input" placeholder="搜索商品..." id="breadcrumbSearch">
+                <div class="search-options">
+                    <button class="search-option-btn" data-type="shop">店铺搜</button>
+                    <button class="search-option-btn active" data-type="all">全网搜</button>
+                </div>
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 商品详情主体 -->
+    <div class="product-detail-wrapper">
+        <div class="container">
+            <div class="detail-layout">
+                <!-- 左侧：商品信息展示区 -->
+                <div class="detail-left">
+                    <!-- 商品图片区 -->
+                    <div class="product-gallery">
+                        <div class="gallery-layout">
+                            <!-- 左侧轮播图 -->
+                            <div class="main-image">
+                                <!-- 轮播图容器 - 动态加载 -->
+                                <div class="carousel-container" id="carouselContainer">
+                                    <!-- 图片将通过JS动态加载 -->
+                                </div>
+                                
+                                <!-- 左右切换箭头 -->
+                                <button class="carousel-arrow prev" onclick="prevSlide()">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="carousel-arrow next" onclick="nextSlide()">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                                
+                                <!-- 图片放大按钮 -->
+                                <div class="image-tools">
+                                    <button class="zoom-btn"><i class="fas fa-search-plus"></i></button>
+                                </div>
+                            </div>
+                            
+                            <!-- 右侧缩略图列表 - 动态加载 -->
+                            <div class="thumbnail-vertical-list" id="thumbnailList">
+                                <!-- 缩略图将通过JS动态加载 -->
+                            </div>
+                        </div>
+                        
+                        <!-- 价格曲线图表 -->
+                        <div class="price-chart-section">
+                            <div class="chart-header">
+                                <h3><i class="fas fa-chart-line"></i> 价格走势</h3>
+                                <div class="chart-controls">
+                                    <button class="chart-btn active" data-period="halfMonth">近半月</button>
+                                    <button class="chart-btn" data-period="threeMonths">近3个月</button>
+                                </div>
+                            </div>
+                            <div id="priceChart" style="width: 100%; height: 280px;"></div>
+                        </div>
+                    </div>
+
+                    <!-- 商品详情信息 -->
+                    <div class="product-details">
+                        <div class="detail-tabs">
+                            <div class="tab active" data-tab="description">
+                                <i class="fas fa-align-left"></i>
+                                <span>商品详情</span>
+                            </div>
+                            <div class="tab" data-tab="specs">
+                                <i class="fas fa-list-ul"></i>
+                                <span>规格参数</span>
+                            </div>
+                            <div class="tab" data-tab="reviews">
+                                <i class="fas fa-star"></i>
+                                <span>用户评价</span>
+                            </div>
+                            <div class="tab" data-tab="traceability">
+                                <i class="fas fa-qrcode"></i>
+                                <span>溯源信息</span>
+                            </div>
+                            <div class="tab" data-tab="diet">
+                                <i class="fas fa-utensils"></i>
+                                <span>膳食搭配</span>
+                            </div>
+                        </div>
+
+                        <div class="tab-content">
+                            <!-- 商品详情 -->
+                            <div class="tab-pane active" id="description">
+                                <div class="detail-section">
+                                    <h3>产品介绍</h3>
+                                    <p>海南贵妃芒果，又称红金龙，是台湾自育品种。果实椭圆形，果皮青红色，向阳面紫红色披粉霜。果肉橙黄色，肉质细嫩，纤维极少，味香甜爽口，品质极佳。</p>
+                                </div>
+                                
+                                <div class="detail-section">
+                                    <h3>产品特点</h3>
+                                    <ul class="feature-list">
+                                        <li><i class="fas fa-check-circle"></i> 源产地直供，新鲜保证</li>
+                                        <li><i class="fas fa-check-circle"></i> 香甜多汁，口感细腻</li>
+                                        <li><i class="fas fa-check-circle"></i> 富含维生素C，营养丰富</li>
+                                        <li><i class="fas fa-check-circle"></i> 冷链配送，24小时送达</li>
+                                    </ul>
+                                </div>
+
+                                <div class="detail-section">
+                                    <h3>储存方式</h3>
+                                    <p>常温保存3-5天，冷藏可保存7-10天。建议尽快食用，以保持最佳口感。</p>
+                                </div>
+
+                                <div class="detail-images" id="detailImagesContainer">
+                                    <!-- 详情图片将通过JS动态加载 -->
+                                </div>
+                            </div>
+
+                            <!-- 规格参数 -->
+                            <div class="tab-pane" id="specs">
+                                <table class="specs-table" id="specsTable">
+                                    <!-- 规格参数将通过JS动态加载 -->
+                                </table>
+                            </div>
+
+                            <!-- 用户评价 -->
+                            <div class="tab-pane" id="reviews">
+                                <div class="review-summary">
+                                    <div class="rating-score">
+                                        <span class="score">4.9</span>
+                                        <div class="stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                        <p>好评率 93% · 基于 2258 条评价</p>
+                                    </div>
+                                </div>
+
+                                <!-- 评价标签统计 -->
+                                <div class="review-tags">
+                                    <span class="review-tag">服务可以 <em>3</em></span>
+                                    <span class="review-tag">颗粒很大实在 <em>1</em></span>
+                                    <span class="review-tag">口感很好 <em>2</em></span>
+                                    <span class="review-tag">香味超浓 <em>2</em></span>
+                                    <span class="review-tag">配料很好吃 <em>2</em></span>
+                                    <span class="review-tag">密封性超好 <em>1</em></span>
+                                    <span class="review-tag">生产日期新鲜 <em>2</em></span>
+                                </div>
+
+                                <div class="review-list">
+                                    <div class="review-item">
+                                        <div class="review-header">
+                                            <div class="user-avatar">
+                                                <i class="fas fa-user-circle"></i>
+                                            </div>
+                                            <div class="review-info">
+                                                <span class="user-name">jd_8zxx357em0zqal</span>
+                                                <div class="stars">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <span class="review-date">2025-12-20</span>
+                                        </div>
+                                        <div class="review-content">
+                                            哦，产品很好五香花生，已收到，味道很好，价廉物美，给五星好评五香花生味道很好价格直吃完还会再来买
+                                        </div>
+                                    </div>
+
+                                    <div class="review-item">
+                                        <div class="review-header">
+                                            <div class="user-avatar">
+                                                <i class="fas fa-user-circle"></i>
+                                            </div>
+                                            <div class="review-info">
+                                                <span class="user-name">PHRfvRyunnCG</span>
+                                                <div class="stars">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <span class="review-date">2025-12-18</span>
+                                        </div>
+                                        <div class="review-content">
+                                            属实很新鲜，很香脆！
+                                        </div>
+                                    </div>
+
+                                    <div class="review-item">
+                                        <div class="review-header">
+                                            <div class="user-avatar">
+                                                <i class="fas fa-user-circle"></i>
+                                            </div>
+                                            <div class="review-info">
+                                                <span class="user-name">jd_8pf1onlai960il</span>
+                                                <div class="stars">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <span class="review-date">2025-12-15</span>
+                                        </div>
+                                        <div class="review-content">
+                                            货已收到，质量不错，味道很好
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 查看更多按钮 -->
+                                <div class="load-more">
+                                    <button class="load-more-btn">
+                                        全部评价 <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- 溯源信息 -->
+                            <div class="tab-pane" id="traceability">
+                                <div class="traceability-section">
+                                    <div class="trace-header">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <h3>商品溯源信息</h3>
+                                    </div>
+                                    
+                                    <!-- 完整溯源入口 -->
+                                    <div class="trace-banner">
+                                        <div class="trace-banner-content">
+                                            <i class="fas fa-qrcode"></i>
+                                            <div>
+                                                <h4>查看完整产品溯源信息</h4>
+                                                <p>产地、检测、生产、运输全链路透明展示</p>
+                                            </div>
+                                        </div>
+                                        <button class="btn-view-trace" onclick="viewFullTrace()">
+                                            <i class="fas fa-external-link-alt"></i>
+                                            查看完整溯源
+                                        </button>
+                                    </div>
+                                    
+                                    <div class="trace-info-grid" id="traceInfoGrid">
+                                        <!-- 溯源信息将通过JS动态加载 -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 膳食搭配 -->
+                            <div class="tab-pane" id="diet">
+                                <div class="diet-section">
+                                    <div class="diet-header">
+                                        <i class="fas fa-apple-alt"></i>
+                                        <h3>膳食营养搭配建议</h3>
+                                    </div>
+                                    
+                                    <div class="nutrition-info">
+                                        <h4><i class="fas fa-chart-pie"></i> 营养成分（每100g）</h4>
+                                        <div class="nutrition-grid">
+                                            <div class="nutrition-item">
+                                                <span class="nutrient-name">热量</span>
+                                                <span class="nutrient-value">60 kcal</span>
+                                            </div>
+                                            <div class="nutrition-item">
+                                                <span class="nutrient-name">蛋白质</span>
+                                                <span class="nutrient-value">0.8 g</span>
+                                            </div>
+                                            <div class="nutrition-item">
+                                                <span class="nutrient-name">脂肪</span>
+                                                <span class="nutrient-value">0.3 g</span>
+                                            </div>
+                                            <div class="nutrition-item">
+                                                <span class="nutrient-name">碳水化合物</span>
+                                                <span class="nutrient-value">15 g</span>
+                                            </div>
+                                            <div class="nutrition-item">
+                                                <span class="nutrient-name">维生素C</span>
+                                                <span class="nutrient-value">23 mg</span>
+                                            </div>
+                                            <div class="nutrition-item">
+                                                <span class="nutrient-name">膳食纤维</span>
+                                                <span class="nutrient-value">1.8 g</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 搭配建议 -->
+                                    <div class="diet-suggestions" id="dietSuggestions">
+                                        <h4><i class="fas fa-lightbulb"></i> 搭配建议</h4>
+                                        <div class="suggestion-list">
+                                            <!-- 动态渲染搭配建议 -->
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 精选搭配 -->
+                                    <div class="diet-pairings" id="dietPairings">
+                                        <h4><i class="fas fa-concierge-bell"></i> 精选搭配</h4>
+                                        <p class="pairing-note">此商品为水果类，一般不需要复杂搭配，直接食用口感最佳。</p>
+                                    </div>
+                                    
+                                    <div class="diet-tips">
+                                        <h4><i class="fas fa-exclamation-circle"></i> 食用提示</h4>
+                                        <ul class="tips-list">
+                                            <li><i class="fas fa-check-circle"></i> 建议每天食用100-200g，不宜过量</li>
+                                            <li><i class="fas fa-check-circle"></i> 糖尼病患者应适量食用，并监测血糖</li>
+                                            <li><i class="fas fa-check-circle"></i> 过敏体质者首次食用应少量尝试</li>
+                                            <li><i class="fas fa-check-circle"></i> 不宜与海鲜同时食用，间隔2小时为佳</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧：购买操作区 -->
+                <div class="detail-right">
+                    <div class="purchase-panel">
+                        <!-- 商品基本信息 -->
+                        <div class="product-info" id="productInfo">
+                            <!-- 动态渲染商品信息 -->
+                        </div>
+                    
+                        <!-- 价格信息 -->
+                        <div class="price-section" id="priceSection">
+                            <!-- 动态渲染价格 -->
+                        </div>
+
+                        <!-- 配送方式选择 -->
+                        <div class="delivery-section">
+                            <div class="section-title"><i class="fas fa-truck"></i> 配送方式</div>
+                            <div class="delivery-options">
+                                <label class="delivery-option">
+                                    <input type="radio" name="delivery" value="express" checked>
+                                    <div class="option-content">
+                                        <i class="fas fa-shipping-fast"></i>
+                                        <div class="option-text">
+                                            <span class="option-name">快递配送</span>
+                                            <span class="option-desc"><i class="fas fa-clock"></i> 预计明天送达</span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="delivery-option">
+                                    <input type="radio" name="delivery" value="pickup">
+                                    <div class="option-content">
+                                        <i class="fas fa-store"></i>
+                                        <div class="option-text">
+                                            <span class="option-name">门店自提</span>
+                                            <span class="option-desc"><i class="fas fa-map-marker-alt"></i> 到店即可取货</span>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div class="delivery-address">
+                                <span class="label"><i class="fas fa-location-arrow"></i> 送至</span>
+                                <div class="address-selector">
+                                    <span class="current-address">海南省 海口市 龙华区</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 商品规格选择 -->
+                        <div class="specs-section">
+                            <div class="spec-item">
+                                <div class="spec-label">重量</div>
+                                <div class="spec-options">
+                                    <label class="spec-option active">
+                                        <input type="radio" name="weight" value="5" checked>
+                                        <span>5斤装</span>
+                                    </label>
+                                    <label class="spec-option">
+                                        <input type="radio" name="weight" value="10">
+                                        <span>10斤装</span>
+                                    </label>
+                                    <label class="spec-option">
+                                        <input type="radio" name="weight" value="15">
+                                        <span>15斤装</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="spec-item">
+                                <div class="spec-label">类型</div>
+                                <div class="spec-options">
+                                    <label class="spec-option active">
+                                        <input type="radio" name="type" value="fresh" checked>
+                                        <span>新鲜果</span>
+                                    </label>
+                                    <label class="spec-option">
+                                        <input type="radio" name="type" value="gift">
+                                        <span>礼盒装</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 数量选择 -->
+                        <div class="quantity-section">
+                            <div class="section-title"><i class="fas fa-sort-numeric-up"></i> 数量</div>
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" onclick="changeQty(-1)"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99" id="quantity">
+                                <button class="qty-btn plus" onclick="changeQty(1)"><i class="fas fa-plus"></i></button>
+                                <span class="stock-info" id="stockInfo"><i class="fas fa-box"></i> 库存：998件</span>
+                            </div>
+                        </div>
+
+                        <!-- 购买按钮 -->
+                        <div class="action-buttons">
+                            <button class="btn-add-cart">
+                                <i class="fas fa-shopping-cart"></i>
+                                加入购物车
+                            </button>
+                            <button class="btn-buy-now">
+                                立即购买
+                            </button>
+                        </div>
+
+                        <!-- 服务保障 -->
+                        <div class="service-guarantee">
+                            <div class="guarantee-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>正品保证</span>
+                            </div>
+                            <div class="guarantee-item">
+                                <i class="fas fa-undo"></i>
+                                <span>7天无理由退货</span>
+                            </div>
+                            <div class="guarantee-item">
+                                <i class="fas fa-truck"></i>
+                                <span>免费配送</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三方库脚本 -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/echarts.min.js"></script>
+    
+    <!-- 详情页专属脚本 -->
+    <script src="js/product-detail.js"></script>
+</body>
+</html>

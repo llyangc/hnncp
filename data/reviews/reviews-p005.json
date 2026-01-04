@@ -1,0 +1,21 @@
+{
+  "productId": "p005",
+  "productName": "新鲜西红柿",
+  "summary": {
+    "averageRating": 4.8,
+    "totalReviews": 2250,
+    "goodRatePercent": 90,
+    "ratingDistribution": {"5star": 1800, "4star": 270, "3star": 110, "2star": 45, "1star": 25}
+  },
+  "tags": [
+    {"text": "酸甜可口", "count": 580},
+    {"text": "新鲜饱满", "count": 650},
+    {"text": "有机健康", "count": 420},
+    {"text": "包装完好", "count": 380}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u101", "userName": "煮饭阿姨", "rating": 5, "date": "2025-12-27", "content": "西红柿很新鲜，炒鸡蛋特别好吃，酸甜适中。", "images": [], "helpful": 25, "reply": null},
+    {"id": "r002", "userId": "u102", "userName": "健康饮食者", "rating": 5, "date": "2025-12-25", "content": "有机种植无农药，吃着放心，番茄红素含量高！", "images": [], "helpful": 20, "reply": null},
+    {"id": "r003", "userId": "u103", "userName": "家庭主妇", "rating": 5, "date": "2025-12-23", "content": "做汤做菜都很好，孩子也爱吃，会回购！", "images": [], "helpful": 18, "reply": {"content": "感谢支持！我们会继续提供优质产品。", "date": "2025-12-24"}}
+  ]
+}

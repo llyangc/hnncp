@@ -1,0 +1,21 @@
+{
+  "productId": "p007",
+  "productName": "海南金钻凤梨",
+  "summary": {
+    "averageRating": 4.9,
+    "totalReviews": 1850,
+    "goodRatePercent": 94,
+    "ratingDistribution": {"5star": 1600, "4star": 150, "3star": 60, "2star": 25, "1star": 15}
+  },
+  "tags": [
+    {"text": "香甜爆汁", "count": 650},
+    {"text": "无需泡盐水", "count": 580},
+    {"text": "果肉金黄", "count": 420},
+    {"text": "品质优良", "count": 380}
+  ],
+  "reviews": [
+    {"id": "r001", "userId": "u107", "userName": "凤梨控", "rating": 5, "date": "2025-12-27", "content": "金钻凤梨超级甜，不用泡盐水直接吃，太方便了！", "images": [], "helpful": 28, "reply": null},
+    {"id": "r002", "userId": "u108", "userName": "水果爱好者", "rating": 5, "date": "2025-12-25", "content": "香味浓郁，果肉饱满，价格实惠，秒杀超值！", "images": [], "helpful": 24, "reply": null},
+    {"id": "r003", "userId": "u109", "userName": "美食博主", "rating": 5, "date": "2025-12-23", "content": "海南凤梨就是好，做凤梨咕咾肉一绝！", "images": [], "helpful": 20, "reply": {"content": "感谢推荐！凤梨咕咾肉确实是经典搭配。", "date": "2025-12-24"}}
+  ]
+}

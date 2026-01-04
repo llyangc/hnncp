@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>病虫害详情 - 绿动直供</title>
+    
+    <link rel="icon" href="img/icon.jpg">
+    
+    <!-- 第三方库 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    
+    <!-- 病虫害详情页面专属样式 -->
+    <link rel="stylesheet" href="css/pest-detail.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <div class="container">
+            <div class="top-left">
+                <a href="index.html" class="link">返回首页</a>
+                <span class="divider">|</span>
+                <a href="shop.html" class="link">商城</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">病虫害防治</a>
+            </div>
+            <div class="top-right">
+                <a href="#" class="link">登录</a>
+                <span class="divider">|</span>
+                <a href="#" class="link">注册</a>
+                <span class="divider">|</span>
+                <a href="cart.html" class="link"><i class="fas fa-shopping-cart"></i> 购物车 <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 面包屑导航 -->
+    <div class="breadcrumb-wrapper">
+        <div class="container breadcrumb-container">
+            <div class="breadcrumb">
+                <a href="index.html">首页</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="#">病虫害防治</a>
+                <i class="fas fa-chevron-right"></i>
+                <span id="pestName">病虫害详情</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 病虫害详情主体 -->
+    <div class="pest-detail-wrapper">
+        <!-- 虫害信息板块 -->
+        <section class="pest-info-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-bug"></i>
+                    虫害信息
+                </h2>
+                
+                <div class="pest-info-content">
+                    <!-- 左侧：病虫害轮播图 -->
+                    <div class="pest-carousel" id="pestCarousel">
+                        <div class="carousel-container">
+                            <div class="carousel-slide active">
+                                <img src="img/pest-placeholder.jpg" alt="病虫害图片" class="carousel-img">
+                            </div>
+                        </div>
+                        <div class="carousel-controls">
+                            <button class="prev-btn" id="carouselPrev">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="next-btn" id="carouselNext">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <div class="carousel-indicators" id="carouselIndicators"></div>
+                    </div>
+                    
+                    <!-- 右侧：虫害描述 -->
+                    <div class="pest-description">
+                        <h3 id="pestTitle">病虫害名称</h3>
+                        <div class="pest-meta">
+                            <span class="meta-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span id="pestSeason">高发季节</span>
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-seedling"></i>
+                                <span id="pestHost">主要寄主</span>
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span id="pestLevel">危害程度</span>
+                            </span>
+                        </div>
+                        <div class="pest-desc-text" id="pestDescText">
+                            病虫害详细描述信息将在这里展示，包括病虫害的形态特征、生活习性、危害症状等内容。
+                        </div>
+                        <div class="pest-tags" id="pestTags"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 虫害追踪板块 -->
+        <section class="pest-trace-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-search-location"></i>
+                    虫害追踪
+                </h2>
+                <p class="section-subtitle">病虫害形成原因及发展过程</p>
+                
+                <!-- 滑动渐入内容 -->
+                <div class="trace-container" id="traceContainer">
+                    <!-- 追踪内容将通过JavaScript动态渲染 -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- 病虫害防治措施板块 -->
+        <section class="pest-control-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-shield-alt"></i>
+                    防治措施
+                </h2>
+                <p class="section-subtitle">科学有效的病虫害防治方法</p>
+                
+                <div class="control-methods" id="controlMethods">
+                    <!-- 防治措施将通过JavaScript动态渲染 -->
+                </div>
+            </div>
+        </section>
+        
+
+    <!-- 页脚 -->
+    <footer class="pest-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于我们</h3>
+                    <ul>
+                        <li><a href="#">公司简介</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">合作伙伴</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>客户服务</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">常见问题</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>支付方式</h3>
+                    <ul>
+                        <li><a href="#">在线支付</a></li>
+                        <li><a href="#">货到付款</a></li>
+                        <li><a href="#">分期付款</a></li>
+                        <li><a href="#">企业采购</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column contact">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-phone"></i> 400-888-9999</p>
+                    <p><i class="fas fa-envelope"></i> service@hnlcp.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 海南省海口市龙华区</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 绿动直供 - 家庭膳食营养调控专家 | 热带农产品专业供应商</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 第三方库脚本 -->
+    <script src="js/aos.js"></script>
+    
+    <!-- 病虫害详情页面专属脚本 -->
+    <script src="js/pest-detail.js"></script>
+</body>
+</html>

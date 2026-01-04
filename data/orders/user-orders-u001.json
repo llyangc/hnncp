@@ -1,0 +1,89 @@
+{
+  "userId": "u001",
+  "userName": "张先生",
+  "orders": [
+    {
+      "orderId": "ORD20251228001",
+      "orderNumber": "202512280001",
+      "status": "delivered",
+      "statusText": "已送达",
+      "createTime": "2025-12-23 10:30:00",
+      "payTime": "2025-12-23 10:32:15",
+      "deliverTime": "2025-12-24 09:15:00",
+      "totalAmount": 136.00,
+      "discountAmount": 10.00,
+      "actualAmount": 126.00,
+      "deliveryFee": 0,
+      "deliveryMethod": "express",
+      "deliveryAddress": {
+        "province": "海南省",
+        "city": "海口市",
+        "district": "龙华区",
+        "detail": "金龙路188号海口大厦1506室",
+        "contact": "张先生",
+        "phone": "138****8888"
+      },
+      "items": [
+        {
+          "productId": "p001",
+          "productName": "海南贵妃芒果",
+          "image": "img/product-mango.jpg",
+          "spec": "5斤装",
+          "price": 68.00,
+          "quantity": 2,
+          "subtotal": 136.00
+        }
+      ],
+      "logistics": {
+        "company": "顺丰速运",
+        "trackingNumber": "SF1234567890",
+        "currentStatus": "已签收",
+        "timeline": [
+          {"time": "2025-12-24 09:15:00", "status": "已签收", "location": "海口市龙华区"},
+          {"time": "2025-12-24 07:30:00", "status": "派送中", "location": "海口市龙华区配送站"},
+          {"time": "2025-12-23 18:20:00", "status": "到达海口市", "location": "海口转运中心"},
+          {"time": "2025-12-23 12:00:00", "status": "已发货", "location": "三亚市仓库"}
+        ]
+      }
+    },
+    {
+      "orderId": "ORD20251220002",
+      "orderNumber": "202512200002",
+      "status": "completed",
+      "statusText": "已完成",
+      "createTime": "2025-12-15 14:20:00",
+      "payTime": "2025-12-15 14:22:30",
+      "deliverTime": "2025-12-16 10:30:00",
+      "reviewTime": "2025-12-20 20:15:00",
+      "totalAmount": 58.00,
+      "discountAmount": 0,
+      "actualAmount": 58.00,
+      "deliveryFee": 0,
+      "deliveryMethod": "express",
+      "deliveryAddress": {
+        "province": "海南省",
+        "city": "海口市",
+        "district": "龙华区",
+        "detail": "金龙路188号海口大厦1506室",
+        "contact": "张先生",
+        "phone": "138****8888"
+      },
+      "items": [
+        {
+          "productId": "p002",
+          "productName": "海南新鲜椰青",
+          "image": "img/product-coconut.jpg",
+          "spec": "6个装",
+          "price": 58.00,
+          "quantity": 1,
+          "subtotal": 58.00
+        }
+      ],
+      "review": {
+        "rating": 5,
+        "content": "椰子很新鲜，汁水饱满，味道香甜，包装完好，非常满意！",
+        "images": ["img/review-coconut-1.jpg"]
+      }
+    }
+  ]
+}

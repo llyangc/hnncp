@@ -1,0 +1,93 @@
+{
+  "productId": "p001",
+  "productName": "海南贵妃芒果",
+  "summary": {
+    "averageRating": 4.9,
+    "totalReviews": 2258,
+    "goodRatePercent": 93,
+    "ratingDistribution": {
+      "5star": 1850,
+      "4star": 250,
+      "3star": 100,
+      "2star": 38,
+      "1star": 20
+    }
+  },
+  "tags": [
+    {"text": "服务可以", "count": 380},
+    {"text": "颗粒很大实在", "count": 520},
+    {"text": "口感很好", "count": 680},
+    {"text": "香味超浓", "count": 450},
+    {"text": "配料很好吃", "count": 280},
+    {"text": "密封性超好", "count": 180},
+    {"text": "生产日期新鲜", "count": 420}
+  ],
+  "reviews": [
+    {
+      "id": "r001",
+      "userId": "u12345",
+      "userName": "jd_8zxx357em0zqal",
+      "avatar": null,
+      "rating": 5,
+      "date": "2025-12-20",
+      "content": "哦，产品很好五香花生，已收到，味道很好，价廉物美，给五星好评五香花生味道很好价格直吃完还会再来买",
+      "images": [],
+      "helpful": 15,
+      "reply": null
+    },
+    {
+      "id": "r002",
+      "userId": "u23456",
+      "userName": "PHRfvRyunnCG",
+      "avatar": null,
+      "rating": 5,
+      "date": "2025-12-18",
+      "content": "属实很新鲜，很香脆！",
+      "images": [],
+      "helpful": 8,
+      "reply": null
+    },
+    {
+      "id": "r003",
+      "userId": "u34567",
+      "userName": "jd_8pf1onlai960il",
+      "avatar": null,
+      "rating": 5,
+      "date": "2025-12-15",
+      "content": "货已收到，质量不错，味道很好",
+      "images": [],
+      "helpful": 12,
+      "reply": null
+    },
+    {
+      "id": "r004",
+      "userId": "u45678",
+      "userName": "热带水果爱好者",
+      "avatar": null,
+      "rating": 5,
+      "date": "2025-12-14",
+      "content": "芒果很新鲜，个头大，果肉饱满，香甜多汁，冷链配送很给力，包装完好，非常满意！",
+      "images": ["img/review-p001-1.jpg", "img/review-p001-2.jpg"],
+      "helpful": 25,
+      "reply": {
+        "content": "感谢您的好评！我们会继续保持品质，为您提供更好的服务。",
+        "date": "2025-12-15"
+      }
+    },
+    {
+      "id": "r005",
+      "userId": "u56789",
+      "userName": "美食达人小王",
+      "avatar": null,
+      "rating": 4,
+      "date": "2025-12-12",
+      "content": "芒果味道不错，就是有几个有点软了，可能运输途中受了点挤压，不过还能吃。",
+      "images": [],
+      "helpful": 6,
+      "reply": {
+        "content": "感谢您的反馈！我们会加强包装防护，如有质量问题请联系客服处理。",
+        "date": "2025-12-13"
+      }
+    }
+  ]
+}

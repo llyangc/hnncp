@@ -1,0 +1,58 @@
+{
+  "productId": "p010",
+  "productName": "海南妃子笑荔枝",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "海南妃子笑荔枝",
+      "category": "限时秒杀",
+      "origin": "海南三亚",
+      "currentPrice": 55.00,
+      "originalPrice": 100.00,
+      "specs": {"weight": "3斤装", "shelfLife": "常温2-3天", "storage": "阴凉处或冷藏"},
+      "description": "海南妃子笑荔枝，果肉洁白透明，肉厚核小，清甜多汁。富含维生素C和蛋白质，是夏日佳果。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1226-010",
+      "issueDate": "2025-12-26",
+      "issuer": "海南省农产品质量安全检测中心",
+      "result": "合格",
+      "images": ["img/report-main.jpg", "img/report-1.jpg"],
+      "items": [
+        {"name": "农药残留", "standard": "≤0.5 mg/kg", "result": "未检出", "status": "合格", "icon": "leaf"},
+        {"name": "重金属", "standard": "符合标准", "result": "合格", "status": "合格", "icon": "atom"}
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "三亚市",
+        "district": "崖州区",
+        "detail": "荔枝种植基地",
+        "fullAddress": "海南省三亚市崖州区荔枝种植基地"
+      },
+      "climate": {"type": "热带季风气候", "temperature": "年均温度25°C", "features": ["日照充足", "雨量适中", "适合荔枝生长"]},
+      "media": [
+        {"type": "image", "url": "img/origin-farm-1.jpg", "alt": "荔枝基地"},
+        {"type": "image", "url": "img/origin-field-1.jpg", "alt": "荔枝果实"}
+      ]
+    },
+    "processingInfo": {
+      "location": {"province": "海南省", "city": "三亚市", "detail": "水果配送中心"},
+      "steps": [
+        {"name": "采摘分拣", "description": "清晨采摘，严格分拣。", "icon": "check-circle"},
+        {"name": "快速配送", "description": "冷链配送，保持新鲜。", "icon": "truck-loading"}
+      ]
+    },
+    "productionProcess": [
+      {"title": "种植阶段", "date": "2023年1月-12月", "description": "荔枝树需3-5年才能结果。", "images": ["img/process-plant-1.jpg"]},
+      {"title": "果实成熟", "date": "2024年5月-7月", "description": "自然成熟，清甜多汁。", "images": ["img/process-grow-1.jpg"]}
+    ],
+    "logisticsChain": [
+      {"step": "采摘", "description": "清晨采摘 新鲜保证", "icon": "hand-holding-seedling", "image": "img/logistics-pick.jpg"},
+      {"step": "分拣", "description": "严格分拣 品质把控", "icon": "tasks", "image": "img/logistics-process.jpg"},
+      {"step": "包装", "description": "专业包装 保鲜密封", "icon": "box", "image": "img/logistics-package.jpg"},
+      {"step": "配送", "description": "冷链配送 24小时达", "icon": "shipping-fast", "image": "img/logistics-deliver.jpg"}
+    ]
+  }
+}

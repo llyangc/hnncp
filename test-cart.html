@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车测试 - 绿动直供</title>
+    
+    <link rel="icon" href="img/icon.jpg">
+    
+    <!-- 第三方库 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    
+    <!-- 购物车专属样式 -->
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <div style="padding: 20px;">
+        <h1>购物车功能测试</h1>
+        <p>此页面用于测试购物车功能是否正常工作</p>
+        
+        <div style="margin-bottom: 20px;">
+            <button id="clearCartBtn" style="padding: 10px; background: #ff4d4f; color: white; border: none; border-radius: 4px; cursor: pointer;">
+                清空购物车
+            </button>
+            <button id="addSampleBtn" style="padding: 10px; background: #1890ff; color: white; border: none; border-radius: 4px; cursor: pointer; margin-left: 10px;">
+                添加示例商品
+            </button>
+            <a href="cart.html" style="padding: 10px; background: #52c41a; color: white; text-decoration: none; border-radius: 4px; display: inline-block; margin-left: 10px;">
+                查看购物车
+            </a>
+        </div>
+        
+        <div id="cartStatus" style="padding: 10px; background: #f0f0f0; border-radius: 4px; margin-top: 10px;">
+            购物车状态：未初始化
+        </div>
+    </div>
+
+    <script>
+        // 检查购物车状态
+        function checkCartStatus() {
+            const cartItems = JSON.parse(localStorage.getItem('cartItems') || '[]');
+            const statusDiv = document.getElementById('cartStatus');
+            
+            if (cartItems.length === 0) {
+                statusDiv.textContent = '购物车状态：空';
+                statusDiv.style.background = '#fff2e8';
+            } else {
+                let itemCount = 0;
+                let totalPrice = 0;
+                
+                cartItems.forEach(item => {
+                    itemCount += item.quantity || 1;
+                    const price = item.price || 0;
+                    totalPrice += price * (item.quantity || 1);
+                });
+                
+                statusDiv.innerHTML = `
+                    购物车状态：${cartItems.length} 种商品，共 ${itemCount} 件<br>
+                    总价：¥${totalPrice.toFixed(2)}
+                `;
+                statusDiv.style.background = '#f6ffed';
+            }
+        }
+        
+        // 清空购物车
+        document.getElementById('clearCartBtn').addEventListener('click', function() {
+            localStorage.removeItem('cartItems');
+            checkCartStatus();
+            alert('购物车已清空');
+        });
+        
+        // 添加示例商品
+        document.getElementById('addSampleBtn').addEventListener('click', function() {
+            const cartItems = JSON.parse(localStorage.getItem('cartItems') || '[]');
+            
+            // 添加示例商品
+            cartItems.push({
+                productId: 'p001',
+                name: '海南贵妃芒果',
+                price: 68.00,
+                image: 'img/product-mango.jpg',
+                quantity: 1,
+                specs: {
+                    '重量': '5斤装',
+                    '类型': '新鲜果'
+                }
+            });
+            
+            localStorage.setItem('cartItems', JSON.stringify(cartItems));
+            checkCartStatus();
+            alert('已添加示例商品到购物车');
+        });
+        
+        // 页面加载时检查购物车状态
+        window.addEventListener('load', checkCartStatus);
+    </script>
+</body>
+</html>

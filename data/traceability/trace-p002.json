@@ -1,0 +1,194 @@
+{
+  "productId": "p002",
+  "productName": "海南新鲜椰青",
+  "updateTime": "2025-12-28",
+  "traceInfo": {
+    "productIntro": {
+      "name": "海南新鲜椰青",
+      "category": "热带水果",
+      "origin": "海南三亚",
+      "currentPrice": 58.00,
+      "originalPrice": 78.00,
+      "specs": {
+        "weight": "6个装（约1.5kg/个）",
+        "shelfLife": "常温3-5天",
+        "storage": "阴凉干燥处或冷藏"
+      },
+      "description": "海南新鲜椰青，采用海南天然椰林直采，椰汁清甜爽口，富含天然电解质和矿物质。每个椰青都充满新鲜椰汁，是夏日解渴消暑的佳品。"
+    },
+    "qualityReport": {
+      "reportNumber": "JC-2025-1221-002",
+      "issueDate": "2025-12-21",
+      "issuer": "海南省农产品质量安全检测中心",
+      "result": "合格",
+      "images": [
+          "img/trace/检测报告(椰子) (1).jpeg",
+          "img/trace/检测报告(椰子) (1).png"
+
+      ],
+      "pdfUrl": "files/quality-report-p002.pdf",
+      "items": [
+        {
+          "name": "农药残留",
+          "standard": "≤0.5 mg/kg",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "leaf"
+        },
+        {
+          "name": "重金属（铅）",
+          "standard": "≤0.1 mg/kg",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "atom"
+        },
+        {
+          "name": "菌落总数",
+          "standard": "≤10000 CFU/g",
+          "result": "680 CFU/g",
+          "status": "合格",
+          "icon": "microscope"
+        },
+        {
+          "name": "大肠菌群",
+          "standard": "≤100 MPN/100g",
+          "result": "未检出",
+          "status": "合格",
+          "icon": "virus"
+        }
+      ]
+    },
+    "originInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "三亚市",
+        "district": "天涯区",
+        "detail": "天然椰林种植区",
+        "fullAddress": "海南省三亚市天涯区天然椰林种植区",
+        "coordinates": {
+          "lng": 109.452606,
+          "lat": 18.298673
+        }
+      },
+      "climate": {
+        "type": "热带海洋性季风气候",
+        "temperature": "年均温度26°C",
+        "features": ["海风充足", "日照时间长", "适合椰树生长"]
+      },
+      "soil": {
+        "type": "沙质土壤",
+        "features": ["透气性强", "排水良好", "矿物质丰富"]
+      },
+      "media": [
+        {"type": "image", "url": "img/fruit/tree-1281680_1920.jpg", "alt": "椰林全景"},
+        {"type": "image", "url": "img/fruit/palm-2559202_1920.jpg", "alt": "椰树林立"},
+        {"type": "image", "url": "img/fruit/coconut-4671640_1920.jpg", "alt": "成熟椰青"}
+      ]
+    },
+    "processingInfo": {
+      "location": {
+        "province": "海南省",
+        "city": "三亚市",
+        "district": "天涯区",
+        "detail": "椰子加工配送中心",
+        "distance": "距种植基地1小时车程"
+      },
+      "steps": [
+        {
+          "name": "原料验收",
+          "description": "对采摘的椰青进行严格验收，确保新鲜度和品质。",
+          "icon": "check-circle"
+        },
+        {
+          "name": "清洗消毒",
+          "description": "采用清水冲洗，去除表面杂质，保持椰壳清洁。",
+          "icon": "shower"
+        },
+        {
+          "name": "包装配送",
+          "description": "采用专业包装，防止运输损坏，确保椰汁不流失。",
+          "icon": "box"
+        }
+      ],
+      "images": [
+        {"url": "img/trace/叶子采摘.jpeg", "alt": "椰青采摘"},
+        {"url": "img/logistics-process.jpg", "alt": "清洗处理"},
+        {"url": "img/logistics-package.jpg", "alt": "包装配送"}
+      ]
+    },
+    "productionProcess": [
+      {
+        "title": "种植阶段",
+        "date": "2023年1月-12月",
+        "description": "椰树生长周期长，需要3-5年才能结果，全程天然生长。",
+        "images": [
+          "img/trace/椰青种植 (1).jpeg", 
+          "img/trace/椰青种植 (2).jpeg",
+           "img/trace/椰青种植 (3).jpeg"
+        ]
+      },
+      {
+        "title": "生长管理",
+        "date": "2024年1月-6月",
+        "description": "定期巡查，保证椰树健康生长，无需施肥打药。",
+        "images": [
+          "img/trace/椰青管理 (1).jpeg",
+          "img/trace/椰青管理 (1).png",
+          "img/trace/椰青管理 (2).png"
+        ]
+      },
+      {
+        "title": "果实成熟",
+        "date": "2024年7月-11月",
+        "description": "等待椰青自然成熟，确保椰汁饱满清甜。",
+        "images": [
+          "img/trace/椰青成熟 (1).jpeg", 
+          "img/trace/椰青成熟 (1).png",
+           "img/trace/椰青成熟 (2).jpeg"
+        ]
+      },
+      {
+        "title": "采摘包装",
+        "date": "2024年12月",
+        "description": "专业采摘团队，攀爬采摘，确保椰青新鲜完整。",
+        "images": [
+          "img/trace/叶子采摘.jpeg",
+          "img/trace/椰子采摘.jpg",
+          "img/logistics-process.jpg"
+        ]
+      }
+    ],
+    "logisticsChain": [
+      {
+        "step": "采摘",
+        "description": "清晨采摘 新鲜保证",
+        "icon": "hand-holding-seedling",
+        "image": "img/trace/叶子采摘.jpeg"
+      },
+      {
+        "step": "清洗",
+        "description": "清水冲洗 去除杂质",
+        "icon": "shower",
+        "image": "img/logistics-process.jpg"
+      },
+      {
+        "step": "包装",
+        "description": "专业包装 防护到位",
+        "icon": "box",
+        "image": "img/logistics-package.jpg"
+      },
+      {
+        "step": "运输",
+        "description": "全程冷链 保持新鲜",
+        "icon": "truck-loading",
+        "image": "img/logistics-transport.jpg"
+      },
+      {
+        "step": "配送",
+        "description": "24小时 送达到家",
+        "icon": "shipping-fast",
+        "image": "img/logistics-deliver.jpg"
+      }
+    ]
+  }
+}
